@@ -5,12 +5,13 @@ import { ArrayMaxSize, IsDateString, IsIn, IsInt, IsOptional, IsString, IsUUID, 
 import { AuthUser, CurrentUser, Public, Roles } from '../common/auth.decorators';
 import { PaymentsModule } from '../payments/payments.module';
 import { BookingsService } from './bookings.service';
+import { SESSION_LENGTHS } from './slots';
 
 class RuleDto {
   @IsInt() @Min(0) @Max(6) weekday: number;
   @IsInt() @Min(0) @Max(1440) startMinute: number;
   @IsInt() @Min(0) @Max(1440) endMinute: number;
-  @IsIn([30, 45, 60, 90, 120]) slotMinutes: number;
+  @IsIn([...SESSION_LENGTHS], { message: 'Session length must be 15, 25, 35 or 60 minutes' }) slotMinutes: number;
   /** BDT per slot; 0 = free intro session. Paid slots are priced from the hourly rate when one is set. */
   @IsInt() @Min(0) @Max(100000) priceBdt: number;
 }

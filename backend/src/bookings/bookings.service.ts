@@ -4,7 +4,7 @@ import { AuthUser } from '../common/auth.decorators';
 import { settingsOf } from '../fees/fees';
 import { PaymentsService, respondBy } from '../payments/payments.service';
 import { PrismaService } from '../prisma/prisma.service';
-import { generateSlots, HOLD_MINUTES, meetingUrl, overlaps, Rule } from './slots';
+import { generateSlots, HOLD_MINUTES, meetingUrl, overlaps, Rule, SESSION_LENGTHS } from './slots';
 
 const LIVE = ['HELD', 'REQUESTED', 'CONFIRMED', 'COMPLETED'] as const;
 const STUDENT_CANCEL_HOURS = 24;
@@ -26,6 +26,7 @@ export class BookingsService {
   /** Replaces the teacher's weekly schedule. Overlapping windows on the same day are rejected. */
   async setRules(teacherId: string, rules: Omit<Rule, 'timezone'>[]) {
     for (const [i, r] of rules.entries()) {
+      if (!(SESSION_LENGTHS as readonly number[]).includes(r.slotMinutes)) throw new BadRequestException(`Rule ${i + 1}: session length must be 15, 25, 35 or 60 minutes`);
       if (r.endMinute - r.startMinute < r.slotMinutes) throw new BadRequestException(`Rule ${i + 1}: window shorter than one slot`);
       if (rules.some((o, j) => j !== i && overlaps(r, o))) throw new BadRequestException(`Rule ${i + 1} overlaps another rule`);
     }
