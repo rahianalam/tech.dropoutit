@@ -11,9 +11,14 @@ on:
 # repository secrets when they exist; without them the build is signed with a debug key:
 #   ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD
 # Optional repository variables: API_URL (default https://api.tech.dropout.it/api/v1) and the FIREBASE_* values.
+# On main the APK is also published as the GitHub Release "android-latest", so anyone can
+# download it without a GitHub account from a link that never changes:
+#   https://github.com/rahianalam/tech.dropoutit/releases/download/android-latest/tech-dropout.apk
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # to publish the android-latest release
     defaults: { run: { working-directory: app } }
     env:
       API_URL: ${{ vars.API_URL || 'https://api.tech.dropout.it/api/v1' }}
@@ -50,3 +55,12 @@ jobs:
       - if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with: { name: tech-dropout-aab, path: app/build/app/outputs/bundle/release/app-release.aab, retention-days: 30 }
+      - name: Publish APK as the android-latest release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cp build/app/outputs/flutter-apk/app-release.apk tech-dropout.apk
+          gh release delete android-latest --yes --cleanup-tag || true
+          gh release create android-latest tech-dropout.apk --target "$GITHUB_SHA" --latest \
+            --title "Android app (latest, build ${{ github.run_number }})" \
+            --notes "Latest Android test build from main (${GITHUB_SHA::7}). Download tech-dropout.apk below and open it on your phone to install."
