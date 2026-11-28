@@ -6,6 +6,8 @@
 export const OFFSETS_MIN: Record<string, number> = { 'Asia/Dhaka': 360 };
 export const MIN_LEAD_MINUTES = 120; // students can't book a slot starting within 2 hours
 export const HOLD_MINUTES = 10;
+/** The only live-session lengths allowed. A session is never longer than 60 minutes. */
+export const SESSION_LENGTHS = [15, 25, 35, 60] as const;
 
 export interface Rule {
   weekday: number; // 0 = Sunday, in the teacher's zone
@@ -33,6 +35,8 @@ export function generateSlots(rules: Rule[], taken: (Date | { startAt: Date; end
   const earliest = now.getTime() + MIN_LEAD_MINUTES * 60_000;
   const out: Slot[] = [];
   for (const rule of rules) {
+    // Never offer a length outside the allowed set, even if an old rule slipped through.
+    if (!(SESSION_LENGTHS as readonly number[]).includes(rule.slotMinutes)) continue;
     const offset = (OFFSETS_MIN[rule.timezone] ?? 360) * 60_000;
     // midnight of `from` in the teacher's zone, expressed in UTC
     const localFrom = new Date(from.getTime() + offset);

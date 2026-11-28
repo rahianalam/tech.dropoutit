@@ -417,7 +417,7 @@ class _TeacherProfileEditScreenState extends ConsumerState<TeacherProfileEditScr
                 keyboardType: TextInputType.number,
                 decoration: InputDecoration(
                   labelText: t('1:1 price per hour (BDT)', '১:১ সেশনের ঘণ্টাপ্রতি দাম (টাকা)'),
-                  helperText: t('A 30-minute session costs half, 90 minutes one and a half.', '৩০ মিনিটের সেশনে অর্ধেক, ৯০ মিনিটে দেড় গুণ।'),
+                  helperText: t('Sessions are 15, 25, 35 or 60 minutes. A 15-minute session costs a quarter of this.', 'সেশন ১৫, ২৫, ৩৫ বা ৬০ মিনিটের হয়। ১৫ মিনিটের সেশনে এর চার ভাগের এক ভাগ।'),
                   prefixText: '৳ ',
                 ),
                 validator: (v) => (v ?? '').trim().isEmpty || int.tryParse(v!.trim()) != null ? null : t('Numbers only', 'শুধু সংখ্যা'),

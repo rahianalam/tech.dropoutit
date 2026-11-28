@@ -124,13 +124,13 @@ describe('instructor rules, referrals and affiliates (e2e)', () => {
   it('1:1 price follows the session length; the instructor declines and the student is refunded', async () => {
     await http.patch(`${api}/teacher/profile`).set(auth('pro')).send({ experience: '8 years', expertise: ['Flutter', 'Firebase'], hourlyRateBdt: 600 }).expect(200);
     await http.put(`${api}/teacher/availability`).set(auth('pro')).send({
-      rules: [0, 1, 2, 3, 4, 5, 6].map((weekday) => ({ weekday, startMinute: 0, endMinute: 1440, slotMinutes: 30, priceBdt: 1 })),
+      rules: [0, 1, 2, 3, 4, 5, 6].map((weekday) => ({ weekday, startMinute: 0, endMinute: 1440, slotMinutes: 25, priceBdt: 1 })),
     }).expect(200);
     const slots = (await http.get(`${api}/teachers/${id.pro}/slots?days=3`).expect(200)).body;
-    expect(slots[0].pricePaisa).toBe(30000); // 600 BDT/hour x 30 minutes
+    expect(slots[0].pricePaisa).toBe(25000); // 600 BDT/hour x 25 minutes
     slotStart = slots.find((s: { startAt: string }) => new Date(s.startAt).getTime() > Date.now() + 30 * 3600_000).startAt;
     const b = await http.post(`${api}/bookings`).set(auth('stud')).send({ teacherId: id.pro, startAt: slotStart }).expect(201);
-    await pay(b.body.tranId, 30000);
+    await pay(b.body.tranId, 25000);
     const list = (await http.get(`${api}/teacher/bookings`).set(auth('pro')).expect(200)).body;
     expect(list[0]).toMatchObject({ status: 'REQUESTED' });
     const declined = await http.post(`${api}/teacher/bookings/${b.body.booking.id}/decline`).set(auth('pro')).send({ note: 'I am travelling that day' }).expect(201);
@@ -143,7 +143,7 @@ describe('instructor rules, referrals and affiliates (e2e)', () => {
   });
 
   it('a request nobody answers in time is declined automatically', async () => {
-    await http.put(`${api}/teacher/availability`).set(auth('pro')).send({ rules: [{ weekday: new Date(slotStart).getUTCDay(), startMinute: 0, endMinute: 1440, slotMinutes: 30, priceBdt: 0 }] }).expect(200);
+    await http.put(`${api}/teacher/availability`).set(auth('pro')).send({ rules: [{ weekday: new Date(slotStart).getUTCDay(), startMinute: 0, endMinute: 1440, slotMinutes: 15, priceBdt: 0 }] }).expect(200);
     const free = (await http.get(`${api}/teachers/${id.pro}/slots?days=7`)).body[0];
     const b = await http.post(`${api}/bookings`).set(auth('stud')).send({ teacherId: id.pro, startAt: free.startAt }).expect(201);
     expect(b.body.booking.status).toBe('REQUESTED'); // free sessions are requests too

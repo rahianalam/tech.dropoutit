@@ -61,6 +61,13 @@ describe('bookings (e2e)', () => {
     const everyDay = [0, 1, 2, 3, 4, 5, 6].map((weekday) => ({ weekday, startMinute: 0, endMinute: 1440, slotMinutes: 60, priceBdt: 500 }));
     await http.put(`${api}/teacher/availability`).set(auth('teacher'))
       .send({ rules: [{ weekday: 1, startMinute: 600, endMinute: 720, slotMinutes: 60, priceBdt: 500 }, { weekday: 1, startMinute: 660, endMinute: 780, slotMinutes: 60, priceBdt: 500 }] }).expect(400);
+    // sessions are 15, 25, 35 or 60 minutes, never longer than 60
+    for (const slotMinutes of [10, 30, 45, 90, 120]) {
+      await http.put(`${api}/teacher/availability`).set(auth('teacher')).send({ rules: [{ weekday: 1, startMinute: 600, endMinute: 900, slotMinutes, priceBdt: 500 }] }).expect(400);
+    }
+    for (const slotMinutes of [15, 25, 35, 60]) {
+      await http.put(`${api}/teacher/availability`).set(auth('teacher')).send({ rules: [{ weekday: 1, startMinute: 600, endMinute: 900, slotMinutes, priceBdt: 500 }] }).expect(200);
+    }
     const r = await http.put(`${api}/teacher/availability`).set(auth('teacher')).send({ rules: everyDay }).expect(200);
     expect(r.body).toHaveLength(7);
   });

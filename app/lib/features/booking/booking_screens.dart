@@ -12,6 +12,11 @@ final _day = DateFormat('EEE, d MMM');
 final _time = DateFormat('h:mm a');
 final _full = DateFormat('EEE, d MMM · h:mm a');
 
+/// The only live-session lengths allowed (the backend enforces the same list). Never over 60 minutes.
+const sessionLengths = [15, 25, 35, 60];
+
+int _minutes(Map s) => DateTime.parse(s['endAt'] as String).difference(DateTime.parse(s['startAt'] as String)).inMinutes;
+
 final slotsProvider = FutureProvider.autoDispose.family<List<dynamic>, String>(
     (ref, teacherId) => ref.read(apiProvider).get('/teachers/$teacherId/slots', query: {'days': '14'}));
 
@@ -100,7 +105,7 @@ class _BookSessionScreenState extends ConsumerState<BookSessionScreen> with Widg
                   onPressed: _busy ? null : _book,
                   child: Padding(
                     padding: const EdgeInsets.all(12),
-                    child: Text('${_full.format(DateTime.parse(_picked!['startAt'] as String).toLocal())} · '
+                    child: Text('${_full.format(DateTime.parse(_picked!['startAt'] as String).toLocal())} · ${t('${_minutes(_picked!)} min', '${_minutes(_picked!)} মিনিট')} · '
                         '${t('${_picked!['pricePaisa'] == 0 ? 'Free' : taka(_picked!['pricePaisa'] as int)} — Book now', '${_picked!['pricePaisa'] == 0 ? 'ফ্রি' : taka(_picked!['pricePaisa'] as int)} — বুক করুন')}'),
                   ),
                 ),
@@ -124,7 +129,7 @@ class _BookSessionScreenState extends ConsumerState<BookSessionScreen> with Widg
               Wrap(spacing: 8, runSpacing: 8, children: [
                 for (final s in entry.value)
                   ChoiceChip(
-                    label: Text(t('${_time.format(DateTime.parse(s['startAt'] as String).toLocal())} · ${s['pricePaisa'] == 0 ? 'Free' : taka(s['pricePaisa'] as int)}', '${_time.format(DateTime.parse(s['startAt'] as String).toLocal())} · ${s['pricePaisa'] == 0 ? 'ফ্রি' : taka(s['pricePaisa'] as int)}')),
+                    label: Text(t('${_time.format(DateTime.parse(s['startAt'] as String).toLocal())} · ${_minutes(s)} min · ${s['pricePaisa'] == 0 ? 'Free' : taka(s['pricePaisa'] as int)}', '${_time.format(DateTime.parse(s['startAt'] as String).toLocal())} · ${_minutes(s)} মিনিট · ${s['pricePaisa'] == 0 ? 'ফ্রি' : taka(s['pricePaisa'] as int)}')),
                     selected: _picked?['startAt'] == s['startAt'],
                     onSelected: (_) => setState(() => _picked = s),
                   ),
@@ -343,6 +348,9 @@ class _AvailabilityScreenState extends ConsumerState<AvailabilityScreen> {
   bool _dirty = false;
   bool _saving = false;
 
+  /// Rules saved before the 15/25/35/60 limit are snapped to an allowed length (never above 60).
+  int _allowedLength(int m) => sessionLengths.lastWhere((l) => l <= m, orElse: () => sessionLengths.first);
+
   String _hm(int m) => _time.format(DateTime(2000, 1, 1, m ~/ 60, m % 60));
 
   Future<void> _add() async {
@@ -386,8 +394,8 @@ class _AvailabilityScreenState extends ConsumerState<AvailabilityScreen> {
             ),
             DropdownButtonFormField<int>(
               initialValue: slot,
-              decoration: InputDecoration(labelText: t('Length of each session', 'প্রতি সেশনের দৈর্ঘ্য')),
-              items: [for (final m in [30, 45, 60, 90, 120]) DropdownMenuItem(value: m, child: Text(t('$m minutes', '$m মিনিট')))],
+              decoration: InputDecoration(labelText: t('Length of each session', 'প্রতি সেশনের দৈর্ঘ্য'), helperText: t('A live session is never longer than 60 minutes.', 'লাইভ সেশন কখনোই ৬০ মিনিটের বেশি হবে না।')),
+              items: [for (final m in sessionLengths) DropdownMenuItem(value: m, child: Text(t('$m minutes', '$m মিনিট')))],
               onChanged: (v) => set(() => slot = v!),
             ),
             const SizedBox(height: 12),
@@ -449,7 +457,7 @@ class _AvailabilityScreenState extends ConsumerState<AvailabilityScreen> {
             'weekday': r['weekday'] as int,
             'startMinute': r['startMinute'] as int,
             'endMinute': r['endMinute'] as int,
-            'slotMinutes': r['slotMinutes'] as int,
+            'slotMinutes': _allowedLength(r['slotMinutes'] as int),
             'priceBdt': (r['pricePaisa'] as int) ~/ 100,
           },
       ];

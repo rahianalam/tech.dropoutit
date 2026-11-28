@@ -9,13 +9,13 @@ import { configureApp } from '../src/setup';
 
 describe('slot generation with bookings of another length', () => {
   const now = new Date('2026-11-28T12:00:00Z');
-  const rule = { weekday: 0, startMinute: 19 * 60, endMinute: 21 * 60, slotMinutes: 30, pricePaisa: 50000, timezone: 'Asia/Dhaka' };
+  const rule = { weekday: 0, startMinute: 19 * 60, endMinute: 20 * 60 + 30, slotMinutes: 15, pricePaisa: 50000, timezone: 'Asia/Dhaka' };
 
-  it('a 60-minute booking blocks both 30-minute slots it covers', () => {
+  it('a 60-minute booking blocks every 15-minute slot it covers', () => {
     // 7–8 PM Dhaka booked when the teacher still used 60-minute slots
     const booked = [{ startAt: new Date('2026-11-29T13:00:00Z'), endAt: new Date('2026-11-29T14:00:00Z') }];
     const free = generateSlots([rule], booked, now, 7, now).map((s) => s.startAt.toISOString());
-    expect(free).toEqual(['2026-11-29T14:00:00.000Z', '2026-11-29T14:30:00.000Z']);
+    expect(free).toEqual(['2026-11-29T14:00:00.000Z', '2026-11-29T14:15:00.000Z']);
   });
 });
 
