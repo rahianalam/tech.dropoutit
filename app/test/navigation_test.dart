@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:techdropout/core/auth.dart';
 import 'package:techdropout/core/router.dart';
+import 'package:techdropout/features/course/masterclass.dart';
 
 class _SignedOut extends AuthController {
   @override
@@ -67,6 +68,19 @@ void main() {
     await settle(tester);
     await back(tester);
     expect(_where(router), '/search');
+  });
+
+  testWidgets('the free masterclass lesson opens from Home without signing in', (tester) async {
+    await boot(tester);
+    router.go('/');
+    await settle(tester);
+    await tester.drag(find.byType(CustomScrollView), const Offset(0, -300));
+    await tester.pump(const Duration(seconds: 1));
+    await tester.tap(find.byIcon(Icons.play_circle_fill_rounded));
+    await settle(tester);
+    expect(find.text('Lesson 1.1: What is Digital Marketing?'), findsOneWidget);
+    await back(tester);
+    expect(_where(router), '/');
   });
 
   testWidgets('back from the login page lands on Home instead of closing the app', (tester) async {
