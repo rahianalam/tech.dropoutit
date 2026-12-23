@@ -42,6 +42,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to combine both in one strategy', 'দুটিকে কীভাবে এক পরিকল্পনায় মেলাবেন'),
     ],
   ),
+  (
+    title: 'Lesson 1.3: Types of Digital Marketing',
+    url: '$_repo/3aa87daebee35e71604d4e3ced5a2968eb72ff31/content/dm-masterclass/lesson-1-3/dm-masterclass-lesson-1-3.mp4',
+    minutes: 22,
+    points: [
+      ('The eight major types of digital marketing', 'ডিজিটাল মার্কেটিংয়ের প্রধান আটটি ধরন'),
+      ('What each one is best for', 'কোনটি কোন কাজে সবচেয়ে ভালো'),
+      ('How to measure each one', 'প্রতিটির ফলাফল কীভাবে মাপবেন'),
+      ('How they work together in one strategy', 'এক পরিকল্পনায় সবগুলো কীভাবে একসাথে কাজ করে'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

@@ -14,6 +14,7 @@ const prisma = new PrismaClient();
 const file = (commit: string, path: string) => `https://raw.githubusercontent.com/rahianalam/tech.dropoutit/${commit}/content/dm-masterclass/${path}`;
 const LESSON_1_1 = '24597a4fbb50bfe84755a5edbcd97118e3c05860';
 const LESSON_1_2 = '66a815a11276583b83b0bf3ab1b45f49100d9e37';
+const LESSON_1_3 = '3aa87daebee35e71604d4e3ced5a2968eb72ff31';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -33,6 +34,13 @@ const modules = [
         durationSec: 1168,
         content:
           'What traditional and digital marketing each do well, six major differences, a fashion launch planned both ways, how to read CTR, conversion rate, CPL and ROAS, and how to combine both in one integrated strategy.',
+      },
+      {
+        title: 'Lesson 1.3: Types of Digital Marketing',
+        mediaKey: file(LESSON_1_3, 'lesson-1-3/dm-masterclass-lesson-1-3.mp4'),
+        durationSec: 1325,
+        content:
+          'The eight major types of digital marketing: SEO, Google Ads, social media, content, email, video, influencer and affiliate marketing. What each is best for, how to measure it, and how an online electronics shop combines all eight in one strategy.',
       },
     ],
   },

@@ -1,0 +1,1253 @@
+1
+00:00:01,600 --> 00:00:04,046
+Right now, somewhere in the world,
+
+2
+00:00:04,046 --> 00:00:10,123
+an SEO specialist is studying the words
+that customers type into a search engine.
+
+3
+00:00:11,023 --> 00:00:14,696
+A social media manager
+is filming a short video.
+
+4
+00:00:14,696 --> 00:00:18,292
+A Google Ads specialist
+is checking a campaign.
+
+5
+00:00:18,292 --> 00:00:21,985
+A content writer is finishing a blog article.
+
+6
+00:00:22,885 --> 00:00:26,116
+An email marketer is
+comparing two newsletters.
+
+7
+00:00:26,116 --> 00:00:30,286
+And a business owner is looking
+at the website's results.
+
+8
+00:00:31,186 --> 00:00:36,760
+Six people, and six different jobs. But
+all of them work in digital marketing.
+
+9
+00:00:39,778 --> 00:00:44,365
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+10
+00:00:50,583 --> 00:00:55,320
+This is Lesson 1.3. Types
+of digital marketing.
+
+11
+00:00:59,787 --> 00:01:03,500
+Digital marketing is not a
+single marketing activity.
+
+12
+00:01:03,500 --> 00:01:06,793
+It consists of several
+specialised disciplines,
+
+13
+00:01:06,793 --> 00:01:10,896
+each designed to achieve
+different business objectives.
+
+14
+00:01:11,796 --> 00:01:16,342
+Today, we'll visit eight of them. For
+each one, listen for three things.
+
+15
+00:01:16,342 --> 00:01:20,253
+What is it? What is it best
+for? And how do we measure it?
+
+16
+00:01:25,721 --> 00:01:31,431
+The first discipline is Search Engine
+Optimisation, usually called SEO
+
+17
+00:01:32,331 --> 00:01:37,669
+SEO is the work of improving a website,
+so that search engines can find it,
+
+18
+00:01:37,669 --> 00:01:41,264
+understand it, and show
+it to the right people.
+
+19
+00:01:42,164 --> 00:01:47,107
+The results that appear without
+payment are called organic results.
+
+20
+00:01:47,107 --> 00:01:51,784
+So, in short, SEO means improving
+organic search visibility.
+
+21
+00:01:53,651 --> 00:01:58,661
+Let's watch it in action. A company
+director opens Google and types:
+
+22
+00:01:58,661 --> 00:02:01,858
+best digital marketing agency in London.
+
+23
+00:02:02,758 --> 00:02:08,004
+The results page may show advertisements,
+and they are labelled as sponsored.
+
+24
+00:02:08,004 --> 00:02:12,615
+It also shows organic results,
+and nobody can buy a place there.
+
+25
+00:02:13,515 --> 00:02:18,233
+One agency appears because its
+page answers the question well.
+
+26
+00:02:18,233 --> 00:02:23,181
+It explains its services clearly,
+it shows examples of real work,
+
+27
+00:02:23,181 --> 00:02:26,779
+and it makes its London office easy to find.
+
+28
+00:02:27,679 --> 00:02:31,213
+The director clicks, reads,
+and asks for a meeting.
+
+29
+00:02:31,213 --> 00:02:37,076
+The agency didn't pay for that click. But
+it did invest time, skill and patience.
+
+30
+00:02:38,943 --> 00:02:42,788
+So what does an SEO specialist actually do?
+
+31
+00:02:43,688 --> 00:02:49,406
+Keyword research finds the words and
+questions that customers really use.
+
+32
+00:02:50,306 --> 00:02:54,020
+Website optimisation gives
+each page a clear title,
+
+33
+00:02:54,020 --> 00:02:58,058
+helpful headings, and content
+that is worth reading.
+
+34
+00:02:58,958 --> 00:03:04,965
+A technical audit checks the parts that
+visitors don't notice until they go wrong:
+
+35
+00:03:04,965 --> 00:03:10,197
+slow pages, broken links, and pages
+that are hard to use on a phone.
+
+36
+00:03:11,097 --> 00:03:15,771
+And analytics show whether organic
+visits are growing over time.
+
+37
+00:03:17,639 --> 00:03:23,846
+SEO is best for steady, long-term visibility
+when people are already searching.
+
+38
+00:03:24,746 --> 00:03:27,278
+Keep in mind that it can take months,
+
+39
+00:03:27,278 --> 00:03:31,497
+and no honest specialist can
+guarantee the first position.
+
+40
+00:03:32,397 --> 00:03:38,009
+Measure it with organic visits, search
+positions, and the enquiries that follow.
+
+41
+00:03:43,477 --> 00:03:47,640
+SEO earns its place. Our
+second discipline pays for it.
+
+42
+00:03:47,640 --> 00:03:53,718
+This is search engine advertising, and
+the best-known platform is Google Ads.
+
+43
+00:03:54,618 --> 00:03:58,259
+Google Ads means paid search visibility.
+
+44
+00:03:59,159 --> 00:04:03,786
+Here's the idea. An advertiser
+chooses keywords, writes adverts,
+
+45
+00:04:03,786 --> 00:04:06,823
+and sets a budget. When somebody searches,
+
+46
+00:04:06,823 --> 00:04:12,423
+an automatic auction decides which
+adverts may appear, and in which order.
+
+47
+00:04:13,323 --> 00:04:18,385
+The bid matters. The quality of the
+advert and the web page matters too.
+
+48
+00:04:18,385 --> 00:04:22,112
+And so does the context,
+such as the person's search,
+
+49
+00:04:22,112 --> 00:04:24,612
+their location and their device.
+
+50
+00:04:25,512 --> 00:04:28,187
+So the highest bid doesn't always win.
+
+51
+00:04:28,187 --> 00:04:33,788
+And in many search campaigns, the
+advertiser pays only when somebody clicks.
+
+52
+00:04:35,655 --> 00:04:40,268
+Imagine that it's nine o'clock in the
+evening, and water is running across
+
+53
+00:04:40,268 --> 00:04:45,069
+your kitchen floor. You don't want to
+read a long article. You want help.
+
+54
+00:04:45,969 --> 00:04:49,696
+You search for an emergency
+plumber near you. At the top,
+
+55
+00:04:49,696 --> 00:04:54,274
+you see an advert from Sample Street
+Plumbing, our fictional business.
+
+56
+00:04:54,274 --> 00:04:57,467
+You tap to call, and a plumber is on the way.
+
+57
+00:04:58,367 --> 00:05:00,720
+That's the power of high intent.
+
+58
+00:05:00,720 --> 00:05:05,086
+The advert met a real need,
+at the exact moment of need.
+
+59
+00:05:06,954 --> 00:05:10,083
+Behind that advert, there's a campaign.
+
+60
+00:05:10,983 --> 00:05:13,758
+The campaign dashboard brings the budget,
+
+61
+00:05:13,758 --> 00:05:17,393
+the adverts and the results
+together in one place.
+
+62
+00:05:18,293 --> 00:05:23,014
+In keyword research, the plumber
+chooses phrases such as emergency
+
+63
+00:05:23,014 --> 00:05:28,557
+plumber and burst pipe repair, and
+excludes phrases such as plumbing jobs.
+
+64
+00:05:29,457 --> 00:05:34,347
+In a responsive search advert, you write
+several headlines and descriptions,
+
+65
+00:05:34,347 --> 00:05:37,686
+and Google tests different
+combinations of them.
+
+66
+00:05:38,586 --> 00:05:42,557
+And the performance report shows
+which searches brought calls,
+
+67
+00:05:42,557 --> 00:05:44,472
+and which only cost money.
+
+68
+00:05:46,339 --> 00:05:50,884
+Google Ads is best for reaching
+people who are ready to act.
+
+69
+00:05:51,784 --> 00:05:56,068
+Keep in mind that when the budget
+stops, the adverts stop too.
+
+70
+00:05:56,968 --> 00:06:01,955
+Measure it with clicks, conversions,
+and the cost of each conversion.
+
+71
+00:06:07,422 --> 00:06:11,510
+Search marketing answers people
+who are looking for something.
+
+72
+00:06:11,510 --> 00:06:15,531
+Social media marketing reaches
+them while they're connecting,
+
+73
+00:06:15,531 --> 00:06:17,297
+relaxing and exploring.
+
+74
+00:06:18,120 --> 00:06:23,500
+Social media marketing means audience
+engagement, plus brand growth.
+
+75
+00:06:24,323 --> 00:06:26,828
+Let's follow a small pottery studio,
+
+76
+00:06:26,828 --> 00:06:30,907
+another fictional business,
+as it visits six platforms.
+
+77
+00:06:32,662 --> 00:06:36,394
+On Facebook, a business page
+holds the opening hours,
+
+78
+00:06:36,394 --> 00:06:39,531
+the events, the reviews and the messages.
+
+79
+00:06:40,354 --> 00:06:43,327
+On Instagram, a professional account shows
+
+80
+00:06:43,327 --> 00:06:47,047
+the finished pieces in
+pictures and short videos.
+
+81
+00:06:47,869 --> 00:06:52,359
+On LinkedIn, a company page
+speaks to a professional audience.
+
+82
+00:06:52,359 --> 00:06:56,809
+Here, the studio offers team
+workshops to local companies.
+
+83
+00:06:57,632 --> 00:07:03,057
+On TikTok, a short vertical video
+shows a bowl taking shape on the wheel.
+
+84
+00:07:03,879 --> 00:07:09,312
+On YouTube, the channel holds longer
+lessons that people can find for years.
+
+85
+00:07:10,135 --> 00:07:14,632
+And on Pinterest, people save
+ideas for a home they are planning.
+
+86
+00:07:15,455 --> 00:07:18,081
+It's the same studio and the same clay,
+
+87
+00:07:18,081 --> 00:07:21,697
+but each platform needs a
+different kind of story.
+
+88
+00:07:23,453 --> 00:07:26,367
+Social media works in two ways.
+
+89
+00:07:27,190 --> 00:07:32,320
+Organic social media is what you
+publish without paying for distribution:
+
+90
+00:07:32,320 --> 00:07:35,271
+posts, stories, replies and conversations.
+
+91
+00:07:35,271 --> 00:07:40,932
+It builds a relationship, but only some
+of your followers will see each post.
+
+92
+00:07:41,755 --> 00:07:47,297
+Paid social media advertising puts a
+message in front of a chosen audience,
+
+93
+00:07:47,297 --> 00:07:50,326
+by location, by interest or by behaviour.
+
+94
+00:07:50,326 --> 00:07:54,049
+It brings reach quickly,
+but it needs a budget.
+
+95
+00:07:54,872 --> 00:07:56,782
+The two work well together.
+
+96
+00:07:56,782 --> 00:08:02,621
+A post that people already enjoy is often
+a good candidate for a paid campaign.
+
+97
+00:08:04,376 --> 00:08:07,854
+What can a business gain?
+First, brand awareness.
+
+98
+00:08:07,854 --> 00:08:11,582
+People begin to recognise
+the name and the style.
+
+99
+00:08:12,405 --> 00:08:16,755
+Second, community engagement.
+The studio asks a question,
+
+100
+00:08:16,755 --> 00:08:20,134
+customers answer, and the studio replies.
+
+101
+00:08:20,957 --> 00:08:23,078
+And third, lead generation.
+
+102
+00:08:23,078 --> 00:08:28,121
+Somebody fills in a short form,
+to ask about a weekend class.
+
+103
+00:08:29,876 --> 00:08:36,386
+Good social media rarely happens by accident.
+Professionals use a content calendar.
+
+104
+00:08:37,208 --> 00:08:41,894
+On Monday, a tip. On Wednesday,
+a story from behind the scenes.
+
+105
+00:08:41,894 --> 00:08:46,829
+On Friday, a customer's question.
+And on Sunday, an invitation.
+
+106
+00:08:47,652 --> 00:08:51,895
+Notice that only one of those
+four is asking for a sale.
+
+107
+00:08:53,650 --> 00:08:58,872
+Social media is best for awareness,
+for community and for discovery.
+
+108
+00:08:59,695 --> 00:09:03,070
+Keep in mind that you
+don't need every platform.
+
+109
+00:09:03,070 --> 00:09:06,133
+Choose the ones that your customers use.
+
+110
+00:09:06,955 --> 00:09:12,067
+Measure it with reach, engagement and
+leads, and not only with followers.
+
+111
+00:09:17,422 --> 00:09:20,748
+Now, what do you actually
+say on all these channels?
+
+112
+00:09:20,748 --> 00:09:23,300
+That's the job of content marketing.
+
+113
+00:09:24,200 --> 00:09:30,061
+Content marketing attracts people by
+being useful before asking them to buy.
+
+114
+00:09:30,961 --> 00:09:35,592
+Think of it as value, plus
+trust, plus customer education.
+
+115
+00:09:37,460 --> 00:09:43,281
+Imagine a small coffee company that
+sells beans online. What could it create?
+
+116
+00:09:44,181 --> 00:09:48,377
+A blog article explains how
+to make better coffee at home.
+
+117
+00:09:48,377 --> 00:09:51,850
+An educational video
+demonstrates the technique.
+
+118
+00:09:51,850 --> 00:09:56,224
+An infographic compares four
+brewing methods at a glance.
+
+119
+00:09:57,124 --> 00:10:01,348
+A product guide helps a customer
+to choose the right beans.
+
+120
+00:10:01,348 --> 00:10:05,215
+A case study shows how a
+local café improved its menu.
+
+121
+00:10:05,215 --> 00:10:10,548
+And a downloadable recipe book gives
+people a good reason to subscribe.
+
+122
+00:10:11,448 --> 00:10:16,959
+None of these says, buy now. All of them
+help the customer to feel ready to buy.
+
+123
+00:10:18,826 --> 00:10:23,120
+Behind every good piece, there's
+a process with six steps.
+
+124
+00:10:24,020 --> 00:10:28,293
+Research the questions that
+customers ask. Plan the topics,
+
+125
+00:10:28,293 --> 00:10:31,914
+the formats and the dates.
+Write for people first,
+
+126
+00:10:31,914 --> 00:10:35,423
+and use SEO so that the article can be found.
+
+127
+00:10:36,323 --> 00:10:41,182
+Tell a story, because people remember
+people, and not lists of features.
+
+128
+00:10:41,182 --> 00:10:44,758
+Distribute it through search,
+social media and email.
+
+129
+00:10:44,758 --> 00:10:48,315
+And then analyse the
+performance, and improve it.
+
+130
+00:10:49,215 --> 00:10:51,757
+Many beginners stop after step three.
+
+131
+00:10:51,757 --> 00:10:56,197
+They publish, and hope. But
+distribution is half of the work.
+
+132
+00:10:58,065 --> 00:11:01,748
+Content marketing is best
+for education, for trust,
+
+133
+00:11:01,748 --> 00:11:05,176
+and for products that need some explanation.
+
+134
+00:11:06,076 --> 00:11:11,738
+Keep in mind that one excellent
+article can do more than ten thin ones.
+
+135
+00:11:12,638 --> 00:11:18,001
+Measure it with reading time, returning
+visitors, and the leads that it brings.
+
+136
+00:11:23,468 --> 00:11:27,548
+Our fifth discipline is one
+of the oldest on the internet,
+
+137
+00:11:27,548 --> 00:11:30,221
+and it's still one of the most useful.
+
+138
+00:11:30,221 --> 00:11:34,550
+Email marketing is customer
+communication, plus retention.
+
+139
+00:11:35,420 --> 00:11:39,190
+On social media, a platform
+decides who sees your post.
+
+140
+00:11:39,190 --> 00:11:44,056
+With email, people have given you
+permission to write to them directly.
+
+141
+00:11:44,056 --> 00:11:48,281
+Respect that permission, and
+always make it easy to leave.
+
+142
+00:11:50,105 --> 00:11:53,918
+Let's look over the shoulder
+of an online bookshop.
+
+143
+00:11:54,788 --> 00:11:57,535
+First, the team creates a newsletter:
+
+144
+00:11:57,535 --> 00:12:01,868
+one clear subject line, one
+main story, and one button.
+
+145
+00:12:02,738 --> 00:12:07,428
+Next comes the subscriber list, with
+the people who chose to join it.
+
+146
+00:12:08,298 --> 00:12:11,466
+Segmentation divides that list into groups,
+
+147
+00:12:11,466 --> 00:12:17,685
+so that new parents and crime-fiction fans
+don't receive the same recommendation.
+
+148
+00:12:18,555 --> 00:12:22,883
+And the analytics show who opened,
+who clicked and who ordered.
+
+149
+00:12:24,707 --> 00:12:28,970
+Now, the clever part. Somebody
+joins the list. Straight away,
+
+150
+00:12:28,970 --> 00:12:34,351
+a welcome email says thank you. Two days
+later, another one shares the team's
+
+151
+00:12:34,351 --> 00:12:39,913
+favourite books. And a week later, a
+third offers a personal recommendation.
+
+152
+00:12:40,783 --> 00:12:43,971
+If the reader orders,
+they receive a thank-you.
+
+153
+00:12:43,971 --> 00:12:47,682
+If not, they simply receive
+the next useful letter.
+
+154
+00:12:48,552 --> 00:12:51,129
+This is called an automated workflow.
+
+155
+00:12:51,129 --> 00:12:55,280
+You build it once, and it
+welcomes every new subscriber.
+
+156
+00:12:57,104 --> 00:13:01,756
+Email is best for nurturing leads,
+and for bringing customers back.
+
+157
+00:13:02,626 --> 00:13:08,320
+Keep in mind that sending too often is
+the fastest way to lose a subscriber.
+
+158
+00:13:09,190 --> 00:13:12,603
+Measure it with clicks,
+orders and unsubscribes.
+
+159
+00:13:12,603 --> 00:13:18,044
+Treat open rates with care, because
+some email apps make them unreliable.
+
+160
+00:13:23,468 --> 00:13:26,576
+Discipline number six is video marketing.
+
+161
+00:13:26,576 --> 00:13:30,312
+It means visual storytelling, plus engagement.
+
+162
+00:13:31,212 --> 00:13:35,633
+Some things are simply easier
+to understand when you see them.
+
+163
+00:13:35,633 --> 00:13:39,055
+A page can describe how
+a folding bicycle works.
+
+164
+00:13:39,055 --> 00:13:41,943
+A video can show you, in ten seconds.
+
+165
+00:13:43,810 --> 00:13:47,116
+Here are six forms that you'll meet at work.
+
+166
+00:13:48,016 --> 00:13:52,406
+Educational videos on YouTube
+answer a question in depth.
+
+167
+00:13:52,406 --> 00:13:56,507
+Product demonstrations
+show the real thing in use.
+
+168
+00:13:57,407 --> 00:14:02,366
+Instagram Reels, TikTok videos and
+YouTube Shorts are short and vertical,
+
+169
+00:14:02,366 --> 00:14:05,266
+and they're made for a quick discovery.
+
+170
+00:14:06,166 --> 00:14:10,121
+And customer testimonials
+let a real customer explain,
+
+171
+00:14:10,121 --> 00:14:14,765
+in their own words, what changed
+for them. Never invent one.
+
+172
+00:14:16,633 --> 00:14:21,939
+You don't need a film studio. A good
+marketing video needs three things.
+
+173
+00:14:22,839 --> 00:14:27,828
+A clear opening, because people
+decide very quickly whether to stay.
+
+174
+00:14:27,828 --> 00:14:30,469
+One idea, shown and not only spoken.
+
+175
+00:14:30,469 --> 00:14:34,386
+And one next step, so the
+viewer knows what to do.
+
+176
+00:14:35,286 --> 00:14:39,350
+Add subtitles as well. They help
+people who can't hear the sound,
+
+177
+00:14:39,350 --> 00:14:42,413
+and people who are watching on a quiet train.
+
+178
+00:14:44,281 --> 00:14:50,098
+Video is best for product understanding,
+for engagement and for brand awareness.
+
+179
+00:14:50,998 --> 00:14:57,434
+Keep in mind that a useful, simple video
+beats an expensive one with nothing to say.
+
+180
+00:14:58,334 --> 00:15:03,472
+Measure it with watch time, completed
+views, and the actions that follow.
+
+181
+00:15:08,939 --> 00:15:12,492
+The last two disciplines
+borrow trust from other people.
+
+182
+00:15:12,492 --> 00:15:16,421
+They are often confused, so
+let's take them one at a time.
+
+183
+00:15:17,321 --> 00:15:21,288
+Influencer marketing is a
+collaboration between a brand
+
+184
+00:15:21,288 --> 00:15:25,505
+and a creator whose audience
+is relevant to that brand.
+
+185
+00:15:26,405 --> 00:15:30,408
+Here, a technology creator
+reviews a pair of headphones.
+
+186
+00:15:30,408 --> 00:15:33,696
+The brand supplied the product and paid a fee,
+
+187
+00:15:33,696 --> 00:15:37,878
+so the video is clearly
+labelled as a paid partnership.
+
+188
+00:15:38,778 --> 00:15:42,817
+That label isn't optional
+politeness. In many countries,
+
+189
+00:15:42,817 --> 00:15:47,899
+advertising rules require it, and
+it protects the audience's trust.
+
+190
+00:15:49,766 --> 00:15:55,100
+Affiliate marketing is based on
+referrals. A partner recommends a product,
+
+191
+00:15:55,100 --> 00:15:59,963
+and earns a commission when that
+recommendation leads to a sale.
+
+192
+00:16:00,863 --> 00:16:06,303
+It begins on the partner's website. A
+review article compares several headphones.
+
+193
+00:16:06,303 --> 00:16:10,870
+Each link carries a unique tracking
+code. A reader follows the link,
+
+194
+00:16:10,870 --> 00:16:15,419
+and buys. And the commission
+appears in the partner's dashboard.
+
+195
+00:16:16,319 --> 00:16:20,407
+Affiliates should tell their
+readers about the commission, too.
+
+196
+00:16:22,275 --> 00:16:25,763
+So, what's the difference?
+With influencer marketing,
+
+197
+00:16:25,763 --> 00:16:28,198
+you mainly pay for the collaboration.
+
+198
+00:16:28,198 --> 00:16:32,134
+With affiliate marketing, you
+mainly pay for the result.
+
+199
+00:16:33,034 --> 00:16:39,116
+One is measured by reach and engagement.
+The other is measured by referred sales.
+
+200
+00:16:40,016 --> 00:16:44,970
+And sometimes they meet, when a
+creator shares a tracking link as well.
+
+201
+00:16:46,838 --> 00:16:52,121
+Both are best for reaching people who
+already trust somebody else's opinion.
+
+202
+00:16:53,021 --> 00:16:56,599
+Keep in mind that relevance
+matters more than fame.
+
+203
+00:16:56,599 --> 00:16:59,825
+A small creator with the right audience can be
+
+204
+00:16:59,825 --> 00:17:03,512
+worth more than a famous
+name with the wrong one.
+
+205
+00:17:04,412 --> 00:17:09,573
+And measure both with sales and new
+customers, wherever you can trace them.
+
+206
+00:17:15,041 --> 00:17:19,422
+You now know all eight. But in
+real life, they work as a team.
+
+207
+00:17:20,322 --> 00:17:25,224
+Meet Fictronics, an online electronics
+shop. It's a fictional company,
+
+208
+00:17:25,224 --> 00:17:29,605
+and it's about to launch a new
+pair of wireless headphones.
+
+209
+00:17:30,505 --> 00:17:34,165
+The team has one objective:
+to grow online sales,
+
+210
+00:17:34,165 --> 00:17:37,702
+without losing the customers it already has.
+
+211
+00:17:39,569 --> 00:17:42,217
+Let's give every channel a job.
+
+212
+00:17:43,117 --> 00:17:45,079
+SEO brings organic traffic.
+
+213
+00:17:45,079 --> 00:17:50,923
+People who search for how to choose
+wireless headphones find a helpful guide.
+
+214
+00:17:51,823 --> 00:17:54,740
+Google Ads brings high-intent paid traffic,
+
+215
+00:17:54,740 --> 00:17:58,992
+from people who are ready to
+buy wireless headphones today.
+
+216
+00:17:59,892 --> 00:18:05,917
+Social media builds awareness and engagement,
+with pictures, questions and answers.
+
+217
+00:18:06,817 --> 00:18:08,963
+Content marketing educates.
+
+218
+00:18:08,963 --> 00:18:14,141
+A comparison article explains
+battery life, comfort and sound.
+
+219
+00:18:15,041 --> 00:18:20,907
+Email marketing brings customers back,
+with care tips first, and an offer later.
+
+220
+00:18:21,807 --> 00:18:28,094
+Video marketing demonstrates the product.
+You can see how it folds, and how it fits.
+
+221
+00:18:28,994 --> 00:18:33,594
+Influencer marketing helps new
+people to discover the headphones,
+
+222
+00:18:33,594 --> 00:18:36,533
+through a creator they already follow.
+
+223
+00:18:37,433 --> 00:18:43,079
+And affiliate marketing brings referral
+sales, from trusted review websites.
+
+224
+00:18:44,947 --> 00:18:47,785
+Put them together, and you have one system.
+
+225
+00:18:47,785 --> 00:18:52,392
+Eight channels, all supporting the
+same business growth objective.
+
+226
+00:18:53,292 --> 00:18:58,581
+Now follow one customer. She sees a
+creator's video, searches for a review,
+
+227
+00:18:58,581 --> 00:19:03,486
+reads the guide, and joins the
+email list. A week later, she buys.
+
+228
+00:19:04,386 --> 00:19:09,123
+Which channel made the sale? The honest
+answer is that several of them did.
+
+229
+00:19:09,123 --> 00:19:13,731
+That's why we measure the whole
+journey, and not only the last click.
+
+230
+00:19:15,598 --> 00:19:19,751
+Does every business need all
+eight on the first day? No.
+
+231
+00:19:20,651 --> 00:19:22,222
+Start with the objective.
+
+232
+00:19:22,222 --> 00:19:26,807
+Then choose one or two channels that
+match your customer and your budget.
+
+233
+00:19:26,807 --> 00:19:28,754
+Do them well, and measure them.
+
+234
+00:19:28,754 --> 00:19:32,585
+And add the next channel when
+the first ones are working.
+
+235
+00:19:33,485 --> 00:19:36,646
+A small team that manages
+two channels properly
+
+236
+00:19:36,646 --> 00:19:40,394
+will usually do better than
+one that neglects eight.
+
+237
+00:19:45,861 --> 00:19:48,364
+Let's review the eight disciplines.
+
+238
+00:19:49,264 --> 00:19:53,634
+SEO earns visibility in
+search. Google Ads pays for it,
+
+239
+00:19:53,634 --> 00:19:59,049
+at the moment of need. Social
+media marketing builds a community.
+
+240
+00:19:59,949 --> 00:20:03,131
+Content marketing teaches and earns trust.
+
+241
+00:20:03,131 --> 00:20:06,541
+Email marketing keeps the relationship alive.
+
+242
+00:20:06,541 --> 00:20:09,974
+Video marketing shows, and not only tells.
+
+243
+00:20:10,874 --> 00:20:17,552
+Influencer marketing works with creators.
+And affiliate marketing rewards referrals.
+
+244
+00:20:19,419 --> 00:20:23,900
+Now, a quick check. Think of your
+own answer before you hear mine.
+
+245
+00:20:24,800 --> 00:20:27,733
+Somebody is locked out of their house tonight.
+
+246
+00:20:27,733 --> 00:20:30,283
+Which channel should a locksmith choose?
+
+247
+00:20:30,283 --> 00:20:33,594
+Probably Google Ads,
+because the need is urgent.
+
+248
+00:20:34,494 --> 00:20:38,523
+A software company has a
+product that's hard to explain.
+
+249
+00:20:38,523 --> 00:20:43,665
+Content marketing and video marketing
+can teach people how it works.
+
+250
+00:20:44,565 --> 00:20:48,078
+A shop wants last year's
+customers to come back.
+
+251
+00:20:48,078 --> 00:20:51,401
+Email marketing is a natural first choice.
+
+252
+00:20:52,301 --> 00:20:54,958
+There can be more than one good answer.
+
+253
+00:20:54,958 --> 00:20:58,547
+What matters is that you
+can explain your reason.
+
+254
+00:21:00,415 --> 00:21:03,826
+Before the next lesson, here's your exercise.
+
+255
+00:21:04,726 --> 00:21:07,158
+Choose a business that you know well.
+
+256
+00:21:07,158 --> 00:21:10,905
+Find three of the eight
+disciplines that it already uses.
+
+257
+00:21:10,905 --> 00:21:13,272
+Then choose one that it doesn't use,
+
+258
+00:21:13,272 --> 00:21:17,005
+and write two sentences to
+explain why it might help.
+
+259
+00:21:18,873 --> 00:21:21,937
+And here is the thought to take with you.
+
+260
+00:21:22,837 --> 00:21:26,807
+Every digital marketing channel
+has a different purpose.
+
+261
+00:21:27,707 --> 00:21:32,869
+The skill of a professional digital
+marketer is knowing which channel to use,
+
+262
+00:21:32,869 --> 00:21:36,471
+when to use it and how to
+measure its performance.
+
+263
+00:21:40,538 --> 00:21:46,334
+In Lesson 1.4, we'll look at how
+digital marketing works, step by step.
+
+264
+00:21:47,234 --> 00:21:50,346
+Thank you for learning with
+me. I'll see you there.

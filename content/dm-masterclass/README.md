@@ -4,6 +4,7 @@
 | --- | --- | --- | --- |
 | 1.1 What is Digital Marketing? (18:00, 1080p) | [dm-masterclass-lesson-1-1.mp4](lesson-1-1/dm-masterclass-lesson-1-1.mp4) | [lesson-1-1.srt](lesson-1-1/lesson-1-1.srt) (also burned in) | [CREDITS.md](lesson-1-1/CREDITS.md) |
 | 1.2 Traditional Marketing vs Digital Marketing (19:28, 1080p) | [dm-masterclass-lesson-1-2.mp4](lesson-1-2/dm-masterclass-lesson-1-2.mp4) | [lesson-1-2.srt](lesson-1-2/lesson-1-2.srt) (also burned in) | [CREDITS.md](lesson-1-2/CREDITS.md) |
+| 1.3 Types of Digital Marketing (22:05, 1080p) | [dm-masterclass-lesson-1-3.mp4](lesson-1-3/dm-masterclass-lesson-1-3.mp4) | [lesson-1-3.srt](lesson-1-3/lesson-1-3.srt) (also burned in) | [CREDITS.md](lesson-1-3/CREDITS.md) |
 
 The videos are in git only so that they have a public link while the server is offline. GitHub refuses files over 100 MB and every video stays in the history, so once the server is running, upload lessons through the admin panel (server storage) instead.
 
