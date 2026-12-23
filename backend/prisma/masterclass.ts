@@ -16,6 +16,7 @@ const LESSON_1_1 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const LESSON_1_2 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const LESSON_1_3 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const LESSON_1_4 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
+const LESSON_1_5 = 'bb64e32ea025e7a3bd5eca655cec4e4c63250348';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -49,6 +50,13 @@ const modules = [
         durationSec: 1400,
         content:
           'The complete digital marketing process, from a clear business objective to audience research, channel selection, marketing assets, website traffic, leads, sales and customer retention, followed through one fictional London plumbing company, with a worked example of conversion rate, cost per lead and customer acquisition cost.',
+      },
+      {
+        title: 'Lesson 1.5: B2B vs B2C Marketing',
+        mediaKey: file(LESSON_1_5, 'lesson-1-5/dm-masterclass-lesson-1-5.mp4'),
+        durationSec: 1407,
+        content:
+          'What business-to-business and business-to-consumer marketing mean, six key differences in one comparison table, how each type of buyer decides, and a complete example strategy for each: a fictional SEO agency and a fictional fashion brand, followed by a side-by-side case study.',
       },
     ],
   },
