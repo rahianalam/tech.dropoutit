@@ -47,20 +47,47 @@ jobs:
         run: |
           echo "$KEYSTORE" | base64 -d > android/app/upload-keystore.jks
           printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=upload-keystore.jks\n' "$STORE_PASSWORD" "$KEY_PASSWORD" "$KEY_ALIAS" > android/key.properties
-      - run: flutter build apk --release --dart-define=API_URL=$API_URL --dart-define=STORE_BUILD=true $DEFINES --build-number=${{ github.run_number }}
+      # Two compact APKs (see compactApk in android/app/build.gradle.kts):
+      #   tech-dropout.apk        every Android phone, 32-bit and 64-bit
+      #   tech-dropout-64bit.apk  64-bit phones only, the smallest download
+      # Debug symbols are kept out of the app and saved as an artifact, to read crash reports with.
+      - name: Build APKs
+        run: |
+          build() {
+            flutter build apk --release --target-platform "$1" --split-debug-info="build/symbols/$2" \
+              --android-project-arg=compactApk=true --dart-define=API_URL=$API_URL --dart-define=STORE_BUILD=true \
+              $DEFINES --build-number=${{ github.run_number }}
+            cp build/app/outputs/flutter-apk/app-release.apk "build/apk/$2.apk"
+          }
+          mkdir -p build/apk
+          build android-arm64 tech-dropout-64bit
+          build android-arm,android-arm64 tech-dropout
+      - name: Check APK contents and size
+        run: |
+          for f in tech-dropout:"arm64-v8a armeabi-v7a" tech-dropout-64bit:arm64-v8a; do
+            apk="build/apk/${f%%:*}.apk"
+            abis=$(unzip -Z1 "$apk" 'lib/*' | cut -d/ -f2 | sort -u | xargs)
+            size=$(stat -c%s "$apk")
+            echo "$apk: $size bytes, $abis"
+            echo "- ${apk##*/}: $((size / 1000000)) MB ($abis)" >> "$GITHUB_STEP_SUMMARY"
+            unzip -v "$apk" 'lib/*' 'assets/flutter_assets/assets/*' classes.dex
+            [ "$abis" = "${f#*:}" ] || { echo "::error::$apk has the wrong CPU types: $abis"; exit 1; }
+            [ "$size" -lt 30000000 ] || { echo "::error::$apk is over 30 MB"; exit 1; }
+          done
       - uses: actions/upload-artifact@v4
-        with: { name: tech-dropout-apk, path: app/build/app/outputs/flutter-apk/app-release.apk, retention-days: 14 }
+        with: { name: tech-dropout-apk, path: app/build/apk/*.apk, retention-days: 14 }
       - if: github.event_name != 'pull_request'
-        run: flutter build appbundle --release --dart-define=API_URL=$API_URL --dart-define=STORE_BUILD=true $DEFINES --build-number=${{ github.run_number }}
+        run: flutter build appbundle --release --split-debug-info=build/symbols/play-store --dart-define=API_URL=$API_URL --dart-define=STORE_BUILD=true $DEFINES --build-number=${{ github.run_number }}
       - if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with: { name: tech-dropout-aab, path: app/build/app/outputs/bundle/release/app-release.aab, retention-days: 30 }
+      - uses: actions/upload-artifact@v4
+        with: { name: debug-symbols, path: app/build/symbols, retention-days: 90 }
       - name: Publish APK as the android-latest release
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
-          cp build/app/outputs/flutter-apk/app-release.apk tech-dropout.apk
           gh release delete android-latest --yes --cleanup-tag || true
-          gh release create android-latest tech-dropout.apk --target "$GITHUB_SHA" --latest \
+          gh release create android-latest build/apk/tech-dropout.apk build/apk/tech-dropout-64bit.apk --target "$GITHUB_SHA" --latest \
             --title "Android app (latest, build ${{ github.run_number }})" \
-            --notes "Latest Android test build from main (${GITHUB_SHA::7}). Download tech-dropout.apk below and open it on your phone to install."
+            --notes "Latest Android test build from main (${GITHUB_SHA::7}). Download tech-dropout.apk below and open it on your phone to install. tech-dropout-64bit.apk is a smaller file for 64-bit phones."

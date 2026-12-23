@@ -50,6 +50,21 @@ android {
         }
     }
 
+    // Direct-download APKs are built with -PcompactApk=true, which zips the native code and
+    // roughly halves the file. Play Store bundles leave it off: Play compresses downloads itself.
+    if (providers.gradleProperty("compactApk").orNull == "true") {
+        packaging.jniLibs.useLegacyPackaging = true
+        // Plugins bring their libraries for every CPU type. Keep only the types the app itself is
+        // built for: otherwise the APK installs on a phone it can't run on and crashes at start.
+        val built = (providers.gradleProperty("target-platform").orNull ?: "").split(",")
+        mapOf(
+            "android-arm" to "armeabi-v7a",
+            "android-arm64" to "arm64-v8a",
+            "android-x64" to "x86_64",
+            "android-x86" to "x86",
+        ).filterKeys { it !in built }.values.forEach { packaging.jniLibs.excludes += "**/$it/**" }
+    }
+
     buildTypes {
         release {
             // Without key.properties the release build is signed with the debug key:
