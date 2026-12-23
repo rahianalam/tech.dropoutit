@@ -1,0 +1,1419 @@
+1
+00:00:01,600 --> 00:00:07,488
+Imagine someone needs a new laptop. They
+search on Google, watch YouTube reviews,
+
+2
+00:00:07,488 --> 00:00:12,900
+compare different brands, visit online
+stores and finally purchase one.
+
+3
+00:00:14,767 --> 00:00:17,031
+But here's an important question.
+
+4
+00:00:17,031 --> 00:00:21,464
+Does that person buy immediately
+after discovering a product?
+
+5
+00:00:22,364 --> 00:00:24,128
+Usually, no.
+
+6
+00:00:25,028 --> 00:00:30,219
+Customers go through several stages
+before making a purchasing decision.
+
+7
+00:00:30,219 --> 00:00:36,526
+Understanding these stages is one of the
+most important skills in digital marketing.
+
+8
+00:00:39,544 --> 00:00:44,131
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+9
+00:00:50,348 --> 00:00:55,362
+This is Lesson 1.8. Understanding
+the marketing funnel.
+
+10
+00:00:59,830 --> 00:01:04,127
+In this lesson, we're going to
+explore the marketing funnel,
+
+11
+00:01:04,127 --> 00:01:06,276
+including TOFU, MOFU and BOFU,
+
+12
+00:01:06,276 --> 00:01:09,499
+and understand how businesses guide potential
+
+13
+00:01:09,499 --> 00:01:12,542
+customers from awareness to conversion.
+
+14
+00:01:13,442 --> 00:01:17,067
+Then we'll follow one customer
+through a complete journey,
+
+15
+00:01:17,067 --> 00:01:20,443
+and we'll build a funnel
+plan together, on screen.
+
+16
+00:01:25,910 --> 00:01:28,372
+So, what is a marketing funnel?
+
+17
+00:01:29,272 --> 00:01:33,754
+A marketing funnel is a framework
+that explains how potential
+
+18
+00:01:33,754 --> 00:01:39,295
+customers move from discovering a
+business to becoming paying customers.
+
+19
+00:01:40,195 --> 00:01:45,347
+It is called a funnel because many
+people may initially discover a brand,
+
+20
+00:01:45,347 --> 00:01:48,632
+but fewer will eventually become customers.
+
+21
+00:01:50,499 --> 00:01:55,375
+Think about a busy shopping street.
+Many people walk past a shop window.
+
+22
+00:01:55,375 --> 00:01:58,355
+Some of them stop and look. A few go inside,
+
+23
+00:01:58,355 --> 00:02:02,330
+and ask a question. And a
+smaller number buy something.
+
+24
+00:02:03,230 --> 00:02:06,959
+That isn't a failure. Not
+everybody needs a laptop today.
+
+25
+00:02:06,959 --> 00:02:12,246
+The funnel simply helps you to see where
+people are, and what they need next.
+
+26
+00:02:14,113 --> 00:02:15,825
+Why do businesses use it?
+
+27
+00:02:15,825 --> 00:02:20,114
+Because the marketing funnel
+helps them to do three things.
+
+28
+00:02:21,014 --> 00:02:25,087
+Understand customer behaviour.
+Identify opportunities.
+
+29
+00:02:25,087 --> 00:02:29,787
+And create the right marketing
+messages, at the right time.
+
+30
+00:02:31,654 --> 00:02:35,130
+The three commonly used funnel stages are:
+
+31
+00:02:36,030 --> 00:02:39,550
+Number one. TOFU, the top
+of the funnel. Number two.
+
+32
+00:02:39,550 --> 00:02:45,283
+MOFU, the middle of the funnel. And number
+three. BOFU, the bottom of the funnel.
+
+33
+00:02:46,183 --> 00:02:52,911
+Some businesses also extend the model, to
+include retention, loyalty and advocacy.
+
+34
+00:02:54,778 --> 00:02:59,067
+One honest note before we go
+deeper. The funnel is a model.
+
+35
+00:02:59,067 --> 00:03:02,588
+It's a simple picture of a complicated world.
+
+36
+00:03:03,488 --> 00:03:08,867
+Real people don't always move in a straight
+line. They skip a stage, they go back,
+
+37
+00:03:08,867 --> 00:03:13,906
+or they disappear for three weeks,
+and then return on a different device.
+
+38
+00:03:14,806 --> 00:03:20,837
+So use the funnel to plan your marketing,
+not to predict what every person will do.
+
+39
+00:03:22,704 --> 00:03:26,789
+The same three stages work
+for very different businesses.
+
+40
+00:03:27,689 --> 00:03:32,105
+A restaurant. First, somebody
+sees a short video of the kitchen.
+
+41
+00:03:32,105 --> 00:03:37,253
+Next, they check the menu and the
+reviews. And then, they book a table.
+
+42
+00:03:38,153 --> 00:03:43,543
+A digital marketing agency. First, a
+business owner reads a useful article.
+
+43
+00:03:43,543 --> 00:03:48,501
+Next, they download a case study.
+And then, they book a consultation.
+
+44
+00:03:48,501 --> 00:03:54,069
+In this funnel, the final step is a
+conversation, and not a shopping cart.
+
+45
+00:03:54,969 --> 00:04:00,656
+The stages stay the same. The content,
+the time and the final action change.
+
+46
+00:04:06,123 --> 00:04:10,226
+Let's begin at the top. TOFU
+stands for Top of the Funnel.
+
+47
+00:04:10,226 --> 00:04:12,456
+This is the awareness stage.
+
+48
+00:04:13,356 --> 00:04:17,441
+At this point, people may not
+know your business or product.
+
+49
+00:04:17,441 --> 00:04:21,118
+They are discovering
+information, exploring a problem,
+
+50
+00:04:21,118 --> 00:04:23,887
+or learning about possible solutions.
+
+51
+00:04:24,787 --> 00:04:30,321
+The primary marketing objective at this
+stage is to attract relevant attention,
+
+52
+00:04:30,321 --> 00:04:32,322
+and introduce your brand.
+
+53
+00:04:34,190 --> 00:04:37,938
+Notice one word in that sentence: relevant.
+
+54
+00:04:38,838 --> 00:04:43,652
+Ten thousand people who will never
+need a laptop are less useful
+
+55
+00:04:43,652 --> 00:04:48,340
+than five hundred students who
+start university next month.
+
+56
+00:04:49,240 --> 00:04:52,885
+Reach is only valuable
+when it's the right reach.
+
+57
+00:04:54,752 --> 00:04:59,666
+Which channels work well here? Common
+TOFU marketing channels include:
+
+58
+00:05:00,566 --> 00:05:05,768
+SEO and informational blog content.
+YouTube educational videos.
+
+59
+00:05:05,768 --> 00:05:09,237
+Social media content. Awareness campaigns.
+
+60
+00:05:09,237 --> 00:05:14,854
+Educational infographics. And
+podcasts and industry publications.
+
+61
+00:05:16,722 --> 00:05:19,272
+Let's see it on a screen. For example,
+
+62
+00:05:19,272 --> 00:05:24,824
+imagine someone searches Google for how
+to choose the best laptop for students.
+
+63
+00:05:25,724 --> 00:05:29,400
+Look at that search. The
+person doesn't mention a brand,
+
+64
+00:05:29,400 --> 00:05:32,538
+a model or a price. They're asking for help.
+
+65
+00:05:33,438 --> 00:05:36,442
+A helpful blog post or YouTube video can
+
+66
+00:05:36,442 --> 00:05:40,221
+introduce that person to
+a technology business.
+
+67
+00:05:42,089 --> 00:05:45,249
+At this stage, don't focus only on selling.
+
+68
+00:05:45,249 --> 00:05:50,055
+Focus on providing useful
+information, and building awareness.
+
+69
+00:05:50,955 --> 00:05:55,381
+Compare these two posts. The first
+one says: buy our laptop today!
+
+70
+00:05:55,381 --> 00:06:00,593
+The second one says: five things to
+check before you buy a student laptop.
+
+71
+00:06:01,493 --> 00:06:06,397
+Somebody who has just started looking
+will probably open the second one.
+
+72
+00:06:06,397 --> 00:06:09,781
+It answers the question that they really have.
+
+73
+00:06:11,648 --> 00:06:15,496
+Where do good TOFU ideas come
+from? From real questions.
+
+74
+00:06:15,496 --> 00:06:18,356
+And you can find them in three places.
+
+75
+00:06:19,256 --> 00:06:23,773
+The first place is the search page.
+Type the beginning of a question,
+
+76
+00:06:23,773 --> 00:06:28,945
+and look at the suggestions that appear.
+The second place is your own business.
+
+77
+00:06:28,945 --> 00:06:34,563
+Ask the sales team, or customer support,
+what people want to know before they buy.
+
+78
+00:06:35,463 --> 00:06:40,373
+The third place is the comments, under
+videos and posts about your topic.
+
+79
+00:06:40,373 --> 00:06:44,745
+Write every question in a list,
+and use the customer's own words.
+
+80
+00:06:44,745 --> 00:06:48,896
+Now you have a content plan,
+and you didn't need to guess.
+
+81
+00:06:50,764 --> 00:06:54,835
+So here's your TOFU summary.
+The stage is awareness.
+
+82
+00:06:54,835 --> 00:06:58,124
+The goal is to attract relevant audiences.
+
+83
+00:06:58,124 --> 00:07:03,542
+The content is blogs, videos,
+social posts and educational guides.
+
+84
+00:07:04,442 --> 00:07:09,167
+And the call to action is gentle:
+learn more, or read the guide.
+
+85
+00:07:14,635 --> 00:07:19,274
+Now we move to the middle. MOFU
+stands for Middle of the Funnel.
+
+86
+00:07:19,274 --> 00:07:21,844
+This is the consideration stage.
+
+87
+00:07:22,744 --> 00:07:26,099
+At this stage, people already
+know about your brand,
+
+88
+00:07:26,099 --> 00:07:28,357
+or the solutions available to them.
+
+89
+00:07:28,357 --> 00:07:31,067
+Now they want to understand their options,
+
+90
+00:07:31,067 --> 00:07:34,156
+and decide which solution is right for them.
+
+91
+00:07:35,056 --> 00:07:38,447
+Your goal is to build
+trust, demonstrate value,
+
+92
+00:07:38,447 --> 00:07:42,665
+and help potential customers
+make an informed decision.
+
+93
+00:07:44,532 --> 00:07:48,341
+Effective MOFU marketing content includes:
+
+94
+00:07:49,241 --> 00:07:54,681
+Product comparison articles. Case
+studies. Detailed guides. Webinars.
+
+95
+00:07:54,681 --> 00:08:01,318
+Email newsletters. Product demonstrations.
+And customer testimonials and reviews.
+
+96
+00:08:03,185 --> 00:08:06,477
+Let's continue our laptop example.
+
+97
+00:08:07,377 --> 00:08:11,040
+The potential customer has
+discovered your website.
+
+98
+00:08:11,040 --> 00:08:17,178
+Now they are comparing laptop specifications,
+reading reviews and checking prices.
+
+99
+00:08:18,078 --> 00:08:21,772
+Your business should provide
+helpful comparison content,
+
+100
+00:08:21,772 --> 00:08:23,751
+and clear product information.
+
+101
+00:08:23,751 --> 00:08:28,487
+And a free buying guide gives the
+customer something useful to keep.
+
+102
+00:08:29,387 --> 00:08:34,537
+The objective is to move the
+customer closer to making a decision.
+
+103
+00:08:36,404 --> 00:08:39,346
+What makes this kind of content trustworthy?
+
+104
+00:08:40,246 --> 00:08:45,367
+First, be fair. If a cheaper laptop
+is enough for writing essays, say so.
+
+105
+00:08:45,367 --> 00:08:49,015
+Second, be specific. Don't
+write: long battery life.
+
+106
+00:08:49,015 --> 00:08:52,702
+Write how it was tested,
+and in which conditions.
+
+107
+00:08:53,602 --> 00:08:59,189
+Third, use real proof. Reviews and
+testimonials must come from real customers,
+
+108
+00:08:59,189 --> 00:09:03,737
+and you need permission before
+you publish somebody's words.
+
+109
+00:09:04,637 --> 00:09:07,059
+And if you collect an email address,
+
+110
+00:09:07,059 --> 00:09:12,556
+explain clearly what the person will
+receive, and make it easy to unsubscribe.
+
+111
+00:09:14,424 --> 00:09:18,240
+In the middle of the funnel,
+you'll often hear the word lead.
+
+112
+00:09:18,240 --> 00:09:23,496
+A lead is a person who has shown interest,
+and has shared a way to contact them.
+
+113
+00:09:24,396 --> 00:09:28,755
+For example, Daniel joins a free
+webinar about choosing a laptop.
+
+114
+00:09:28,755 --> 00:09:34,186
+That makes him a lead. Then he asks for
+prices for twenty laptops for his office.
+
+115
+00:09:34,186 --> 00:09:37,740
+Now he is a qualified lead,
+because his need is real,
+
+116
+00:09:37,740 --> 00:09:40,605
+and it matches what the business sells.
+
+117
+00:09:41,505 --> 00:09:46,386
+So don't only count the leads. Ask
+how many of them are a good match.
+
+118
+00:09:48,254 --> 00:09:54,452
+Here's the MOFU summary. The stage is
+consideration. The goal is to build trust.
+
+119
+00:09:54,452 --> 00:10:00,047
+The content is case studies,
+comparisons, reviews and demonstrations.
+
+120
+00:10:00,947 --> 00:10:05,426
+And the call to action is:
+compare options, or view products.
+
+121
+00:10:10,893 --> 00:10:15,417
+And now, the narrow end. BOFU
+stands for Bottom of the Funnel.
+
+122
+00:10:15,417 --> 00:10:18,731
+This is the decision, or conversion stage.
+
+123
+00:10:19,631 --> 00:10:24,003
+At this point, potential customers
+are closer to making a purchase.
+
+124
+00:10:24,003 --> 00:10:29,082
+They have researched their options,
+and are evaluating the final decision.
+
+125
+00:10:29,982 --> 00:10:34,389
+Your marketing should remove
+doubts, and make the next step easy.
+
+126
+00:10:36,257 --> 00:10:40,179
+Common BOFU marketing activities include:
+
+127
+00:10:41,079 --> 00:10:46,228
+Product-specific landing pages. Free
+consultations or demonstrations.
+
+128
+00:10:46,228 --> 00:10:52,299
+Limited-time offers, where appropriate
+and genuine. Clear pricing information.
+
+129
+00:10:53,199 --> 00:10:57,149
+Customer reviews and testimonials.
+Retargeting campaigns,
+
+130
+00:10:57,149 --> 00:11:01,792
+which show adverts to people who
+have already visited your website,
+
+131
+00:11:01,792 --> 00:11:06,824
+where the law and their consent
+allow it. And strong calls to action.
+
+132
+00:11:08,692 --> 00:11:14,398
+For our laptop business, the customer
+may now be comparing two specific models.
+
+133
+00:11:15,298 --> 00:11:18,445
+A detailed product page, transparent pricing,
+
+134
+00:11:18,445 --> 00:11:22,012
+warranty information and
+a straightforward checkout
+
+135
+00:11:22,012 --> 00:11:26,178
+process can help the customer
+make a confident decision.
+
+136
+00:11:28,046 --> 00:11:31,010
+Here's a practical way to improve this stage.
+
+137
+00:11:31,010 --> 00:11:34,553
+Write down the last doubts
+in the customer's mind.
+
+138
+00:11:35,453 --> 00:11:39,408
+How much is delivery? Can I
+return it? Is my payment safe?
+
+139
+00:11:39,408 --> 00:11:42,727
+And who will help me if something goes wrong?
+
+140
+00:11:43,627 --> 00:11:47,438
+If your product page answers
+these four questions clearly,
+
+141
+00:11:47,438 --> 00:11:50,120
+you've removed four reasons to leave.
+
+142
+00:11:51,988 --> 00:11:54,539
+Now, let's look at the button itself.
+
+143
+00:11:54,539 --> 00:11:59,134
+A strong call to action tells
+people exactly what happens next.
+
+144
+00:12:00,034 --> 00:12:05,064
+Submit. Submit what? It's not clear.
+Click here. Why should I? Add to basket.
+
+145
+00:12:05,064 --> 00:12:09,832
+Now I know what this button does. Book
+a free thirty minute consultation.
+
+146
+00:12:09,832 --> 00:12:14,851
+That's even better, because I know
+the price, the time and the next step.
+
+147
+00:12:15,751 --> 00:12:18,840
+Use one main call to action on each page.
+
+148
+00:12:18,840 --> 00:12:22,932
+When everything is important,
+nothing is important.
+
+149
+00:12:24,800 --> 00:12:29,900
+Remember: never use misleading
+offers, or artificial urgency.
+
+150
+00:12:30,800 --> 00:12:35,523
+A countdown clock that starts
+again every morning isn't an offer.
+
+151
+00:12:35,523 --> 00:12:40,787
+It's a trick. A real offer has a
+real end date, and clear conditions.
+
+152
+00:12:41,687 --> 00:12:45,823
+Trust is more valuable than
+a short-term conversion.
+
+153
+00:12:47,690 --> 00:12:52,196
+So, the BOFU summary. The stage
+is decision, or conversion.
+
+154
+00:12:52,196 --> 00:12:56,014
+The goal is to generate
+sales, or qualified leads.
+
+155
+00:12:56,014 --> 00:13:00,999
+The content is pricing, product
+pages, demos and testimonials.
+
+156
+00:13:01,899 --> 00:13:07,079
+And the call to action is direct:
+buy now, or book a consultation.
+
+157
+00:13:12,547 --> 00:13:14,863
+Many beginners make one mistake.
+
+158
+00:13:14,863 --> 00:13:19,384
+They think marketing ends when
+a customer makes a purchase.
+
+159
+00:13:20,284 --> 00:13:25,694
+In reality, successful businesses
+continue marketing after the sale.
+
+160
+00:13:26,594 --> 00:13:29,921
+The next objectives are customer retention,
+
+161
+00:13:29,921 --> 00:13:33,574
+repeat purchases, satisfaction and advocacy.
+
+162
+00:13:35,442 --> 00:13:41,102
+Businesses can use: email follow-ups,
+customer support, loyalty programmes,
+
+163
+00:13:41,102 --> 00:13:46,560
+helpful product education, feedback
+requests and referral programmes.
+
+164
+00:13:48,428 --> 00:13:53,170
+Here's what that can look like,
+after our customer buys the laptop.
+
+165
+00:13:54,070 --> 00:13:58,554
+On the day of delivery, a short
+email explains how to set it up.
+
+166
+00:13:58,554 --> 00:14:03,388
+Two weeks later, a friendly message
+asks: is everything working well?
+
+167
+00:14:03,388 --> 00:14:06,580
+If there's a problem, a real person helps.
+
+168
+00:14:07,480 --> 00:14:12,991
+After one month, the customer receives a
+guide about keeping the battery healthy.
+
+169
+00:14:12,991 --> 00:14:18,547
+And only later, the shop suggests something
+useful, such as a protective case.
+
+170
+00:14:19,447 --> 00:14:23,039
+Look at the order. Help
+first, and sell second.
+
+171
+00:14:24,906 --> 00:14:28,470
+A satisfied customer may
+return to purchase again,
+
+172
+00:14:28,470 --> 00:14:31,358
+and recommend the business to others.
+
+173
+00:14:32,258 --> 00:14:36,780
+So the picture becomes longer.
+After conversion, we have retention,
+
+174
+00:14:36,780 --> 00:14:39,682
+when the customer comes back. Then loyalty,
+
+175
+00:14:39,682 --> 00:14:42,517
+when your shop becomes their first choice.
+
+176
+00:14:42,517 --> 00:14:46,277
+And advocacy, when they
+tell other people about you.
+
+177
+00:14:47,177 --> 00:14:52,645
+This creates long-term value, beyond
+the first transaction. And sometimes,
+
+178
+00:14:52,645 --> 00:14:58,142
+one honest recommendation brings a
+new person to the top of the funnel.
+
+179
+00:15:03,609 --> 00:15:08,807
+Now let's connect everything through
+a practical example. Imagine TechZone,
+
+180
+00:15:08,807 --> 00:15:14,601
+an online electronics store. It's a
+fictional business, created for this lesson.
+
+181
+00:15:15,501 --> 00:15:19,938
+And this is Sara. Her old phone
+is slow, and she needs a new one.
+
+182
+00:15:19,938 --> 00:15:22,372
+She has never heard of TechZone.
+
+183
+00:15:24,239 --> 00:15:26,891
+Let's follow her, step by step.
+
+184
+00:15:27,791 --> 00:15:31,993
+Step one. Awareness. The customer
+discovers TechZone through
+
+185
+00:15:31,993 --> 00:15:35,074
+a Google search for best budget smartphones.
+
+186
+00:15:35,074 --> 00:15:40,157
+She opens a guide, and she sees the
+name TechZone for the first time.
+
+187
+00:15:41,057 --> 00:15:46,709
+Step two. Consideration. The customer
+reads a smartphone comparison article,
+
+188
+00:15:46,709 --> 00:15:51,794
+and watches a product demonstration.
+Now three phones become two.
+
+189
+00:15:52,694 --> 00:15:56,986
+Step three. Decision. The
+customer visits a product page,
+
+190
+00:15:56,986 --> 00:16:02,130
+checks specifications, reads
+genuine reviews and compares prices.
+
+191
+00:16:03,030 --> 00:16:07,891
+Step four. Conversion. The customer
+places an order through the website.
+
+192
+00:16:07,891 --> 00:16:13,812
+The delivery cost was visible from the
+beginning, so there's no surprise at the end.
+
+193
+00:16:14,712 --> 00:16:18,400
+Step five. Retention. After
+receiving the product,
+
+194
+00:16:18,400 --> 00:16:21,940
+the customer receives a
+helpful follow-up email,
+
+195
+00:16:21,940 --> 00:16:26,395
+with setup instructions and
+customer support information.
+
+196
+00:16:27,295 --> 00:16:29,811
+Step six. Advocacy. If satisfied,
+
+197
+00:16:29,811 --> 00:16:35,704
+the customer may leave an honest review,
+or recommend TechZone to friends.
+
+198
+00:16:37,572 --> 00:16:40,624
+Let's put the whole journey on one map.
+
+199
+00:16:41,524 --> 00:16:47,331
+Awareness, consideration, decision,
+conversion, retention, and advocacy.
+
+200
+00:16:48,231 --> 00:16:51,523
+Notice how every stage
+has a different purpose.
+
+201
+00:16:51,523 --> 00:16:56,047
+The business doesn't use the
+same message for every customer.
+
+202
+00:16:56,947 --> 00:17:02,264
+It delivers the right information, at
+the right stage of the customer journey.
+
+203
+00:17:04,132 --> 00:17:07,447
+But remember, not everybody travels like Sara.
+
+204
+00:17:07,447 --> 00:17:10,797
+This is Adam. His phone broke this morning.
+
+205
+00:17:11,697 --> 00:17:16,825
+He already knows the exact model that
+he wants, so he searches for its name
+
+206
+00:17:16,825 --> 00:17:22,817
+and the word buy. He goes directly to a
+product page, and he orders in five minutes.
+
+207
+00:17:23,717 --> 00:17:29,334
+Adam didn't need a beginner's guide. He
+needed a clear price, and a delivery date.
+
+208
+00:17:29,334 --> 00:17:34,584
+That's why a business prepares content
+for every stage, at the same time.
+
+209
+00:17:36,451 --> 00:17:39,218
+The map also helps you to find problems.
+
+210
+00:17:39,218 --> 00:17:43,273
+Here are some sample numbers
+for one month at TechZone.
+
+211
+00:17:44,173 --> 00:17:49,136
+One thousand people read the guide.
+Four hundred open the comparison.
+
+212
+00:17:49,136 --> 00:17:54,564
+One hundred and twenty view a product
+page. And only six place an order.
+
+213
+00:17:55,464 --> 00:17:57,229
+Where would you look first?
+
+214
+00:17:57,229 --> 00:18:00,890
+Moving from one hundred and
+twenty to six is a big drop,
+
+215
+00:18:00,890 --> 00:18:04,682
+so a marketer begins at the
+product page and the checkout,
+
+216
+00:18:04,682 --> 00:18:06,893
+and not with more advertising.
+
+217
+00:18:12,361 --> 00:18:16,038
+One of the most important
+practical skills in digital
+
+218
+00:18:16,038 --> 00:18:20,173
+marketing is matching your
+content with customer intent.
+
+219
+00:18:21,073 --> 00:18:25,668
+At the TOFU stage, the customer
+needs to understand a problem.
+
+220
+00:18:25,668 --> 00:18:30,855
+Suitable content is blogs, videos
+and social posts. At the MOFU stage,
+
+221
+00:18:30,855 --> 00:18:36,812
+they need to compare solutions. So we
+offer case studies, guides and reviews.
+
+222
+00:18:37,712 --> 00:18:42,227
+At the BOFU stage, they need to
+make a decision, with pricing,
+
+223
+00:18:42,227 --> 00:18:45,285
+demos and product pages. And in retention,
+
+224
+00:18:45,285 --> 00:18:49,904
+they need ongoing value: email,
+support and loyalty content.
+
+225
+00:18:51,771 --> 00:18:57,459
+How do you recognise the stage? Very
+often, the words in a search will tell you.
+
+226
+00:18:58,359 --> 00:19:02,963
+Why is my laptop so slow? That's
+a problem, not a shopping list.
+
+227
+00:19:02,963 --> 00:19:06,416
+Buying intent is low.
+Best laptops for students.
+
+228
+00:19:06,416 --> 00:19:10,047
+This person is comparing,
+so intent is growing.
+
+229
+00:19:10,947 --> 00:19:14,334
+Buy a fourteen inch
+laptop, with free delivery.
+
+230
+00:19:14,334 --> 00:19:17,322
+This person is almost at the checkout.
+
+231
+00:19:18,222 --> 00:19:22,113
+So awareness and purchase
+intent are two different things.
+
+232
+00:19:22,113 --> 00:19:26,991
+I can know your brand very well,
+and still have no plan to buy today.
+
+233
+00:19:28,858 --> 00:19:31,598
+If someone is only researching a problem,
+
+234
+00:19:31,598 --> 00:19:35,725
+immediately pushing them to
+purchase may not be effective.
+
+235
+00:19:36,625 --> 00:19:38,558
+If someone is ready to buy,
+
+236
+00:19:38,558 --> 00:19:44,036
+showing them only general awareness
+content may also miss an opportunity.
+
+237
+00:19:44,936 --> 00:19:48,979
+Your marketing strategy should
+match the customer's stage,
+
+238
+00:19:48,979 --> 00:19:51,530
+needs and level of buying intent.
+
+239
+00:19:56,997 --> 00:19:58,540
+Now it's time to work.
+
+240
+00:19:58,540 --> 00:20:04,051
+Let's create a simple marketing funnel
+plan for TechZone, in a spreadsheet.
+
+241
+00:20:04,951 --> 00:20:09,003
+First, identify the target
+audience. I'll write: students,
+
+242
+00:20:09,003 --> 00:20:12,217
+who need a reliable phone on a limited budget.
+
+243
+00:20:12,217 --> 00:20:17,357
+And their need: to choose with
+confidence, without technical language.
+
+244
+00:20:18,257 --> 00:20:24,225
+Second, define the awareness-stage content.
+A blog guide: best budget smartphones.
+
+245
+00:20:24,225 --> 00:20:28,550
+And a short video: three
+things to check before you buy.
+
+246
+00:20:29,450 --> 00:20:32,744
+Third, plan the consideration-stage content.
+
+247
+00:20:32,744 --> 00:20:36,736
+A comparison article, and
+a product demonstration.
+
+248
+00:20:37,636 --> 00:20:40,704
+Fourth, create conversion-focused assets.
+
+249
+00:20:40,704 --> 00:20:46,191
+A clear product page, and a page
+about delivery, returns and warranty.
+
+250
+00:20:47,091 --> 00:20:49,620
+Fifth, plan the customer follow-up.
+
+251
+00:20:49,620 --> 00:20:53,917
+A setup email, and a polite
+request for honest feedback.
+
+252
+00:20:55,785 --> 00:21:01,996
+Sixth, define measurable KPIs for each
+stage. A KPI is a key performance indicator:
+
+253
+00:21:01,996 --> 00:21:06,736
+a number that shows whether
+you're moving towards your goal.
+
+254
+00:21:07,636 --> 00:21:12,875
+For TOFU: relevant reach, impressions,
+website visits and engagement.
+
+255
+00:21:12,875 --> 00:21:16,899
+For MOFU: returning visitors,
+comparison-page visits,
+
+256
+00:21:16,899 --> 00:21:19,806
+qualified leads and email sign-ups.
+
+257
+00:21:20,706 --> 00:21:25,390
+For BOFU: conversion rate,
+purchases, and cost per acquisition.
+
+258
+00:21:25,390 --> 00:21:31,365
+And for retention: repeat purchase rate,
+customer satisfaction and referrals.
+
+259
+00:21:33,232 --> 00:21:39,021
+The table is almost full. But before we
+finish, let's check it like a professional.
+
+260
+00:21:39,921 --> 00:21:44,119
+Read across each row. Does the
+content really answer the need?
+
+261
+00:21:44,119 --> 00:21:47,504
+Then read down the column,
+and connect the stages.
+
+262
+00:21:47,504 --> 00:21:52,650
+The guide links to the comparison. The
+comparison links to the product page.
+
+263
+00:21:52,650 --> 00:21:56,895
+If there's no link, the customer
+has to find the way alone.
+
+264
+00:21:57,795 --> 00:22:01,172
+Finally, give every task a person and a date.
+
+265
+00:22:01,172 --> 00:22:04,348
+A plan without an owner is only a wish.
+
+266
+00:22:06,216 --> 00:22:09,660
+Let me show you two of
+them, with sample numbers.
+
+267
+00:22:10,560 --> 00:22:14,693
+Conversion rate. If two hundred
+people visit a product page,
+
+268
+00:22:14,693 --> 00:22:19,628
+and eight of them buy, eight divided
+by two hundred is four percent.
+
+269
+00:22:20,528 --> 00:22:25,627
+Cost per acquisition. If a campaign
+costs one hundred and sixty pounds,
+
+270
+00:22:25,627 --> 00:22:30,832
+and brings eight new customers, each
+new customer cost twenty pounds.
+
+271
+00:22:31,732 --> 00:22:35,436
+These are measurement examples,
+not guaranteed results.
+
+272
+00:22:35,436 --> 00:22:40,604
+Your own numbers will depend on your
+product, your price and your market.
+
+273
+00:22:46,071 --> 00:22:48,702
+Let's summarise what we've learned.
+
+274
+00:22:49,602 --> 00:22:54,073
+TOFU is about awareness, and
+attracting the right audience.
+
+275
+00:22:54,073 --> 00:22:58,468
+MOFU is about consideration,
+education and building trust.
+
+276
+00:22:58,468 --> 00:23:04,099
+BOFU is about helping potential
+customers make a decision, and convert.
+
+277
+00:23:04,999 --> 00:23:09,403
+But the customer journey doesn't
+have to end with a purchase.
+
+278
+00:23:09,403 --> 00:23:14,635
+Retention and advocacy help businesses
+build long-term relationships.
+
+279
+00:23:16,503 --> 00:23:20,456
+Three mistakes are very
+common, so please avoid them.
+
+280
+00:23:21,356 --> 00:23:24,960
+The first is to create
+content for only one stage.
+
+281
+00:23:24,960 --> 00:23:28,708
+The second is to use the
+same message for everybody.
+
+282
+00:23:28,708 --> 00:23:31,520
+And the third is to measure only sales,
+
+283
+00:23:31,520 --> 00:23:35,518
+and forget the steps that
+made those sales possible.
+
+284
+00:23:37,385 --> 00:23:43,047
+Now it's your turn. Your assignment is to
+build a marketing funnel for a business.
+
+285
+00:23:43,947 --> 00:23:47,774
+Choose one: a clothing
+ecommerce store, a restaurant,
+
+286
+00:23:47,774 --> 00:23:53,945
+a digital marketing agency, an online
+education platform, or an electronics store.
+
+287
+00:23:55,812 --> 00:23:58,652
+Your funnel needs seven things.
+
+288
+00:23:59,552 --> 00:24:04,998
+Identify the target audience. Define
+the audience's problem or need.
+
+289
+00:24:04,998 --> 00:24:07,560
+Create three TOFU content ideas.
+
+290
+00:24:07,560 --> 00:24:12,214
+Three MOFU content ideas.
+And three BOFU content ideas.
+
+291
+00:24:13,114 --> 00:24:18,695
+Suggest two retention activities. And
+identify at least two KPIs for each
+
+292
+00:24:18,695 --> 00:24:25,137
+funnel stage. You can submit your work in
+Google Docs, as a PDF or in PowerPoint.
+
+293
+00:24:27,005 --> 00:24:30,819
+Understanding the marketing
+funnel will help you create
+
+294
+00:24:30,819 --> 00:24:34,911
+more effective campaigns,
+develop better content strategies
+
+295
+00:24:34,911 --> 00:24:38,836
+and become a stronger digital
+marketing professional.
+
+296
+00:24:39,736 --> 00:24:44,138
+In the next module, we'll move from
+understanding digital marketing
+
+297
+00:24:44,138 --> 00:24:48,462
+to building a complete marketing
+strategy for a real business.
+
+298
+00:24:50,329 --> 00:24:54,094
+Congratulations. You have
+completed Module One.
+
+299
+00:24:54,994 --> 00:24:58,499
+Thank you for watching. I'll
+see you in the next lesson.

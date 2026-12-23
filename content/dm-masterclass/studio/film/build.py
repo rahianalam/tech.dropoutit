@@ -24,11 +24,12 @@ for s in('validation','test'):
 short=lambda t:t if len(t)<46 else t[:44].rsplit(' ',1)[0]+'…'
 CRED=[f"“{short(M[i]['Title'].strip()) or 'Untitled'}” – {M[i]['Author']}" for i in P.values()]
 open(W+'CREDITS.md','w').write('\n'.join(f"- [{M[i]['Title'].strip() or 'Untitled'}]({M[i]['OriginalLandingURL']}) by {M[i]['Author']}, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)" for i in P.values()))
-src=open('parts.js').read()+open(D+'shots.js').read()
+SH=F.get('shots',ID); src=open('parts.js').read()+open(f'../lessons/{SH}/shots.js').read()  # a translated lesson reuses the shots of the original
+BN=dict(l.rstrip('\n').split('=',1) for l in open(D+'bn.txt') if '=' in l) if os.path.exists(D+'bn.txt') else None
 names=set(re.findall(r"'([a-z][a-z0-9-]+)'",src)); I='../icons/package/icons/'
 ICONS={n:re.sub(r'\s+',' ',re.sub(r'<!--.*?-->|class="[^"]*"','',open(I+n+'.svg').read(),flags=re.S)).strip() for n in names if os.path.exists(I+n+'.svg')}
 used=set(re.findall(r"(?:sv|ic)\('([a-z0-9-]+)'",src))|set(re.findall(r"\['([a-z][a-z0-9-]+)','",src)); print('missing icons',[u for u in used if u not in ICONS])
 esc=lambda s:s.replace('&','&amp;').replace('<','&lt;')
 tl=open(W+'timeline.json').read()
-open(W+'film.html','w').write(f"""<!doctype html><meta charset=utf-8><link rel=stylesheet href=../../film/base.css><body><div id=stage></div><div id=top><span>PROFESSIONAL DIGITAL MARKETING MASTERCLASS &nbsp;·&nbsp; Lesson {F['id']}</span><span id=t2></span></div><div id=card></div><div id=subs></div><div id=prog></div>
-<script>const LES={json.dumps({k:F[k] for k in('id','names','notice')})},ICONS={json.dumps(ICONS)},IMG={json.dumps(IMG)},CRED={json.dumps([esc(c) for c in CRED],ensure_ascii=False)},TL={tl};</script><script src=../../film/engine.js></script><script src=../../film/instructor.js></script><script src=../../film/parts.js></script><script src=../../lessons/{ID}/shots.js></script><script>init();</script>""")
+open(W+'film.html','w').write(f"""<!doctype html><meta charset=utf-8><link rel=stylesheet href=../../film/base.css><body{' class=bn' if BN else ''}><div id=stage></div><div id=top><span>PROFESSIONAL DIGITAL MARKETING MASTERCLASS &nbsp;·&nbsp; {F.get('label','Lesson '+F['id'])}</span><span id=t2></span></div><div id=card></div><div id=subs></div><div id=prog></div>
+<script>const LES={json.dumps({k:F[k] for k in('id','names','notice','part') if k in F})},BN={json.dumps(BN,ensure_ascii=False)},ICONS={json.dumps(ICONS)},IMG={json.dumps(IMG)},CRED={json.dumps([esc(c) for c in CRED],ensure_ascii=False)},TL={tl};</script><script src=../../film/engine.js></script><script src=../../film/instructor.js></script><script src=../../film/parts.js></script><script src=../../lessons/{SH}/shots.js></script><script>init();</script>""")

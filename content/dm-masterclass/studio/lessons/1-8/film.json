@@ -1,0 +1,41 @@
+{
+ "id": "1.8",
+ "names": [
+  "Introduction",
+  "What Is a Marketing Funnel?",
+  "TOFU: Top of the Funnel",
+  "MOFU: Middle of the Funnel",
+  "BOFU: Bottom of the Funnel",
+  "Beyond BOFU: Retention and Advocacy",
+  "Case Study: TechZone",
+  "Matching Content with Funnel Stages",
+  "Practical Demonstration",
+  "Summary and Assignment"
+ ],
+ "notice": "The example people, businesses and figures are fictional. Interfaces are illustrative.<br>Platform names are trademarks of their owners. No endorsement implied.",
+ "photos": {
+  "topdesk": "4dc6f35409b2df20",
+  "compare": "c565b2690c3af6a7",
+  "tap": "f537d1dd4e08aab2",
+  "boxes": "159b0499772cbabf",
+  "team": "3f81dc46066404ab",
+  "phone": "043f3655deab6e7c",
+  "citynight": "65b3751f8d953e23",
+  "crowd": "2c7093ebc1087698",
+  "window": "969d706c99dff302",
+  "students": "0bee6b7507845d34",
+  "mall": "4e0574b2809b49a3",
+  "chefs": "561134edf24a3c42",
+  "talk": "4c61bb8eab1b58f0",
+  "notes": "065f414dc792f85d",
+  "consult": "f5bfa876f6eacc98",
+  "desk": "2a7f66464242753b",
+  "library": "1a00561698778497"
+ },
+ "warm": [
+  "chefs"
+ ],
+ "uncropped": [],
+ "focus": {},
+ "box": {}
+}
