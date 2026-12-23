@@ -34,9 +34,9 @@ class MasterclassCard extends ConsumerWidget {
           child: InkWell(
             onTap: () => context.push(live == null ? '/masterclass' : '/courses/${live['id']}'),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Stack(alignment: Alignment.center, children: [
+              Stack(children: [
                 AspectRatio(aspectRatio: 16 / 9, child: Image.asset(_cover, fit: BoxFit.cover, width: double.infinity)),
-                const Icon(Icons.play_circle_fill_rounded, size: 64, color: Colors.white),
+                const Positioned(right: 12, bottom: 12, child: Icon(Icons.play_circle_fill_rounded, size: 56, color: Colors.white)),
               ]),
               Padding(
                 padding: const EdgeInsets.all(14),

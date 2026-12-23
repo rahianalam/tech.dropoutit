@@ -4,7 +4,6 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:techdropout/core/auth.dart';
 import 'package:techdropout/core/router.dart';
-import 'package:techdropout/features/course/masterclass.dart';
 
 class _SignedOut extends AuthController {
   @override
