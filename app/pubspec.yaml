@@ -71,10 +71,11 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/brand/
+    - assets/brand/mark.png # logo.png is only used by the video studio, so it stays out of the app
     - assets/courses/
 
   # Poppins for English, Hind Siliguri for Bangla (both SIL Open Font License).
+  # The Poppins files are subset: its unused Devanagari letters are removed to keep the app small.
   fonts:
     - family: Poppins
       fonts:

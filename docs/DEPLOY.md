@@ -107,7 +107,7 @@ GitHub রিপোতে **Settings → Secrets and variables → Actions**-এ
 | `ANDROID_KEY_ALIAS` | `upload` |
 | `ANDROID_KEY_PASSWORD` | key পাসওয়ার্ড |
 
-এরপর GitHub-এর **Actions → app** থেকে প্রতিবার Play Store-এর জন্য সাইন করা `.aab` ফাইল পাবেন। প্রতিটা PR-এ ফোনে ইনস্টল করার মতো একটা `.apk`-ও তৈরি হয় (Artifacts অংশে)।
+এরপর GitHub-এর **Actions → app** থেকে প্রতিবার Play Store-এর জন্য সাইন করা `.aab` ফাইল পাবেন। প্রতিটা PR-এ ফোনে ইনস্টল করার মতো একটা `.apk`-ও তৈরি হয় (Artifacts অংশে)। `tech-dropout.apk` সব ফোনে চলে, আর `tech-dropout-64bit.apk` শুধু ৬৪-বিট ফোনের জন্য, সাইজে সবচেয়ে ছোট।
 
 ## ৬. পুশ নোটিফিকেশন (Firebase)
 

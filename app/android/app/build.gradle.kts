@@ -50,6 +50,12 @@ android {
         }
     }
 
+    // Direct-download APKs are built with -PcompactApk=true, which zips the native code and
+    // roughly halves the file. Play Store bundles leave it off: Play compresses downloads itself.
+    packaging {
+        jniLibs.useLegacyPackaging = providers.gradleProperty("compactApk").orNull == "true"
+    }
+
     buildTypes {
         release {
             // Without key.properties the release build is signed with the debug key:
