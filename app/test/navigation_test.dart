@@ -80,9 +80,11 @@ void main() {
     await tester.tap(find.byIcon(Icons.play_circle_fill_rounded));
     await settle(tester);
     expect(tester.widget<LessonPlayer>(find.byType(LessonPlayer)).url, masterclassLessons.first.url);
-    for (final lesson in masterclassLessons.reversed) {
+    // Down the list, then back up to the first lesson, which has scrolled away by then.
+    for (final lesson in [...masterclassLessons.skip(1), masterclassLessons.first]) {
       final tile = find.widgetWithText(ListTile, lesson.title);
-      await tester.scrollUntilVisible(tile, 100, scrollable: find.byType(Scrollable).last);
+      final step = lesson == masterclassLessons.first ? -100.0 : 100.0;
+      await tester.scrollUntilVisible(tile, step, scrollable: find.byType(Scrollable).last);
       await tester.ensureVisible(tile);
       await settle(tester);
       await tester.tap(tile);

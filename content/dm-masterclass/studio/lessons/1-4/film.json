@@ -1,0 +1,46 @@
+{
+ "id": "1.4",
+ "names": [
+  "Introduction",
+  "Start with Business Objectives",
+  "Identify Your Target Audience",
+  "Select the Right Marketing Channels",
+  "Create Marketing Assets",
+  "Generate Website Traffic",
+  "Lead Generation and Conversion",
+  "Customer Retention",
+  "Measure and Optimise Performance",
+  "The Complete Digital Marketing Workflow",
+  "Lesson Summary"
+ ],
+ "notice": "The example business and customer are fictional. Interfaces and figures are illustrative.<br>Platform names are trademarks of their owners. No endorsement implied.",
+ "photos": {
+  "desk": "ef09fc73b1afc5f9",
+  "shopper": "867db1420f65f68f",
+  "meet": "4e85764cf3e947be",
+  "adsdesk": "ed4415bee41e6e85",
+  "team": "3f81dc46066404ab",
+  "phone": "043f3655deab6e7c",
+  "citynight": "65b3751f8d953e23",
+  "taxi": "e4a8990fc1248171",
+  "tools": "b5c672875098d4cc",
+  "plan": "e9114065de005073",
+  "kitchen": "b83eed6a7adfef83",
+  "bath": "71c9176bb69d5202",
+  "tap": "92c428f0d17fe497",
+  "workshop": "37eecbdbbebfef53"
+ },
+ "warm": [
+  "kitchen",
+  "bath"
+ ],
+ "uncropped": [
+  "phone"
+ ],
+ "focus": {
+  "phone": 0.3,
+  "tap": 0.2,
+  "desk": 0.4
+ },
+ "box": {}
+}
