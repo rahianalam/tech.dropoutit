@@ -86,6 +86,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('Five questions for choosing the right channels', 'সঠিক চ্যানেল বাছাইয়ের পাঁচটি প্রশ্ন'),
     ],
   ),
+  (
+    title: 'Lesson 1.7: Digital Marketing Career Opportunities',
+    url: '$_repo/466ace0ffe19607bc27cd4395966e5affcd2dd51/content/dm-masterclass/lesson-1-7/dm-masterclass-lesson-1-7.mp4',
+    minutes: 22,
+    points: [
+      ('Ten career paths and what each one does', 'দশটি পেশা ও প্রতিটির কাজ'),
+      ('Freelance, remote, agency and in-house work compared', 'ফ্রিল্যান্স, রিমোট, এজেন্সি ও ইন-হাউস কাজের তুলনা'),
+      ('Eight sections of a professional portfolio', 'পেশাদার পোর্টফোলিওর আটটি অংশ'),
+      ('A seven-stage roadmap from learner to professional', 'শিক্ষার্থী থেকে পেশাদার হওয়ার সাত ধাপের রোডম্যাপ'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
