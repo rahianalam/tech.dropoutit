@@ -15,6 +15,7 @@ const file = (commit: string, path: string) => `https://raw.githubusercontent.co
 const LESSON_1_1 = '24597a4fbb50bfe84755a5edbcd97118e3c05860';
 const LESSON_1_2 = '66a815a11276583b83b0bf3ab1b45f49100d9e37';
 const LESSON_1_3 = '3aa87daebee35e71604d4e3ced5a2968eb72ff31';
+const LESSON_1_4 = 'db81cf6c3f249f62b17c994377d3d876b22e149c';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -41,6 +42,13 @@ const modules = [
         durationSec: 1325,
         content:
           'The eight major types of digital marketing: SEO, Google Ads, social media, content, email, video, influencer and affiliate marketing. What each is best for, how to measure it, and how an online electronics shop combines all eight in one strategy.',
+      },
+      {
+        title: 'Lesson 1.4: How Digital Marketing Works',
+        mediaKey: file(LESSON_1_4, 'lesson-1-4/dm-masterclass-lesson-1-4.mp4'),
+        durationSec: 1400,
+        content:
+          'The complete digital marketing process, from a clear business objective to audience research, channel selection, marketing assets, website traffic, leads, sales and customer retention, followed through one fictional London plumbing company, with a worked example of conversion rate, cost per lead and customer acquisition cost.',
       },
     ],
   },

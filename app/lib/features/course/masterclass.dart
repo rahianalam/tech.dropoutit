@@ -53,6 +53,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How they work together in one strategy', 'এক পরিকল্পনায় সবগুলো কীভাবে একসাথে কাজ করে'),
     ],
   ),
+  (
+    title: 'Lesson 1.4: How Digital Marketing Works',
+    url: '$_repo/db81cf6c3f249f62b17c994377d3d876b22e149c/content/dm-masterclass/lesson-1-4/dm-masterclass-lesson-1-4.mp4',
+    minutes: 23,
+    points: [
+      ('How to set a clear business objective', 'কীভাবে স্পষ্ট ব্যবসায়িক লক্ষ্য ঠিক করবেন'),
+      ('How to know your audience and choose channels', 'কীভাবে অডিয়েন্স চিনবেন ও চ্যানেল বাছাই করবেন'),
+      ('How visitors become leads, customers and sales', 'ভিজিটর কীভাবে লিড, কাস্টমার ও বিক্রিতে পরিণত হয়'),
+      ('How to measure results and improve them', 'কীভাবে ফলাফল মাপবেন ও উন্নত করবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
