@@ -15,7 +15,7 @@ import 'course_screens.dart';
 const masterclassTitle = 'Professional Digital Marketing Masterclass';
 const _cover = 'assets/courses/dm-masterclass-cover.jpg';
 const _lessonUrl =
-    'https://github.com/rahianalam/tech.dropoutit/releases/download/course-videos/dm-masterclass-lesson-1-1.mp4';
+    'https://raw.githubusercontent.com/rahianalam/tech.dropoutit/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1/dm-masterclass-lesson-1-1.mp4';
 
 class MasterclassCard extends ConsumerWidget {
   const MasterclassCard({super.key});

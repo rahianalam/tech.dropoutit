@@ -5,13 +5,13 @@
  *   docker compose exec api node dist/seed/masterclass.js (server, after seed.js made the admin)
  *
  * Safe to run again: it adds what is missing and leaves everything edited in the admin panel alone.
- * The lesson plays from the GitHub release "course-videos". To serve it from your own storage
+ * The lesson plays from this public repository, pinned to the commit that added it. To serve it from your own storage
  * instead, upload the same file on the lesson in the admin panel (Admin, Courses, Edit).
  */
 import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
-const FILES = 'https://github.com/rahianalam/tech.dropoutit/releases/download/course-videos';
+const FILES = 'https://raw.githubusercontent.com/rahianalam/tech.dropoutit/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -44,7 +44,7 @@ async function main() {
         subtitle: 'Learn how real businesses use digital channels to win customers and revenue',
         description:
           'A practical, plain-English course for complete beginners. Each lesson explains one idea at a time and shows it working in a realistic business.\n\nNew lessons are added module by module.',
-        thumbnailUrl: `${FILES}/dm-masterclass-cover.jpg`,
+        thumbnailUrl: `${FILES}/cover.jpg`,
         // Free while there is one lesson. Set the price in the admin panel when more are ready.
         isFree: true,
         pricePaisa: 0,
