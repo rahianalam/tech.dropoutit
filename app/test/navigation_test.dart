@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:techdropout/core/auth.dart';
 import 'package:techdropout/core/router.dart';
+import 'package:techdropout/features/course/course_screens.dart';
+import 'package:techdropout/features/course/masterclass.dart';
 
 class _SignedOut extends AuthController {
   @override
@@ -69,7 +71,7 @@ void main() {
     expect(_where(router), '/search');
   });
 
-  testWidgets('the free masterclass lesson opens from Home without signing in', (tester) async {
+  testWidgets('the free masterclass lessons open from Home without signing in', (tester) async {
     await boot(tester);
     router.go('/');
     await settle(tester);
@@ -77,7 +79,16 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
     await tester.tap(find.byIcon(Icons.play_circle_fill_rounded));
     await settle(tester);
-    expect(find.text('Lesson 1.1: What is Digital Marketing?'), findsOneWidget);
+    expect(tester.widget<LessonPlayer>(find.byType(LessonPlayer)).url, masterclassLessons.first.url);
+    for (final lesson in masterclassLessons.reversed) {
+      final tile = find.widgetWithText(ListTile, lesson.title);
+      await tester.scrollUntilVisible(tile, 100, scrollable: find.byType(Scrollable).last);
+      await tester.ensureVisible(tile);
+      await settle(tester);
+      await tester.tap(tile);
+      await settle(tester);
+      expect(tester.widget<LessonPlayer>(find.byType(LessonPlayer)).url, lesson.url);
+    }
     await back(tester);
     expect(_where(router), '/');
   });

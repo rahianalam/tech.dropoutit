@@ -844,7 +844,8 @@ class _LessonPlayerState extends State<LessonPlayer> {
   void initState() {
     super.initState();
     _c.initialize().then((_) {
-      if (mounted) setState(() {});
+      if (!mounted) return; // closed, or another lesson was picked, while loading
+      setState(() {});
       _c.play();
       _scheduleHide();
     }).catchError((_) {

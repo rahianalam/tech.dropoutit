@@ -1,11 +1,11 @@
 import json,numpy as np,soundfile as sf,re
-from script import S,TARGET
+from lesson import S,TARGET,W,ID,written
 from scipy.signal import resample_poly
-R={(i,j):(l,c) for i,j,l,c,_ in json.load(open('tts.json'))}
+R={(i,j):(l,c) for i,j,l,c,_ in json.load(open(W+'tts.json'))}
 FPS=30; CARD=3.6
 pre={'open':1.6,'title':1.6,'lesson':1.2}; post={'title':3.6,'lesson':2.6,'quote':2.2,'next':13}
 T=0; shots=[]; cards=[]; clips=[]; subs=[]; info=[]
-for sc in range(1,8):
+for sc in range(1,len(TARGET)+1):
     sh=[(i,s) for i,s in enumerate(S) if s[0]==sc]; start=T
     card=0 if sc==1 else CARD
     speech=sum(R[i,j][0] for i,s in sh for j in range(len(s[2])))
@@ -17,15 +17,15 @@ for sc in range(1,8):
     for i,s in sh:
         a=T; T+=pre.get(s[1],.45); cu=[]
         for j,t in enumerate(s[2]):
-            l,c=R[i,j]; clips.append((T,f'wav/{i:02d}_{j}.wav')); cu+=[T+x*l for x in c]
-            subs.append((T,l,t.replace('{}','').replace('S.E.O.','SEO').replace('One point One','1.1')))
+            l,c=R[i,j]; clips.append((T,W+f'wav/{i:02d}_{j}.wav')); cu+=[T+x*l for x in c]
+            subs.append((T,l,written(t)))
             T+=l+(g if j<len(s[2])-1 else g*1.45)
         T+=post.get(s[1],0); shots.append(dict(id=s[1],sc=sc,a=round(a,3),b=round(T,3),c=[round(x,3) for x in cu],say=[round(clips[-len(s[2])][0],3)]))
     print(sc,round(start,1),round(T,1))
 print(info,T,T/60)
 sr=24000; N=int(T*sr)+sr; v=np.zeros(N,'float32')
 for t,f in clips: w,_=sf.read(f,dtype='float32'); k=int(t*sr); v[k:k+len(w)]+=w
-sf.write('voice.wav',v,sr)
+sf.write(W+'voice.wav',v,sr)
 # visemes: openness + width per frame
 nF=int(T*FPS); op=[];wd=[]
 for f in range(nF):
@@ -52,5 +52,5 @@ def wrap(c):
     if len(c)<=46: return c
     w=c.split(' '); k=min(range(1,len(w)),key=lambda k:abs(len(' '.join(w[:k]))-len(' '.join(w[k:])))); return ' '.join(w[:k])+'\n'+' '.join(w[k:])
 ts=lambda t:'%02d:%02d:%02d,%03d'%(t//3600,t%3600//60,t%60,round(t%1*1000)%1000)
-open('lesson-1-1.srt','w').write('\n'.join(f'{n+1}\n{ts(a)} --> {ts(b)}\n{wrap(c)}\n' for n,(a,b,c) in enumerate(cs)))
-json.dump(dict(T=T,fps=FPS,shots=shots,cards=cards,subs=[[a,b,wrap(c)] for a,b,c in cs],op=[round(float(x),2) for x in op],wd=[round(float(x),2) for x in wd]),open('timeline.json','w'))
+open(W+f'lesson-{ID}.srt','w').write('\n'.join(f'{n+1}\n{ts(a)} --> {ts(b)}\n{wrap(c)}\n' for n,(a,b,c) in enumerate(cs)))
+json.dump(dict(T=T,fps=FPS,shots=shots,cards=cards,subs=[[a,b,wrap(c)] for a,b,c in cs],op=[round(float(x),2) for x in op],wd=[round(float(x),2) for x in wd]),open(W+'timeline.json','w'))
