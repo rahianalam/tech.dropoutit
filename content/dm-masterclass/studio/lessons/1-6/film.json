@@ -1,0 +1,33 @@
+{
+ "id": "1.6",
+ "names": ["Introduction", "What Is a Marketing Channel?", "Owned Media", "Paid Media", "Earned Media", "Owned, Paid and Earned Compared", "Eight Major Channels", "Case Study: Urban Style", "Choosing the Right Channels", "Lesson Summary"],
+ "notice": "The example businesses, customers and figures are fictional. Interfaces are illustrative.<br>Platform names are trademarks of their owners. No endorsement implied.",
+ "photos": {
+  "desk": "ed4415bee41e6e85",
+  "rest": "9399ccb98175098c",
+  "table": "61a4c0baf5dd84f3",
+  "pasta": "8d15c9127e1b6a24",
+  "penne": "f4bf545a9a342ecf",
+  "starter": "0dea8b5f046435f4",
+  "chefs": "561134edf24a3c42",
+  "street": "0f9b7d13a8e47159",
+  "friends": "fc72b609ff76af53",
+  "bar": "198a4e01ffd2ba24",
+  "cake": "4a8faf9ec558e426",
+  "front": "bf84daf0f99a68bd",
+  "filming": "36ca2874955e46ea",
+  "phone": "043f3655deab6e7c",
+  "team": "3f81dc46066404ab",
+  "rail": "57f6bf7b4d698978",
+  "rack": "716e6ebd8803ebe6",
+  "coat": "b8be9c23ebd1ba68",
+  "shirt": "5bc6c21832176c26",
+  "knit": "04b8cbde6dc65cd3",
+  "plan": "e9114065de005073",
+  "citynight": "65b3751f8d953e23"
+ },
+ "warm": ["rest", "table", "pasta", "penne", "starter", "chefs", "street", "friends", "bar", "cake", "knit", "shirt", "coat", "rack", "rail"],
+ "uncropped": [],
+ "focus": {},
+ "box": {}
+}

@@ -75,6 +75,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to build a strategy for each model', 'প্রতিটি মডেলের জন্য কীভাবে কৌশল তৈরি করবেন'),
     ],
   ),
+  (
+    title: 'Lesson 1.6: Digital Marketing Channels Explained',
+    url: '$_repo/de580fa34068adf5b6f5f8f105893587e4fb56a4/content/dm-masterclass/lesson-1-6/dm-masterclass-lesson-1-6.mp4',
+    minutes: 22,
+    points: [
+      ('Owned, paid and earned media, with real examples', 'ওনড, পেইড ও আর্নড মিডিয়া, বাস্তব উদাহরণসহ'),
+      ('Eight major channels and how they overlap', 'আটটি প্রধান চ্যানেল ও তাদের মিল'),
+      ('How a fashion store combines all three', 'একটি ফ্যাশন স্টোর কীভাবে তিনটিই একসাথে ব্যবহার করে'),
+      ('Five questions for choosing the right channels', 'সঠিক চ্যানেল বাছাইয়ের পাঁচটি প্রশ্ন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

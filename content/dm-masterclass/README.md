@@ -7,6 +7,7 @@
 | 1.3 Types of Digital Marketing (22:05, 1080p) | [dm-masterclass-lesson-1-3.mp4](lesson-1-3/dm-masterclass-lesson-1-3.mp4) | [lesson-1-3.srt](lesson-1-3/lesson-1-3.srt) (also burned in) | [CREDITS.md](lesson-1-3/CREDITS.md) |
 | 1.4 How Digital Marketing Works (23:20, 1080p) | [dm-masterclass-lesson-1-4.mp4](lesson-1-4/dm-masterclass-lesson-1-4.mp4) | [lesson-1-4.srt](lesson-1-4/lesson-1-4.srt) (also burned in) | [CREDITS.md](lesson-1-4/CREDITS.md) |
 | 1.5 B2B vs B2C Marketing (23:27, 1080p) | [dm-masterclass-lesson-1-5.mp4](lesson-1-5/dm-masterclass-lesson-1-5.mp4) | [lesson-1-5.srt](lesson-1-5/lesson-1-5.srt) (also burned in) | [CREDITS.md](lesson-1-5/CREDITS.md) |
+| 1.6 Digital Marketing Channels Explained (22:04, 1080p) | [dm-masterclass-lesson-1-6.mp4](lesson-1-6/dm-masterclass-lesson-1-6.mp4) | [lesson-1-6.srt](lesson-1-6/lesson-1-6.srt) (also burned in) | [CREDITS.md](lesson-1-6/CREDITS.md) |
 
 The videos are in git only so that they have a public link while the server is offline. GitHub refuses files over 100 MB and every video stays in the history, so once the server is running, upload lessons through the admin panel (server storage) instead.
 

@@ -1,0 +1,1272 @@
+1
+00:00:01,600 --> 00:00:07,453
+It's Monday morning, and a digital marketer
+opens six windows. The company website.
+
+2
+00:00:07,453 --> 00:00:13,446
+The Google search results. Two adverts, on
+Facebook and Instagram. An email campaign.
+
+3
+00:00:13,446 --> 00:00:18,703
+The latest customer reviews. And a
+dashboard, with last week's numbers.
+
+4
+00:00:19,603 --> 00:00:25,186
+Six windows, but only one job: to bring
+the right customers to one business.
+
+5
+00:00:28,203 --> 00:00:32,791
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+6
+00:00:39,008 --> 00:00:44,430
+This is Lesson 1.6. Digital
+marketing channels explained.
+
+7
+00:00:48,898 --> 00:00:53,827
+Every business needs a way to
+communicate with potential customers.
+
+8
+00:00:54,727 --> 00:01:00,204
+In digital marketing, we use different
+online channels to attract attention,
+
+9
+00:01:00,204 --> 00:01:04,419
+build relationships, generate
+leads and increase sales.
+
+10
+00:01:05,319 --> 00:01:08,796
+However, understanding these
+channels is not enough.
+
+11
+00:01:08,796 --> 00:01:14,128
+We must also understand how they are
+categorised and how they work together.
+
+12
+00:01:15,996 --> 00:01:20,847
+In this lesson, we will explore owned
+media, paid media and earned media,
+
+13
+00:01:20,847 --> 00:01:24,287
+along with the major
+digital marketing channels.
+
+14
+00:01:29,755 --> 00:01:32,325
+First, what is a marketing channel?
+
+15
+00:01:33,225 --> 00:01:38,576
+A channel is a path. On one side, there's
+a business with something useful to say.
+
+16
+00:01:38,576 --> 00:01:41,969
+On the other side, there's
+a person who may need it.
+
+17
+00:01:41,969 --> 00:01:46,200
+The channel is the way that the
+message travels between them.
+
+18
+00:01:47,100 --> 00:01:50,104
+And good channels work in both directions.
+
+19
+00:01:50,104 --> 00:01:53,429
+The customer can ask, answer, and complain.
+
+20
+00:01:55,297 --> 00:01:58,436
+Online, that path can take many forms.
+
+21
+00:01:59,336 --> 00:02:05,639
+Search engines. Business websites. Social
+media platforms. Email. Online advertising.
+
+22
+00:02:05,639 --> 00:02:11,275
+Video platforms. Online communities,
+where people discuss a shared interest.
+
+23
+00:02:11,275 --> 00:02:16,790
+And affiliate websites, which recommend
+products and earn a commission.
+
+24
+00:02:18,658 --> 00:02:22,466
+Whichever form it takes,
+the direction is the same.
+
+25
+00:02:23,366 --> 00:02:27,038
+Digital marketing channels
+lead to audience discovery.
+
+26
+00:02:27,038 --> 00:02:31,865
+People find out that you exist.
+Discovery leads to customer engagement.
+
+27
+00:02:31,865 --> 00:02:36,828
+They read, they watch, and they ask.
+Engagement leads to lead generation.
+
+28
+00:02:36,828 --> 00:02:40,228
+They leave their details,
+or they send an enquiry.
+
+29
+00:02:40,228 --> 00:02:43,809
+And leads, handled well,
+support business growth.
+
+30
+00:02:45,677 --> 00:02:49,006
+But different channels
+serve different purposes.
+
+31
+00:02:49,906 --> 00:02:53,508
+A person with a broken
+boiler opens a search engine.
+
+32
+00:02:53,508 --> 00:02:57,803
+A person who's relaxing in the
+evening scrolls through videos.
+
+33
+00:02:57,803 --> 00:03:02,487
+And a person who bought from you
+last month may open your email.
+
+34
+00:03:03,387 --> 00:03:06,850
+So we don't choose a channel
+because it's fashionable.
+
+35
+00:03:06,850 --> 00:03:09,095
+We choose it because of two things:
+
+36
+00:03:09,095 --> 00:03:12,744
+the business objective, and
+the customer's behaviour.
+
+37
+00:03:18,212 --> 00:03:22,654
+There are many channels, so professionals
+sort them into three groups.
+
+38
+00:03:22,654 --> 00:03:24,872
+The first group is owned media.
+
+39
+00:03:25,772 --> 00:03:29,682
+Owned media means digital
+assets controlled by a business.
+
+40
+00:03:29,682 --> 00:03:34,786
+The business decides what they say,
+how they look, and when they change.
+
+41
+00:03:36,654 --> 00:03:38,417
+What belongs here?
+
+42
+00:03:39,317 --> 00:03:43,659
+The company website, which is
+usually the centre of everything.
+
+43
+00:03:43,659 --> 00:03:48,114
+The company blog, where articles
+answer customers' questions.
+
+44
+00:03:49,014 --> 00:03:52,564
+Landing pages, built for
+one offer and one action.
+
+45
+00:03:52,564 --> 00:03:58,211
+The email subscriber database, a list
+of people who agreed to hear from you.
+
+46
+00:03:59,111 --> 00:04:04,723
+Official business content, such as
+photographs, videos and product information.
+
+47
+00:04:04,723 --> 00:04:09,306
+And downloadable guides, such
+as a checklist or a price list.
+
+48
+00:04:11,173 --> 00:04:12,898
+Let's meet our example.
+
+49
+00:04:12,898 --> 00:04:18,548
+Sample Kitchen is a fictional Italian
+restaurant, in a busy city street.
+
+50
+00:04:19,448 --> 00:04:23,891
+Its website shows the food, the
+address and the opening hours,
+
+51
+00:04:23,891 --> 00:04:25,682
+in the first few seconds.
+
+52
+00:04:25,682 --> 00:04:30,518
+The menu page has real prices,
+and it's easy to read on a phone.
+
+53
+00:04:31,418 --> 00:04:37,123
+The booking page asks four short questions,
+and confirms the table immediately.
+
+54
+00:04:37,123 --> 00:04:41,023
+And the blog answers questions
+that guests really ask,
+
+55
+00:04:41,023 --> 00:04:44,956
+such as: which dishes are
+suitable for vegetarians?
+
+56
+00:04:46,823 --> 00:04:50,730
+Why is this so valuable? In one word, control.
+
+57
+00:04:51,630 --> 00:04:56,316
+The restaurant controls its content.
+If the menu changes at noon,
+
+58
+00:04:56,316 --> 00:04:59,417
+the website can change at five past twelve.
+
+59
+00:04:59,417 --> 00:05:02,446
+It controls its message, in its own words.
+
+60
+00:05:02,446 --> 00:05:05,330
+And it controls the customer experience,
+
+61
+00:05:05,330 --> 00:05:09,113
+from the first photograph
+to the confirmed table.
+
+62
+00:05:10,981 --> 00:05:16,580
+Compare that with a social media page. Your
+profile sits on somebody else's platform.
+
+63
+00:05:16,580 --> 00:05:21,125
+It's a little like renting a shop.
+The landlord can change the rules,
+
+64
+00:05:21,125 --> 00:05:24,668
+and one day, fewer people
+may walk past your door.
+
+65
+00:05:25,568 --> 00:05:30,814
+Your own website and your own email
+list are closer to a shop that you own.
+
+66
+00:05:30,814 --> 00:05:35,150
+They still need legal care, such
+as permission to send emails,
+
+67
+00:05:35,150 --> 00:05:38,057
+but no platform decides who sees them.
+
+68
+00:05:39,925 --> 00:05:45,127
+The limitation is time. A new website
+has no visitors on its first day.
+
+69
+00:05:45,127 --> 00:05:48,423
+But every useful page, every good photograph,
+
+70
+00:05:48,423 --> 00:05:53,656
+and every new subscriber can keep
+working next month, and next year.
+
+71
+00:05:54,556 --> 00:05:58,218
+That's why owned media supports
+long-term business growth.
+
+72
+00:05:58,218 --> 00:06:02,319
+You're not only running a
+campaign. You're building an asset.
+
+73
+00:06:07,787 --> 00:06:11,852
+The second group works much
+faster. It's paid media.
+
+74
+00:06:12,752 --> 00:06:17,045
+Paid media means visibility
+that a business pays to obtain.
+
+75
+00:06:17,045 --> 00:06:23,406
+You pay a platform or a publisher, and your
+message appears in front of an audience.
+
+76
+00:06:25,273 --> 00:06:28,067
+You've seen it many times today.
+
+77
+00:06:28,967 --> 00:06:32,904
+Google Search Ads, above or
+below the search results.
+
+78
+00:06:32,904 --> 00:06:37,882
+Facebook Ads, and Instagram Ads,
+between the posts of your friends.
+
+79
+00:06:37,882 --> 00:06:43,333
+YouTube Ads, before a video. LinkedIn
+Ads, for professional audiences.
+
+80
+00:06:44,233 --> 00:06:48,562
+Sponsored content, such as a
+paid article on a news website.
+
+81
+00:06:48,562 --> 00:06:53,935
+And display advertising, the banners
+that you see beside other content.
+
+82
+00:06:55,802 --> 00:07:01,081
+Back to Sample Kitchen. It's Thursday,
+and there are too many empty tables.
+
+83
+00:07:01,981 --> 00:07:07,650
+So the restaurant runs a Google Search
+advertisement. Somebody nearby searches for:
+
+84
+00:07:07,650 --> 00:07:12,978
+Italian restaurant near me. The advert
+appears, clearly labelled as sponsored.
+
+85
+00:07:12,978 --> 00:07:17,463
+It offers a two-course dinner,
+and a link to the booking page.
+
+86
+00:07:19,330 --> 00:07:23,811
+At the same time, it runs a
+promotional campaign on Instagram.
+
+87
+00:07:23,811 --> 00:07:28,147
+Fresh pasta, filmed close, with
+steam rising from the plate.
+
+88
+00:07:28,147 --> 00:07:32,627
+The advert is shown to adults
+who live within five kilometres,
+
+89
+00:07:32,627 --> 00:07:35,117
+and who are interested in food.
+
+90
+00:07:36,017 --> 00:07:41,345
+Notice the difference. On Google, the
+person was already looking for dinner.
+
+91
+00:07:41,345 --> 00:07:44,539
+On Instagram, the advert creates the idea.
+
+92
+00:07:46,406 --> 00:07:49,946
+To manage paid media, you need six terms.
+
+93
+00:07:50,846 --> 00:07:55,302
+The advertising budget is the
+amount that you're ready to spend,
+
+94
+00:07:55,302 --> 00:08:00,731
+per day or per campaign. Audience targeting
+decides who should see the advert.
+
+95
+00:08:00,731 --> 00:08:04,630
+The campaign objective tells
+the platform what you want,
+
+96
+00:08:04,630 --> 00:08:07,107
+such as traffic, leads or sales.
+
+97
+00:08:08,007 --> 00:08:11,260
+An impression means that the advert was shown.
+
+98
+00:08:11,260 --> 00:08:14,017
+A click means that somebody pressed it.
+
+99
+00:08:14,017 --> 00:08:17,906
+Lead generation collects
+enquiries and contact details.
+
+100
+00:08:17,906 --> 00:08:23,813
+And conversion tracking records what
+happened next, such as a confirmed booking.
+
+101
+00:08:25,680 --> 00:08:28,976
+Here's a simple example, with sample numbers.
+
+102
+00:08:28,976 --> 00:08:31,905
+The advert is shown four thousand times.
+
+103
+00:08:31,905 --> 00:08:35,817
+Two hundred people click.
+Ten people book a table.
+
+104
+00:08:36,717 --> 00:08:41,278
+Without conversion tracking, the
+restaurant would see only the clicks.
+
+105
+00:08:41,278 --> 00:08:46,741
+With tracking, it can ask the question
+that matters: what did each booking cost?
+
+106
+00:08:48,608 --> 00:08:54,044
+So paid media can generate visibility
+quickly, sometimes on the same day.
+
+107
+00:08:54,044 --> 00:08:57,198
+But the results depend on three things.
+
+108
+00:08:58,098 --> 00:09:02,082
+Campaign quality: a clear
+offer, and a good landing page.
+
+109
+00:09:02,082 --> 00:09:06,625
+Audience relevance: the right
+people, and not simply more people.
+
+110
+00:09:06,625 --> 00:09:11,209
+And budget management: spend a
+little, learn, and then adjust.
+
+111
+00:09:12,109 --> 00:09:15,861
+And when you stop paying,
+the visibility stops too.
+
+112
+00:09:21,329 --> 00:09:26,262
+The third group is the one that
+money can't simply buy. Earned media.
+
+113
+00:09:27,162 --> 00:09:31,627
+Earned media means organic attention
+and exposure gained from others.
+
+114
+00:09:31,627 --> 00:09:34,539
+You don't write it, and you don't pay for it.
+
+115
+00:09:34,539 --> 00:09:38,154
+Other people decide that
+you're worth talking about.
+
+116
+00:09:40,021 --> 00:09:42,353
+It has six common forms.
+
+117
+00:09:43,253 --> 00:09:48,894
+Genuine customer reviews. Editorial
+media coverage, when a journalist chooses
+
+118
+00:09:48,894 --> 00:09:52,045
+to write about you. Organic brand mentions.
+
+119
+00:09:52,045 --> 00:09:55,342
+Recommendations from one customer to another.
+
+120
+00:09:55,342 --> 00:10:00,647
+Unpaid shares on social media. And
+discussions in online communities.
+
+121
+00:10:02,515 --> 00:10:07,062
+Let's see it happen. A guest called
+Sofia enjoys her birthday dinner
+
+122
+00:10:07,062 --> 00:10:11,744
+at Sample Kitchen. The next day, she
+sends a message to three friends:
+
+123
+00:10:11,744 --> 00:10:15,806
+the pasta was wonderful, and
+they remembered my birthday.
+
+124
+00:10:16,706 --> 00:10:21,251
+One friend asks for the address.
+Another one books a table for Saturday.
+
+125
+00:10:21,251 --> 00:10:25,480
+The restaurant didn't write that
+message, and it didn't pay for it.
+
+126
+00:10:25,480 --> 00:10:28,444
+That's exactly why the friends believed it.
+
+127
+00:10:30,312 --> 00:10:33,952
+You can't order earned media,
+but you can deserve it.
+
+128
+00:10:34,852 --> 00:10:38,784
+Start with a positive experience:
+good food, kind service,
+
+129
+00:10:38,784 --> 00:10:43,190
+and problems that are solved
+quickly. Then make it easy to share.
+
+130
+00:10:43,190 --> 00:10:48,795
+Ask politely for an honest review, and
+never offer a reward for a positive one.
+
+131
+00:10:49,695 --> 00:10:51,768
+And publish something valuable.
+
+132
+00:10:51,768 --> 00:10:55,513
+When the restaurant's free
+pasta recipe is truly useful,
+
+133
+00:10:55,513 --> 00:10:58,437
+a food blogger may choose to mention it.
+
+134
+00:11:00,305 --> 00:11:03,209
+Now, a very important distinction.
+
+135
+00:11:04,109 --> 00:11:09,146
+A journalist visits, pays for the meal,
+and writes an independent article.
+
+136
+00:11:09,146 --> 00:11:12,006
+That's editorial coverage, so it's earned.
+
+137
+00:11:12,006 --> 00:11:16,567
+A magazine publishes an article
+because the restaurant paid for it.
+
+138
+00:11:16,567 --> 00:11:21,446
+That's a sponsorship, so it's paid,
+and it must be clearly labelled.
+
+139
+00:11:22,346 --> 00:11:26,452
+A guest posts a photograph
+because they loved the evening.
+
+140
+00:11:26,452 --> 00:11:31,478
+Earned. A creator receives money or
+a free dinner in return for a post.
+
+141
+00:11:31,478 --> 00:11:35,338
+That's advertising, and it
+needs a clear label too.
+
+142
+00:11:36,238 --> 00:11:40,490
+Never present a paid message
+as a genuine recommendation.
+
+143
+00:11:40,490 --> 00:11:45,663
+It misleads people, and in many
+countries, it also breaks the law.
+
+144
+00:11:47,531 --> 00:11:51,487
+Earned media has one more
+side. You can't control it.
+
+145
+00:11:52,387 --> 00:11:57,340
+One evening, a guest waits for forty
+minutes, and writes a two-star review.
+
+146
+00:11:57,340 --> 00:12:00,906
+The restaurant shouldn't
+hide, and it shouldn't argue.
+
+147
+00:12:00,906 --> 00:12:06,438
+It apologises, explains what has changed,
+and invites the guest to get in touch.
+
+148
+00:12:07,338 --> 00:12:12,391
+Future customers will read the review.
+But they'll read the answer, too.
+
+149
+00:12:17,858 --> 00:12:20,908
+Let's place the three groups side by side.
+
+150
+00:12:21,808 --> 00:12:27,754
+Owned media. The business website, the
+blog, the email list and the landing pages.
+
+151
+00:12:28,654 --> 00:12:34,815
+Paid media. Google Ads, Meta Ads,
+sponsored posts and display advertisements.
+
+152
+00:12:35,715 --> 00:12:39,330
+Earned media. Genuine
+reviews, recommendations,
+
+153
+00:12:39,330 --> 00:12:42,656
+editorial coverage and organic mentions.
+
+154
+00:12:44,524 --> 00:12:48,574
+Each group has strengths,
+and each one has limitations.
+
+155
+00:12:49,474 --> 00:12:53,088
+Owned media gives you
+control, and long-term value.
+
+156
+00:12:53,088 --> 00:12:56,670
+But it grows slowly, and
+it needs regular work.
+
+157
+00:12:57,570 --> 00:13:01,103
+Paid media gives you speed,
+and precise targeting.
+
+158
+00:13:01,103 --> 00:13:05,806
+But it costs money every day,
+and it ends when the budget ends.
+
+159
+00:13:06,706 --> 00:13:11,133
+Earned media gives you credibility,
+because it comes from other people.
+
+160
+00:13:11,133 --> 00:13:14,876
+But you can't control it, and
+it's difficult to predict.
+
+161
+00:13:16,743 --> 00:13:20,099
+That's why professionals
+rarely choose only one.
+
+162
+00:13:20,099 --> 00:13:23,565
+Picture three circles. Owned, paid and earned.
+
+163
+00:13:24,465 --> 00:13:28,908
+Where owned meets paid, adverts
+bring visitors to your own pages.
+
+164
+00:13:28,908 --> 00:13:33,009
+Where paid meets earned, a
+campaign can start a conversation
+
+165
+00:13:33,009 --> 00:13:37,452
+that people continue by themselves.
+And where earned meets owned,
+
+166
+00:13:37,452 --> 00:13:41,119
+genuine reviews make your
+website more convincing.
+
+167
+00:13:42,019 --> 00:13:46,590
+In the centre, all three support
+one business growth strategy.
+
+168
+00:13:48,457 --> 00:13:53,606
+Here's how a single idea can travel.
+Sample Kitchen writes its pasta recipe
+
+169
+00:13:53,606 --> 00:13:58,480
+for the blog. That's owned. It pays
+to promote the recipe on Instagram.
+
+170
+00:13:58,480 --> 00:14:03,741
+That's paid. And then, people share
+it with their friends. That's earned.
+
+171
+00:14:04,641 --> 00:14:07,203
+One recipe, and three kinds of media.
+
+172
+00:14:07,203 --> 00:14:13,060
+So the question isn't only what you publish.
+It's also how the attention arrives.
+
+173
+00:14:18,527 --> 00:14:22,948
+Now that you know the three groups,
+let's visit eight major channels.
+
+174
+00:14:23,848 --> 00:14:27,338
+Number one. SEO, or search
+engine optimisation.
+
+175
+00:14:27,338 --> 00:14:31,126
+It improves organic search
+visibility. For example,
+
+176
+00:14:31,126 --> 00:14:34,839
+the restaurant's page about
+private dining appears
+
+177
+00:14:34,839 --> 00:14:38,356
+when somebody searches for a birthday venue.
+
+178
+00:14:39,256 --> 00:14:40,847
+Number two. Paid search.
+
+179
+00:14:40,847 --> 00:14:46,069
+That's advertising through search
+engines, on the searches that you select.
+
+180
+00:14:46,969 --> 00:14:51,973
+Number three. Social media, for
+audience engagement and brand awareness.
+
+181
+00:14:51,973 --> 00:14:56,213
+The restaurant asks its followers
+to choose the next dessert,
+
+182
+00:14:56,213 --> 00:14:59,382
+and hundreds of small conversations begin.
+
+183
+00:15:00,282 --> 00:15:02,703
+Number four. Content marketing.
+
+184
+00:15:02,703 --> 00:15:08,264
+Educational and valuable content,
+such as a guide to Italian cheese.
+
+185
+00:15:09,164 --> 00:15:14,445
+Number five. Email marketing, for
+customer communication and retention.
+
+186
+00:15:14,445 --> 00:15:18,787
+A guest who came in spring
+hears about the autumn menu.
+
+187
+00:15:19,687 --> 00:15:23,408
+Number six. Video marketing,
+for visual storytelling.
+
+188
+00:15:23,408 --> 00:15:28,011
+In thirty seconds, you meet the
+chef, and you see the kitchen.
+
+189
+00:15:28,911 --> 00:15:33,308
+Number seven. Affiliate marketing,
+or referral-based promotion.
+
+190
+00:15:33,308 --> 00:15:39,213
+A food website recommends a cooking course,
+and earns a commission for each sale.
+
+191
+00:15:40,113 --> 00:15:42,927
+And number eight. Influencer marketing,
+
+192
+00:15:42,927 --> 00:15:48,518
+where a creator and a brand work
+together, with a clear advertising label.
+
+193
+00:15:50,386 --> 00:15:54,078
+Do these eight channels fit
+neatly into our three groups?
+
+194
+00:15:54,078 --> 00:15:58,215
+Not always. They can overlap,
+depending on how you use them.
+
+195
+00:15:59,115 --> 00:16:03,303
+SEO works on your own website,
+and the clicks are not bought.
+
+196
+00:16:03,303 --> 00:16:07,629
+Paid search is, of course, paid.
+Social media can be all three:
+
+197
+00:16:07,629 --> 00:16:11,861
+your own posts, your adverts,
+and what other people share.
+
+198
+00:16:12,761 --> 00:16:16,857
+Video can sit on your own
+website, or run as an advert.
+
+199
+00:16:16,857 --> 00:16:19,687
+Influencer marketing is normally paid.
+
+200
+00:16:19,687 --> 00:16:25,672
+But if a creator talks about you freely,
+with nothing in return, it's earned.
+
+201
+00:16:26,572 --> 00:16:32,496
+So don't only ask which channel it is.
+Ask who controls it, and who paid for it.
+
+202
+00:16:37,963 --> 00:16:43,627
+It's time to put everything together.
+Meet Urban Style, an online fashion store.
+
+203
+00:16:43,627 --> 00:16:47,487
+It's a fictional business,
+created for this lesson.
+
+204
+00:16:48,387 --> 00:16:52,438
+Its goal is clear: more orders
+for the new winter collection,
+
+205
+00:16:52,438 --> 00:16:54,880
+and more customers who come back.
+
+206
+00:16:56,747 --> 00:16:59,567
+The foundation is owned media.
+
+207
+00:17:00,467 --> 00:17:04,094
+An ecommerce website that
+loads quickly on a phone.
+
+208
+00:17:04,094 --> 00:17:09,428
+Product pages with several photographs,
+clear sizes, and the delivery cost.
+
+209
+00:17:09,428 --> 00:17:12,842
+An email subscriber list,
+built with permission.
+
+210
+00:17:12,842 --> 00:17:17,999
+And a brand blog, with articles such
+as: how to choose a winter coat.
+
+211
+00:17:19,866 --> 00:17:24,123
+Next, paid media brings new
+people to that foundation.
+
+212
+00:17:25,023 --> 00:17:29,107
+Google Ads reach shoppers who
+are searching for a wool coat.
+
+213
+00:17:29,107 --> 00:17:34,485
+Instagram advertisements show the collection
+to people who like similar styles.
+
+214
+00:17:34,485 --> 00:17:39,046
+And sponsored influencer campaigns
+show the clothes on real people,
+
+215
+00:17:39,046 --> 00:17:41,066
+clearly marked as adverts.
+
+216
+00:17:42,934 --> 00:17:45,509
+Then, earned media builds trust.
+
+217
+00:17:46,409 --> 00:17:51,572
+Genuine customer reviews, including
+the ones that say: order one size up.
+
+218
+00:17:51,572 --> 00:17:56,946
+Organic recommendations, when somebody
+asks a friend where the coat is from.
+
+219
+00:17:56,946 --> 00:18:02,005
+And unpaid brand mentions, in posts
+that the company didn't ask for.
+
+220
+00:18:03,873 --> 00:18:08,937
+Now, watch them work together. This
+is Leila, a fictional customer.
+
+221
+00:18:09,837 --> 00:18:15,376
+On Monday, she sees an Instagram advert.
+That's paid. She visits the product page.
+
+222
+00:18:15,376 --> 00:18:20,105
+That's owned. She isn't sure, so she
+reads the reviews. That's earned.
+
+223
+00:18:20,105 --> 00:18:25,016
+She leaves, but she joins the email
+list, to hear about new arrivals.
+
+224
+00:18:25,916 --> 00:18:29,659
+On Thursday, an email arrives,
+and she buys the coat.
+
+225
+00:18:29,659 --> 00:18:33,794
+And on Saturday, a friend
+asks: where did you get that?
+
+226
+00:18:34,694 --> 00:18:38,318
+The advert attracted her,
+the reviews built her trust,
+
+227
+00:18:38,318 --> 00:18:40,667
+and the website completed the sale.
+
+228
+00:18:40,667 --> 00:18:44,475
+Which one deserves the
+credit? Honestly, all of them.
+
+229
+00:18:46,342 --> 00:18:51,595
+And the result of one purchase feeds
+the next. New visitors become buyers.
+
+230
+00:18:51,595 --> 00:18:57,311
+Happy buyers write reviews. And good
+reviews help the next visitor to decide.
+
+231
+00:18:58,211 --> 00:19:03,959
+That's integrated marketing. Not more
+channels, but channels that help each other.
+
+232
+00:19:09,427 --> 00:19:14,793
+So how do you choose the right channels?
+Ask five questions, in this order.
+
+233
+00:19:15,693 --> 00:19:20,168
+Who is the target audience? Where
+does the audience spend time online?
+
+234
+00:19:20,168 --> 00:19:24,068
+What is the business objective?
+What is the available budget?
+
+235
+00:19:24,068 --> 00:19:26,683
+And how will performance be measured?
+
+236
+00:19:28,551 --> 00:19:32,578
+The answers lead different
+businesses to different places.
+
+237
+00:19:33,478 --> 00:19:37,306
+A local service business,
+such as an electrician,
+
+238
+00:19:37,306 --> 00:19:41,227
+may prioritise local SEO
+and Google Search Ads.
+
+239
+00:19:42,127 --> 00:19:45,114
+An ecommerce business may combine SEO,
+
+240
+00:19:45,114 --> 00:19:49,373
+social media, paid advertising
+and email marketing.
+
+241
+00:19:50,273 --> 00:19:54,800
+And a B2B company may
+prioritise professional content,
+
+242
+00:19:54,800 --> 00:19:57,816
+LinkedIn, SEO and email outreach.
+
+243
+00:19:59,683 --> 00:20:02,800
+These are starting points,
+and not fixed rules.
+
+244
+00:20:02,800 --> 00:20:07,759
+Channel selection should be based on
+evidence, rather than assumptions.
+
+245
+00:20:08,659 --> 00:20:12,136
+An assumption says: everybody
+is on this platform,
+
+246
+00:20:12,136 --> 00:20:16,796
+so we should be there too. Evidence
+says: we asked fifty customers,
+
+247
+00:20:16,796 --> 00:20:20,523
+we checked our analytics,
+and we ran a small test.
+
+248
+00:20:21,423 --> 00:20:23,639
+Start with two or three channels.
+
+249
+00:20:23,639 --> 00:20:27,917
+Manage them well, measure them,
+and then decide what to add.
+
+250
+00:20:33,384 --> 00:20:36,674
+Before we finish, here's your exercise.
+
+251
+00:20:37,173 --> 00:20:42,015
+Choose one business that you like.
+Find three examples of its owned media,
+
+252
+00:20:42,015 --> 00:20:46,531
+two examples of its paid media, and
+two examples of its earned media.
+
+253
+00:20:46,531 --> 00:20:51,362
+Then write down one way in which
+they could support each other better.
+
+254
+00:20:52,647 --> 00:20:55,151
+Let's remember the three groups.
+
+255
+00:20:55,650 --> 00:21:00,755
+Owned media gives you control. Paid
+media gives you purchased visibility.
+
+256
+00:21:00,755 --> 00:21:04,292
+And earned media gives
+you organic recognition.
+
+257
+00:21:05,577 --> 00:21:09,295
+Understanding digital
+marketing channels is essential
+
+258
+00:21:09,295 --> 00:21:12,632
+for building effective marketing strategies.
+
+259
+00:21:13,131 --> 00:21:17,752
+A professional digital marketer
+must understand how to use owned,
+
+260
+00:21:17,752 --> 00:21:21,448
+paid and earned media
+together to attract customers,
+
+261
+00:21:21,448 --> 00:21:24,827
+build trust and achieve business objectives.
+
+262
+00:21:26,112 --> 00:21:30,642
+Remember, the best channel is not
+necessarily the most popular one.
+
+263
+00:21:30,642 --> 00:21:33,820
+It is the channel that
+effectively reaches your
+
+264
+00:21:33,820 --> 00:21:37,383
+target audience and supports
+your business goals.
+
+265
+00:21:40,868 --> 00:21:46,887
+In Lesson 1.7, we'll look at digital
+marketing career opportunities.
+
+266
+00:21:47,386 --> 00:21:50,499
+Thank you for learning with
+me. I'll see you there.
