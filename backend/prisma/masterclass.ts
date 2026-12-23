@@ -5,17 +5,17 @@
  *   docker compose exec api node dist/seed/masterclass.js (server, after seed.js made the admin)
  *
  * Safe to run again: it adds what is missing and leaves everything edited in the admin panel alone.
- * The lessons play from this public repository, each pinned to the commit that added it. To serve one from your own
+ * The lessons play from this public repository, each pinned to the commit that added its current file. To serve one from your own
  * storage instead, upload the same file on the lesson in the admin panel (Admin, Courses, Edit).
  */
 import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
 const file = (commit: string, path: string) => `https://raw.githubusercontent.com/rahianalam/tech.dropoutit/${commit}/content/dm-masterclass/${path}`;
-const LESSON_1_1 = '24597a4fbb50bfe84755a5edbcd97118e3c05860';
-const LESSON_1_2 = '66a815a11276583b83b0bf3ab1b45f49100d9e37';
-const LESSON_1_3 = '3aa87daebee35e71604d4e3ced5a2968eb72ff31';
-const LESSON_1_4 = 'db81cf6c3f249f62b17c994377d3d876b22e149c';
+const LESSON_1_1 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
+const LESSON_1_2 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
+const LESSON_1_3 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
+const LESSON_1_4 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [

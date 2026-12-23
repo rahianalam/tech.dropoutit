@@ -18,11 +18,11 @@ const _repo = 'https://raw.githubusercontent.com/rahianalam/tech.dropoutit';
 
 typedef MasterclassLesson = ({String title, String url, int minutes, List<(String, String)> points});
 
-/// Each video is pinned to the commit that added it, so its link never changes.
+/// Each video is pinned to the commit that added its current file, so its link never changes.
 const masterclassLessons = <MasterclassLesson>[
   (
     title: 'Lesson 1.1: What is Digital Marketing?',
-    url: '$_repo/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1/dm-masterclass-lesson-1-1.mp4',
+    url: '$_repo/a152133a2449d013ea23e2e785e8a50f1805ad0d/content/dm-masterclass/lesson-1-1/dm-masterclass-lesson-1-1.mp4',
     minutes: 18,
     points: [
       ('What digital marketing is, in plain English', 'ডিজিটাল মার্কেটিং কী, সহজ ভাষায়'),
@@ -33,7 +33,7 @@ const masterclassLessons = <MasterclassLesson>[
   ),
   (
     title: 'Lesson 1.2: Traditional Marketing vs Digital Marketing',
-    url: '$_repo/66a815a11276583b83b0bf3ab1b45f49100d9e37/content/dm-masterclass/lesson-1-2/dm-masterclass-lesson-1-2.mp4',
+    url: '$_repo/a152133a2449d013ea23e2e785e8a50f1805ad0d/content/dm-masterclass/lesson-1-2/dm-masterclass-lesson-1-2.mp4',
     minutes: 19,
     points: [
       ('What each approach is, and where it is strong', 'কোন পদ্ধতি কী, আর কোথায় শক্তিশালী'),
@@ -44,7 +44,7 @@ const masterclassLessons = <MasterclassLesson>[
   ),
   (
     title: 'Lesson 1.3: Types of Digital Marketing',
-    url: '$_repo/3aa87daebee35e71604d4e3ced5a2968eb72ff31/content/dm-masterclass/lesson-1-3/dm-masterclass-lesson-1-3.mp4',
+    url: '$_repo/a152133a2449d013ea23e2e785e8a50f1805ad0d/content/dm-masterclass/lesson-1-3/dm-masterclass-lesson-1-3.mp4',
     minutes: 22,
     points: [
       ('The eight major types of digital marketing', 'ডিজিটাল মার্কেটিংয়ের প্রধান আটটি ধরন'),
@@ -55,7 +55,7 @@ const masterclassLessons = <MasterclassLesson>[
   ),
   (
     title: 'Lesson 1.4: How Digital Marketing Works',
-    url: '$_repo/db81cf6c3f249f62b17c994377d3d876b22e149c/content/dm-masterclass/lesson-1-4/dm-masterclass-lesson-1-4.mp4',
+    url: '$_repo/a152133a2449d013ea23e2e785e8a50f1805ad0d/content/dm-masterclass/lesson-1-4/dm-masterclass-lesson-1-4.mp4',
     minutes: 23,
     points: [
       ('How to set a clear business objective', 'কীভাবে স্পষ্ট ব্যবসায়িক লক্ষ্য ঠিক করবেন'),
