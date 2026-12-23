@@ -1,0 +1,83 @@
+{
+ "id": "1.2",
+ "names": [
+  "Introduction",
+  "What is Traditional Marketing?",
+  "What is Digital Marketing?",
+  "Six Major Differences",
+  "Case Study: A Fashion Launch",
+  "Measurement and Performance",
+  "Integrated Marketing Strategy",
+  "Lesson Summary"
+ ],
+ "notice": "Fictiva, Sample Street Kitchen and the bakery are fictional. Interfaces and figures are illustrative.<br>Google, Google Ads and YouTube are trademarks of Google LLC; Facebook and Instagram are trademarks of Meta Platforms, Inc. No endorsement implied.",
+ "photos": {
+  "square": "d126b9ec4b06e5d4",
+  "kiosk": "6ce9abff2ba3648b",
+  "tvroom": "883213cda9cba09b",
+  "radio": "dd0b625833738eb3",
+  "flyers": "a7f545faa9f39747",
+  "mags": "6c59a4657bce74f0",
+  "phone": "043f3655deab6e7c",
+  "typing": "01bfc6a5c53e5086",
+  "keyboard": "f832819c27315a8c",
+  "team": "3f81dc46066404ab",
+  "citynight": "65b3751f8d953e23",
+  "tvset": "8d9b602f440109a0",
+  "daily": "17e2313cd8312253",
+  "post": "62432b63d2766648",
+  "brochure": "936cff3302fa908d",
+  "street": "1e77cd8bee353623",
+  "mall": "ee7773b6789481c7",
+  "rack": "57f6bf7b4d698978",
+  "window": "d412a5cd650c21e2",
+  "shirts": "c94b9a2fcdd09e2f",
+  "shopper": "550c788698dcdf17",
+  "camera": "da7098c3189c88e9",
+  "dine": "7ed0705cde4ac43d",
+  "kitchen": "198a4e01ffd2ba24",
+  "evening": "0f9b7d13a8e47159",
+  "plate": "fc72b609ff76af53",
+  "cafe2": "973411d193107c9c",
+  "dish": "1fd0ded3274a3097"
+ },
+ "warm": [
+  "dine",
+  "kitchen",
+  "evening",
+  "plate",
+  "cafe2",
+  "shirts",
+  "window",
+  "dish"
+ ],
+ "uncropped": [
+  "shopper",
+  "camera",
+  "cafe2",
+  "phone",
+  "rack",
+  "window",
+  "shirts",
+  "plate",
+  "kitchen",
+  "post",
+  "brochure",
+  "dish"
+ ],
+ "focus": {
+  "phone": 0.3,
+  "shopper": 0.35,
+  "camera": 0.4,
+  "kiosk": 0.3,
+  "radio": 0.4
+ },
+ "box": {
+  "square": [
+   0.3,
+   0.0,
+   1,
+   0.62
+  ]
+ }
+}

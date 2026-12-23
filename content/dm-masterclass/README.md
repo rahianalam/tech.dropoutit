@@ -3,17 +3,21 @@
 | Lesson | Video | Subtitles | Credits |
 | --- | --- | --- | --- |
 | 1.1 What is Digital Marketing? (18:00, 1080p) | [dm-masterclass-lesson-1-1.mp4](lesson-1-1/dm-masterclass-lesson-1-1.mp4) | [lesson-1-1.srt](lesson-1-1/lesson-1-1.srt) (also burned in) | [CREDITS.md](lesson-1-1/CREDITS.md) |
+| 1.2 Traditional Marketing vs Digital Marketing (19:28, 1080p) | [dm-masterclass-lesson-1-2.mp4](lesson-1-2/dm-masterclass-lesson-1-2.mp4) | [lesson-1-2.srt](lesson-1-2/lesson-1-2.srt) (also burned in) | [CREDITS.md](lesson-1-2/CREDITS.md) |
 
-The video is in git only so the first lesson has a public link. GitHub refuses files over 100 MB and every video stays in the history, so upload later lessons through the admin panel (server storage) instead.
+The videos are in git only so that they have a public link while the server is offline. GitHub refuses files over 100 MB and every video stays in the history, so once the server is running, upload lessons through the admin panel (server storage) instead.
 
-**In the app:** Home shows the lesson as a free lesson (`app/lib/features/course/masterclass.dart`).
+**In the app:** Home opens the free lessons (`app/lib/features/course/masterclass.dart`).
 **On the server:** `docker compose exec api node dist/seed/masterclass.js` publishes the course under the admin's profile.
 
-## How the video is made (`studio/`)
+## How a video is made (`studio/`)
 
-1. `script.py` holds the narration. `{}` marks the moment a visual appears.
+Each lesson has a folder in `studio/lessons/`; everything else is shared, so the presenter, voice, type and colours stay the same. Run the scripts from `studio/` with `LESSON=1-2` (output goes to `studio/build/1-2/`).
+
+1. `lessons/<id>/script.py` holds the narration. `{}` marks the moment a visual appears.
 2. `tts.py` speaks it (Kokoro, British male voice), `asr.py` transcribes it back to catch mispronounced words.
 3. `timeline.py` fits every scene to its planned length and writes the subtitles. `music.py` writes the background music.
-4. `film/build.py` builds `film.html` (graphics in `shots.js`, presenter in `instructor.js`), `film/render.cjs <first frame> <last frame> <out.mp4>` films it.
+4. `film/build.py` builds `film.html` from the lesson's `shots.js` and `film.json` (photos, scene names, credits). `film/stills.cjs` saves one picture per visual cue and reports text that is cut off or behind the subtitles.
+5. `film/render.cjs <first frame> <last frame> <out.mp4>` films it into `build/<id>/seg/`, and `mix.sh` adds the sound and subtitles.
 
-The scripts expect the Kokoro model files in `studio/tts/`, the Lucide icons in `studio/icons/` and the photos in `studio/photos/`. These are downloads and are not in git.
+The scripts expect the Kokoro model files in `studio/tts/`, the Lucide icons in `studio/icons/`, the photos in `studio/photos/` and the Open Images lists in `studio/oi/`. These are downloads and are not in git.

@@ -30,7 +30,7 @@ function mk(s,i){
 let shots=[],cur;
 function init(){shots=TL.shots.map(mk);const c=document.getElementById('card');
 }
-const NAMES=['','Introduction','What is Digital Marketing?','How Digital Marketing Works','A Real-World Business Example','The Main Digital Marketing Channels','The Business Benefits','Lesson Summary'];
+const NAMES=['',...LES.names];
 let cardKey=null,subKey=null;
 const X=.55;
 function seek(t){
@@ -44,7 +44,7 @@ function seek(t){
   top.style.opacity=(t<TL.shots[3].a||cd||t>TL.T-13.4)?0:1;
   document.getElementById('t2').textContent=NAMES[sc.sc];
   const K=document.getElementById('card');
-  if(cd){K.style.display='block';if(cardKey!=cd[2]){cardKey=cd[2];K.innerHTML=`<div class="fill dark grid"><div class="abs num" id="kn" style="right:90px;top:250px;font-size:760px;color:rgba(143,188,255,.09)">${cd[2]}</div><div class="abs" style="left:170px;top:400px"><div class="k" id="kk">Part ${cd[2]} of 7</div><div id="kl" style="width:150px;height:8px;border-radius:4px;background:var(--blue);margin:28px 0 36px"></div><h1 id="kt" style="font-size:104px;max-width:1350px">${NAMES[cd[2]]}</h1></div></div>`}
+  if(cd){K.style.display='block';if(cardKey!=cd[2]){cardKey=cd[2];K.innerHTML=`<div class="fill dark grid"><div class="abs num" id="kn" style="right:90px;top:250px;font-size:760px;color:rgba(143,188,255,.09)">${cd[2]}</div><div class="abs" style="left:170px;top:400px"><div class="k" id="kk">Part ${cd[2]} of ${LES.names.length}</div><div id="kl" style="width:150px;height:8px;border-radius:4px;background:var(--blue);margin:28px 0 36px"></div><h1 id="kt" style="font-size:104px;max-width:1350px">${NAMES[cd[2]]}</h1></div></div>`}
     const u=t-cd[0],o=cd[1]-t;const g=id=>document.getElementById(id).style;
     K.style.clipPath=u<.7?`inset(0 ${(100*(1-eio(u/.7))).toFixed(2)}% 0 0)`:o<.7?`inset(0 0 0 ${(100*(1-eio(o/.7))).toFixed(2)}%)`:'none';
     g('kk').opacity=cl((u-.5)/.4);g('kl').transform=`scaleX(${eo((u-.6)/.8)})`;g('kl').transformOrigin='0 0';g('kt').opacity=cl((u-.7)/.5);g('kt').transform=`translateY(${40*(1-eo((u-.7)/.7))}px)`;g('kn').transform=`translateX(${-30*u}px)`;

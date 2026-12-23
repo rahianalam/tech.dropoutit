@@ -1,0 +1,8 @@
+build/
+tts/
+icons/
+photos/
+oi/
+venv/
+__pycache__/
+film/img/

@@ -1,0 +1,1151 @@
+1
+00:00:01,600 --> 00:00:07,207
+For more than a century, businesses
+spoke to their customers from billboards,
+
+2
+00:00:07,207 --> 00:00:10,484
+in newspapers, on television, over the radio,
+
+3
+00:00:10,484 --> 00:00:14,302
+on printed flyers, and in
+the pages of magazines.
+
+4
+00:00:15,034 --> 00:00:17,889
+Then, the audience picked up a phone.
+
+5
+00:00:18,622 --> 00:00:24,738
+Now, the same customer searches on Google,
+scrolls past an advertisement on Facebook
+
+6
+00:00:24,738 --> 00:00:30,958
+or Instagram, shops online, and leaves
+behind data that a marketer can learn from.
+
+7
+00:00:31,691 --> 00:00:37,089
+The world of marketing has changed.
+But it hasn't started again from zero.
+
+8
+00:00:39,864 --> 00:00:44,452
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+9
+00:00:50,427 --> 00:00:56,670
+This is Lesson 1.2. Traditional
+marketing versus digital marketing.
+
+10
+00:01:00,895 --> 00:01:04,270
+In the last lesson, we
+defined digital marketing.
+
+11
+00:01:04,270 --> 00:01:08,584
+Today, we place it beside the
+approach that came before it.
+
+12
+00:01:09,317 --> 00:01:13,134
+Why learn both? Because many
+real businesses use both,
+
+13
+00:01:13,134 --> 00:01:18,120
+and a marketer who knows only one
+can give only half of the advice.
+
+14
+00:01:18,853 --> 00:01:24,180
+By the end, you'll be able to explain
+each approach, compare them on six points,
+
+15
+00:01:24,180 --> 00:01:28,825
+read the key performance numbers,
+and combine the two in one plan.
+
+16
+00:01:34,050 --> 00:01:38,703
+Let's start with the older of the
+two. What is traditional marketing?
+
+17
+00:01:39,603 --> 00:01:42,223
+Traditional marketing is the promotion
+
+18
+00:01:42,223 --> 00:01:45,920
+of products and services
+through offline channels.
+
+19
+00:01:46,820 --> 00:01:52,034
+Offline simply means that the message
+reaches people without the internet:
+
+20
+00:01:52,034 --> 00:01:55,032
+on paper, on air, or out in the street.
+
+21
+00:01:55,932 --> 00:02:00,739
+You've met it thousands of times. You
+just may not have called it marketing.
+
+22
+00:02:01,639 --> 00:02:07,481
+Think of the radio jingle you still remember,
+or the poster you pass every morning.
+
+23
+00:02:09,349 --> 00:02:11,845
+Let's look at six common forms.
+
+24
+00:02:12,745 --> 00:02:16,779
+Television advertisements
+combine picture, sound and story,
+
+25
+00:02:16,779 --> 00:02:20,790
+and they can reach a large
+audience at the same moment.
+
+26
+00:02:21,690 --> 00:02:27,608
+Radio commercials travel with people:
+in the car, in the kitchen, or at work.
+
+27
+00:02:28,508 --> 00:02:31,344
+Newspaper promotions sit beside the news,
+
+28
+00:02:31,344 --> 00:02:36,022
+and can borrow some of the trust
+that readers give to the paper.
+
+29
+00:02:36,922 --> 00:02:42,533
+Billboards repeat one short message
+to everyone who passes, day after day.
+
+30
+00:02:43,433 --> 00:02:49,028
+Direct mail arrives at the front door,
+addressed to a household or a person.
+
+31
+00:02:49,928 --> 00:02:52,727
+And printed brochures give an interested
+
+32
+00:02:52,727 --> 00:02:56,405
+customer something detailed
+to hold, and to keep.
+
+33
+00:02:57,305 --> 00:03:00,652
+Many campaigns use two or
+three of these at once,
+
+34
+00:03:00,652 --> 00:03:04,794
+so that people meet the same
+message in different places.
+
+35
+00:03:06,662 --> 00:03:09,904
+Put these together, and
+you can see the pattern.
+
+36
+00:03:10,804 --> 00:03:15,897
+It begins with traditional marketing.
+The business communicates offline.
+
+37
+00:03:15,897 --> 00:03:19,505
+The message reaches a mass
+audience. And over time,
+
+38
+00:03:19,505 --> 00:03:23,716
+that builds brand awareness,
+and helps to win customers.
+
+39
+00:03:25,584 --> 00:03:28,367
+This approach has real strengths.
+
+40
+00:03:29,267 --> 00:03:34,830
+It can reach people who are rarely online.
+It feels physical, and often credible.
+
+41
+00:03:34,830 --> 00:03:39,062
+And it can make a brand feel
+familiar across a whole city.
+
+42
+00:03:39,962 --> 00:03:43,446
+It has limits too. It can
+be expensive to produce,
+
+43
+00:03:43,446 --> 00:03:48,226
+it's slow to change, and it's hard
+to know exactly who responded.
+
+44
+00:03:49,126 --> 00:03:52,816
+Keep that last point in
+mind. We'll come back to it.
+
+45
+00:03:58,284 --> 00:04:04,019
+Now, the newer approach. You'll
+remember the definition from Lesson 1.1.
+
+46
+00:04:04,919 --> 00:04:08,195
+Digital marketing is the
+promotion of products,
+
+47
+00:04:08,195 --> 00:04:12,768
+services and brands through
+digital channels and technologies.
+
+48
+00:04:13,668 --> 00:04:17,516
+The goal hasn't changed. What
+has changed is the connection.
+
+49
+00:04:17,516 --> 00:04:22,190
+The customer can answer back, and
+the business can see what happened.
+
+50
+00:04:23,090 --> 00:04:26,809
+That connection is what
+separates the two approaches.
+
+51
+00:04:28,677 --> 00:04:32,194
+Here are seven places where
+you'll see it working.
+
+52
+00:04:33,094 --> 00:04:36,366
+Search engine optimisation helps a useful
+
+53
+00:04:36,366 --> 00:04:40,127
+page to appear in the unpaid search results.
+
+54
+00:04:41,027 --> 00:04:46,550
+Google Ads places a paid message in front
+of someone who is searching right now.
+
+55
+00:04:47,450 --> 00:04:51,666
+Facebook Ads can show an offer
+to people in a chosen area,
+
+56
+00:04:51,666 --> 00:04:53,805
+or with a chosen interest.
+
+57
+00:04:54,705 --> 00:05:00,345
+Instagram marketing tells a brand's
+story through pictures and short videos.
+
+58
+00:05:01,245 --> 00:05:04,829
+YouTube videos can teach,
+demonstrate and entertain,
+
+59
+00:05:04,829 --> 00:05:07,698
+long after the day they are published.
+
+60
+00:05:08,598 --> 00:05:12,840
+Email newsletters go to people
+who have asked to hear from you.
+
+61
+00:05:13,740 --> 00:05:17,041
+And the business website
+brings all of them together,
+
+62
+00:05:17,041 --> 00:05:20,529
+because that's where many
+visitors become customers.
+
+63
+00:05:21,429 --> 00:05:24,496
+You don't need to remember every detail today.
+
+64
+00:05:24,496 --> 00:05:27,680
+We'll study these channels in later lessons.
+
+65
+00:05:29,548 --> 00:05:32,569
+This time, the pattern has five steps.
+
+66
+00:05:33,469 --> 00:05:38,380
+It begins with digital marketing.
+The business communicates online.
+
+67
+00:05:38,380 --> 00:05:43,218
+It speaks to targeted audiences.
+Their engagement can be measured.
+
+68
+00:05:43,218 --> 00:05:46,253
+And the result can be leads and sales.
+
+69
+00:05:48,120 --> 00:05:51,860
+Measurable engagement is the big idea here.
+
+70
+00:05:52,760 --> 00:05:56,563
+Imagine a small bakery that
+promotes a new cake online.
+
+71
+00:05:56,563 --> 00:06:01,403
+By the evening, the owner can see
+how many times the advert was shown,
+
+72
+00:06:01,403 --> 00:06:05,386
+how many people clicked, and
+how many placed an order.
+
+73
+00:06:06,286 --> 00:06:08,962
+If one picture works better than another,
+
+74
+00:06:08,962 --> 00:06:12,149
+tomorrow's advert can use the better picture.
+
+75
+00:06:13,049 --> 00:06:17,909
+That doesn't make digital marketing
+easy, and it doesn't guarantee results.
+
+76
+00:06:17,909 --> 00:06:20,946
+It means that you can learn while you work.
+
+77
+00:06:26,413 --> 00:06:31,954
+Now, let's put them side by side. We'll
+compare six points, one at a time.
+
+78
+00:06:32,324 --> 00:06:34,839
+As you listen, don't look for a winner.
+
+79
+00:06:34,839 --> 00:06:38,571
+Look for the situations where
+each approach is useful.
+
+80
+00:06:38,942 --> 00:06:41,883
+These are general patterns, not strict rules,
+
+81
+00:06:41,883 --> 00:06:44,878
+and you'll meet exceptions to all of them.
+
+82
+00:06:45,978 --> 00:06:48,924
+Difference one: marketing channels.
+
+83
+00:06:49,294 --> 00:06:55,272
+Traditional marketing uses television,
+radio, newspapers and billboards.
+
+84
+00:06:55,642 --> 00:07:00,695
+Digital marketing uses Google,
+social media, websites and email.
+
+85
+00:07:01,065 --> 00:07:03,862
+So the first question is always the same.
+
+86
+00:07:03,862 --> 00:07:07,182
+Where does your customer actually spend time?
+
+87
+00:07:07,552 --> 00:07:11,147
+A commuter may pass the
+same billboard twice a day.
+
+88
+00:07:11,147 --> 00:07:16,825
+A student may never open a newspaper,
+but may check a phone before breakfast.
+
+89
+00:07:17,925 --> 00:07:20,880
+Difference two: audience targeting.
+
+90
+00:07:21,250 --> 00:07:25,050
+Traditional marketing often
+speaks to a broad audience.
+
+91
+00:07:25,050 --> 00:07:28,132
+A billboard can't choose who looks at it.
+
+92
+00:07:28,503 --> 00:07:31,770
+Digital marketing offers
+more granular options.
+
+93
+00:07:31,770 --> 00:07:34,621
+You can narrow your audience by location,
+
+94
+00:07:34,621 --> 00:07:38,277
+by interest, or by what
+people are searching for.
+
+95
+00:07:38,648 --> 00:07:42,827
+Broad isn't bad. If almost
+everyone could buy your product,
+
+96
+00:07:42,827 --> 00:07:45,060
+a broad message makes sense.
+
+97
+00:07:45,431 --> 00:07:47,292
+But if you sell wedding dresses,
+
+98
+00:07:47,292 --> 00:07:51,265
+you'll probably want to reach
+people who are planning a wedding.
+
+99
+00:07:52,365 --> 00:07:54,672
+Difference three: measurement.
+
+100
+00:07:55,043 --> 00:07:58,451
+Traditional marketing often relies on surveys,
+
+101
+00:07:58,451 --> 00:08:01,711
+reach estimates and other indirect measures.
+
+102
+00:08:01,711 --> 00:08:08,110
+A newspaper knows roughly how many copies
+it sold, but not who noticed your advert.
+
+103
+00:08:08,480 --> 00:08:14,611
+Digital marketing can track clicks,
+impressions, conversions and website activity.
+
+104
+00:08:14,982 --> 00:08:18,506
+One word of caution.
+Digital data isn't perfect.
+
+105
+00:08:18,506 --> 00:08:23,351
+Privacy choices, and people switching
+between devices, leave gaps.
+
+106
+00:08:23,351 --> 00:08:28,593
+So treat the numbers as strong
+evidence, and not as the whole truth.
+
+107
+00:08:29,693 --> 00:08:32,352
+Difference four: communication.
+
+108
+00:08:32,723 --> 00:08:35,394
+Traditional marketing is often one-way.
+
+109
+00:08:35,394 --> 00:08:38,795
+The business speaks, and the audience listens.
+
+110
+00:08:39,165 --> 00:08:43,037
+Digital marketing can support
+a two-way conversation.
+
+111
+00:08:43,037 --> 00:08:48,401
+People can comment, ask a question,
+leave a review, or send a message.
+
+112
+00:08:48,772 --> 00:08:51,960
+That's an opportunity and a responsibility,
+
+113
+00:08:51,960 --> 00:08:56,881
+because a question that nobody
+answers can be seen by everyone.
+
+114
+00:08:57,251 --> 00:09:02,336
+A quick and polite reply can win
+more trust than the advert itself.
+
+115
+00:09:03,436 --> 00:09:06,252
+Difference five: optimisation.
+
+116
+00:09:06,622 --> 00:09:10,914
+Once a brochure is printed, a
+change can mean a new design,
+
+117
+00:09:10,914 --> 00:09:14,000
+another print run and another delivery.
+
+118
+00:09:14,371 --> 00:09:17,707
+Many digital campaigns
+can be adjusted quickly.
+
+119
+00:09:17,707 --> 00:09:22,997
+You can change a headline, a picture
+or a budget, often within minutes.
+
+120
+00:09:23,368 --> 00:09:27,476
+So with print, check everything
+twice before you approve it.
+
+121
+00:09:27,847 --> 00:09:31,297
+And with digital, don't
+change everything every hour.
+
+122
+00:09:31,297 --> 00:09:34,868
+Give a campaign enough time
+to teach you something.
+
+123
+00:09:35,967 --> 00:09:38,927
+And difference six: geographic reach.
+
+124
+00:09:39,297 --> 00:09:43,939
+Traditional marketing can focus
+on one neighbourhood with a flyer,
+
+125
+00:09:43,939 --> 00:09:47,635
+or on a whole country with
+a television campaign.
+
+126
+00:09:48,005 --> 00:09:50,650
+Digital marketing can reach a local,
+
+127
+00:09:50,650 --> 00:09:56,631
+a national or an international audience,
+sometimes from the same small office.
+
+128
+00:09:57,001 --> 00:10:01,201
+But remember, reaching another
+country isn't the same as serving it.
+
+129
+00:10:01,201 --> 00:10:05,464
+Before you advertise there, make
+sure that you can deliver there.
+
+130
+00:10:06,564 --> 00:10:10,223
+So, there are six differences:
+channels, targeting,
+
+131
+00:10:10,223 --> 00:10:14,993
+measurement, communication,
+optimisation, and geographic reach.
+
+132
+00:10:15,363 --> 00:10:18,679
+If you're taking notes,
+this is the table to copy.
+
+133
+00:10:18,679 --> 00:10:21,713
+Pause the video here if you need a moment.
+
+134
+00:10:26,413 --> 00:10:29,539
+Let's bring this to life with a case study.
+
+135
+00:10:30,439 --> 00:10:36,095
+Meet Fictiva, a clothing company that is
+about to launch a new fashion collection.
+
+136
+00:10:36,095 --> 00:10:40,345
+The company is fictional, but
+its problem is a common one.
+
+137
+00:10:41,245 --> 00:10:44,140
+The collection is ready. The shops are ready.
+
+138
+00:10:44,140 --> 00:10:48,892
+Now, people need to hear about it,
+and then they need a reason to buy.
+
+139
+00:10:49,792 --> 00:10:53,311
+The team has one question.
+How should we tell them?
+
+140
+00:10:55,179 --> 00:10:59,072
+Suppose the team begins
+with a traditional plan.
+
+141
+00:10:59,972 --> 00:11:03,031
+It books billboards near
+the main shopping areas,
+
+142
+00:11:03,031 --> 00:11:07,152
+so people see the collection
+when they're already out to shop.
+
+143
+00:11:08,052 --> 00:11:10,850
+It places advertisements in the newspaper,
+
+144
+00:11:10,850 --> 00:11:13,898
+with the launch date and the shop address.
+
+145
+00:11:14,798 --> 00:11:18,858
+It prints brochures and
+flyers to hand out in store.
+
+146
+00:11:19,758 --> 00:11:24,865
+And it runs a television advertisement,
+to show the clothes in movement.
+
+147
+00:11:26,733 --> 00:11:30,382
+What can this achieve?
+Recognition. Over a few weeks,
+
+148
+00:11:30,382 --> 00:11:33,824
+many people in the city
+may come to know the name,
+
+149
+00:11:33,824 --> 00:11:36,484
+and the brand can feel established.
+
+150
+00:11:37,384 --> 00:11:42,218
+What's harder to see is which of those
+adverts sent somebody to the shop.
+
+151
+00:11:44,086 --> 00:11:48,023
+Now, suppose the team
+begins with a digital plan.
+
+152
+00:11:48,923 --> 00:11:52,091
+Instagram product advertisements show the key
+
+153
+00:11:52,091 --> 00:11:55,721
+outfits to people who are
+interested in fashion.
+
+154
+00:11:56,621 --> 00:12:02,434
+Facebook promotional campaigns invite
+local customers to the launch event.
+
+155
+00:12:03,334 --> 00:12:09,496
+Google Search Ads can appear when somebody
+searches for, say, a linen summer jacket.
+
+156
+00:12:10,396 --> 00:12:13,911
+A fashion creator wears
+the collection in a video,
+
+157
+00:12:13,911 --> 00:12:17,254
+and clearly labels it as a paid partnership.
+
+158
+00:12:18,154 --> 00:12:24,153
+The ecommerce website lets people choose
+a size, and order at any time of day.
+
+159
+00:12:25,053 --> 00:12:29,240
+And an email gives existing
+customers early access.
+
+160
+00:12:31,108 --> 00:12:35,242
+What can this achieve? A direct
+path from interest to purchase,
+
+161
+00:12:35,242 --> 00:12:38,510
+with many of the steps measured along the way.
+
+162
+00:12:39,410 --> 00:12:41,347
+What's harder is standing out,
+
+163
+00:12:41,347 --> 00:12:46,116
+because plenty of other fashion
+brands are competing in the same feed.
+
+164
+00:12:47,984 --> 00:12:51,634
+So, which plan is right? Both
+can build brand awareness,
+
+165
+00:12:51,634 --> 00:12:56,056
+and both can lead to sales. They
+simply do it in different ways.
+
+166
+00:12:56,956 --> 00:13:00,323
+The best strategy depends on three things.
+
+167
+00:13:01,223 --> 00:13:06,654
+Your business objectives. Do you need to
+be known, or do you need orders this week?
+
+168
+00:13:07,554 --> 00:13:11,712
+Your audience. Who are they,
+and where do they pay attention?
+
+169
+00:13:12,612 --> 00:13:17,913
+And your available budget. What can you
+afford to do properly, and for long enough?
+
+170
+00:13:18,813 --> 00:13:22,262
+Fictiva might choose
+billboards for the launch week,
+
+171
+00:13:22,262 --> 00:13:25,512
+and digital campaigns for
+the months that follow.
+
+172
+00:13:25,512 --> 00:13:29,476
+A smaller brand might start
+online, and add print later.
+
+173
+00:13:30,376 --> 00:13:33,896
+What matters is that the
+choice follows the customer,
+
+174
+00:13:33,896 --> 00:13:36,404
+and not the fashion of the moment.
+
+175
+00:13:41,871 --> 00:13:46,679
+Let's look more closely at measurement.
+This is a sample dashboard,
+
+176
+00:13:46,679 --> 00:13:52,455
+and every number on it is an educational
+example, not a real campaign result.
+
+177
+00:13:53,355 --> 00:13:57,097
+Impressions are the number of
+times the advert was shown.
+
+178
+00:13:57,097 --> 00:14:00,445
+Reach is the number of
+different people who saw it.
+
+179
+00:14:00,445 --> 00:14:04,503
+And clicks are the number of
+times somebody clicked on it.
+
+180
+00:14:05,403 --> 00:14:09,837
+Click-through rate, or CTR, is
+clicks divided by impressions.
+
+181
+00:14:09,837 --> 00:14:15,539
+Here, two thousand clicks from forty
+thousand impressions is five per cent.
+
+182
+00:14:17,407 --> 00:14:19,305
+Now, follow the money.
+
+183
+00:14:20,205 --> 00:14:23,506
+The advertising budget
+is five hundred dollars.
+
+184
+00:14:23,506 --> 00:14:26,807
+It brings two thousand
+visitors to the website.
+
+185
+00:14:26,807 --> 00:14:31,411
+One hundred of them become leads,
+and twenty become customers.
+
+186
+00:14:32,311 --> 00:14:35,637
+At each step the group gets
+smaller, and that's normal.
+
+187
+00:14:35,637 --> 00:14:39,514
+You saw the same pattern in the
+funnel from our last lesson.
+
+188
+00:14:41,381 --> 00:14:44,356
+The conversion rate, from visitor to lead,
+
+189
+00:14:44,356 --> 00:14:48,926
+is one hundred divided by two
+thousand. That's five per cent.
+
+190
+00:14:49,826 --> 00:14:55,986
+The cost per lead, or CPL, is five hundred
+dollars divided by one hundred leads.
+
+191
+00:14:55,986 --> 00:14:57,776
+That's five dollars.
+
+192
+00:14:58,676 --> 00:15:03,663
+And if those twenty customers spend
+fifteen hundred dollars in total,
+
+193
+00:15:03,663 --> 00:15:06,700
+the return on ad spend, or ROAS, is three.
+
+194
+00:15:06,700 --> 00:15:11,721
+That means three dollars of sales
+for every dollar of advertising.
+
+195
+00:15:13,588 --> 00:15:18,425
+Sales are not the same as profit,
+because the products cost money too.
+
+196
+00:15:18,425 --> 00:15:21,647
+But now, the team can ask better questions.
+
+197
+00:15:22,547 --> 00:15:25,981
+Why did most visitors
+leave? Is the offer clear?
+
+198
+00:15:25,981 --> 00:15:30,310
+Is the page easy to use? That's
+how performance improves.
+
+199
+00:15:35,777 --> 00:15:40,241
+Here's the good news. Businesses
+don't always need to choose.
+
+200
+00:15:41,141 --> 00:15:45,503
+Traditional advertising, digital
+advertising, social media,
+
+201
+00:15:45,503 --> 00:15:50,337
+a website, and email marketing
+can all carry the same message.
+
+202
+00:15:51,237 --> 00:15:55,495
+Together, they form an
+integrated marketing strategy.
+
+203
+00:15:56,395 --> 00:15:59,788
+It means that every channel
+shares the same message,
+
+204
+00:15:59,788 --> 00:16:04,736
+the same look and the same offer, so
+each one makes the others stronger.
+
+205
+00:16:06,604 --> 00:16:11,426
+Here's how that might look for a local
+restaurant that is about to open.
+
+206
+00:16:12,326 --> 00:16:16,972
+We'll call it Sample Street Kitchen,
+and it's another fictional business.
+
+207
+00:16:17,872 --> 00:16:22,413
+The budget is modest, so every
+channel needs a clear job.
+
+208
+00:16:24,281 --> 00:16:29,438
+Three weeks before the opening, a
+billboard on the main road shows one dish,
+
+209
+00:16:29,438 --> 00:16:32,130
+one date, and one short web address.
+
+210
+00:16:33,030 --> 00:16:36,523
+At the same time, social
+media follows the story:
+
+211
+00:16:36,523 --> 00:16:39,767
+the kitchen, the first menu, and the team.
+
+212
+00:16:40,667 --> 00:16:44,505
+People who saw the billboard
+search for the name on Google,
+
+213
+00:16:44,505 --> 00:16:48,984
+and there they find the opening
+hours, the location and the menu.
+
+214
+00:16:49,884 --> 00:16:54,097
+They tap, and reserve a table
+online, in about a minute.
+
+215
+00:16:54,997 --> 00:16:59,594
+And after the meal, an email says
+thank you, and invites them back.
+
+216
+00:17:01,462 --> 00:17:05,356
+Notice what happened. The
+billboard created curiosity.
+
+217
+00:17:05,356 --> 00:17:09,539
+Social media kept it alive.
+Search answered the questions.
+
+218
+00:17:09,539 --> 00:17:13,973
+And the online reservation
+turned interest into a booking.
+
+219
+00:17:14,873 --> 00:17:19,281
+The restaurant can even use a
+special web address on the billboard,
+
+220
+00:17:19,281 --> 00:17:22,570
+to estimate how many
+bookings began in the street.
+
+221
+00:17:22,570 --> 00:17:26,571
+That's traditional and digital
+marketing, working as one.
+
+222
+00:17:32,038 --> 00:17:34,467
+Let's review what we've learned.
+
+223
+00:17:35,202 --> 00:17:37,726
+Traditional marketing works offline.
+
+224
+00:17:37,726 --> 00:17:43,024
+It's strong for broad reach, for
+physical presence, and for familiarity.
+
+225
+00:17:43,759 --> 00:17:47,631
+Digital marketing works online.
+It's strong for targeting,
+
+226
+00:17:47,631 --> 00:17:51,618
+for interaction, for measurement,
+and for quick changes.
+
+227
+00:17:52,354 --> 00:17:57,694
+And an integrated strategy lets each
+one do the job that it does best.
+
+228
+00:17:58,430 --> 00:18:02,151
+Neither approach is out of
+date, and neither one is magic.
+
+229
+00:18:02,151 --> 00:18:06,700
+They are tools, and a good marketer
+knows when to pick up each one.
+
+230
+00:18:08,329 --> 00:18:12,017
+Before the next lesson,
+here's a short exercise.
+
+231
+00:18:12,752 --> 00:18:18,404
+Find one traditional advert near your
+home, such as a poster or a flyer.
+
+232
+00:18:19,140 --> 00:18:22,127
+Then, look for the same business online.
+
+233
+00:18:22,863 --> 00:18:26,104
+Now ask yourself: do the
+two tell the same story?
+
+234
+00:18:26,104 --> 00:18:29,529
+If they don't, write down
+what you would change.
+
+235
+00:18:30,265 --> 00:18:32,082
+It only takes ten minutes,
+
+236
+00:18:32,082 --> 00:18:36,737
+and it will train you to see
+marketing as one connected system.
+
+237
+00:18:38,366 --> 00:18:40,772
+Here is the key takeaway.
+
+238
+00:18:41,507 --> 00:18:46,303
+Traditional marketing and digital
+marketing have different strengths.
+
+239
+00:18:47,038 --> 00:18:51,807
+Successful businesses select the
+right channels based on their goals,
+
+240
+00:18:51,807 --> 00:18:54,338
+customers and marketing strategy.
+
+241
+00:18:58,167 --> 00:19:02,557
+In Lesson 1.3, we'll explore
+the types of digital marketing,
+
+242
+00:19:02,557 --> 00:19:05,806
+and you'll learn what each one does best.
+
+243
+00:19:06,542 --> 00:19:09,961
+Keep your notes close,
+because we'll build on them.
+
+244
+00:19:10,696 --> 00:19:13,809
+Thank you for learning with
+me. I'll see you there.

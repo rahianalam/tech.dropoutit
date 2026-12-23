@@ -1,6 +1,7 @@
 import json,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve
-T=json.load(open('timeline.json')); sr=48000; D=T['T']; N=int(D*sr); rng=np.random.default_rng(4)
+from lesson import W
+T=json.load(open(W+'timeline.json')); sr=48000; D=T['T']; N=int(D*sr); rng=np.random.default_rng(4)
 beat=60/80; bar=4*beat; f=lambda m:440*2**((m-69)/12)
 prog=[[50,57,61,66,69],[47,54,57,62,66],[43,50,54,59,62],[45,52,57,59,64],[50,57,61,66,69],[42,49,57,61,64],[43,50,59,62,66],[45,52,57,61,64]]
 L=int(bar*8*sr); t=np.arange(L+int(bar*sr))/sr
@@ -28,7 +29,7 @@ order=[1,0,2,0,0,2,0,2]
 while i<N: a=A[order[k%len(order)]] if i else A[1]; n=min(L,N-i); m[i:i+n]=a[:n]; i+=n; k+=1
 m=sosfilt(butter(2,[70,6500],'band',fs=sr,output='sos'),m,axis=0).astype('float32'); m/=np.sqrt((m[:60*sr]**2).mean())
 # gain: louder without voice
-v,vs=sf.read('voice.wav',dtype='float32'); hop=vs//50; e=np.array([np.abs(v[j:j+hop]).max() for j in range(0,len(v)-hop,hop)])>.02
+v,vs=sf.read(W+'voice.wav',dtype='float32'); hop=vs//50; e=np.array([np.abs(v[j:j+hop]).max() for j in range(0,len(v)-hop,hop)])>.02
 g=np.zeros(len(e)); act=np.convolve(e,np.ones(80),'same')>0
 db=np.where(act,-35.5,-24.5); y=db[0]
 for j in range(len(db)): c=.05 if db[j]<y else .02; y+=c*(db[j]-y); g[j]=y
@@ -36,4 +37,4 @@ G=np.interp(np.arange(N)/sr,np.arange(len(g))/50,g); m*=(10**(G/20))[:,None].ast
 fi=int(1.2*sr); m[:fi]*=np.linspace(0,1,fi)[:,None]; fo=int(5*sr); m[-fo:]*=(np.linspace(1,0,fo)**1.5)[:,None]
 for c in T['cards']: # soft whoosh
     n=int(1.3*sr); q=np.arange(n)/sr; w=sosfilt(butter(2,[300,2600],'band',fs=sr,output='sos'),rng.normal(size=(n,2)),axis=0)*(np.sin(np.pi*q/1.3)**3)[:,None]*.028; s=int((c[0]-.15)*sr); m[s:s+n]+=w
-sf.write('music.wav',m,sr)
+sf.write(W+'music.wav',m,sr)
