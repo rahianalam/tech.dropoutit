@@ -64,6 +64,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to measure results and improve them', 'কীভাবে ফলাফল মাপবেন ও উন্নত করবেন'),
     ],
   ),
+  (
+    title: 'Lesson 1.5: B2B vs B2C Marketing',
+    url: '$_repo/bb64e32ea025e7a3bd5eca655cec4e4c63250348/content/dm-masterclass/lesson-1-5/dm-masterclass-lesson-1-5.mp4',
+    minutes: 23,
+    points: [
+      ('What B2B and B2C mean, with everyday examples', 'B2B ও B2C কী, পরিচিত উদাহরণসহ'),
+      ('Six key differences in one comparison table', 'এক তুলনা-ছকে ছয়টি মূল পার্থক্য'),
+      ('How business buyers and consumers decide', 'ব্যবসায়িক ক্রেতা ও সাধারণ ক্রেতা কীভাবে সিদ্ধান্ত নেন'),
+      ('How to build a strategy for each model', 'প্রতিটি মডেলের জন্য কীভাবে কৌশল তৈরি করবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

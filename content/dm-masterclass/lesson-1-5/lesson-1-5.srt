@@ -1,0 +1,1348 @@
+1
+00:00:01,600 --> 00:00:05,028
+It's ten o'clock in the
+morning. In a meeting room,
+
+2
+00:00:05,028 --> 00:00:08,927
+five people are discussing new
+software for their company.
+
+3
+00:00:08,927 --> 00:00:13,345
+On a train, one person is looking
+for a new jacket on a phone.
+
+4
+00:00:14,245 --> 00:00:19,750
+Both of them are about to buy something.
+But they'll buy it in very different ways.
+
+5
+00:00:22,767 --> 00:00:27,355
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+6
+00:00:33,572 --> 00:00:39,166
+This is Lesson 1.5. B2B versus B2C marketing.
+
+7
+00:00:43,633 --> 00:00:47,536
+Not every business sells to
+the same type of customer.
+
+8
+00:00:47,536 --> 00:00:52,090
+Some businesses sell products
+and services to other businesses,
+
+9
+00:00:52,090 --> 00:00:56,026
+while others sell directly
+to individual consumers.
+
+10
+00:00:56,926 --> 00:01:02,108
+Understanding this difference is
+essential because marketing strategies,
+
+11
+00:01:02,108 --> 00:01:07,972
+customer behaviour, communication and
+buying decisions can vary significantly.
+
+12
+00:01:09,839 --> 00:01:14,886
+In this lesson, we will explore B2B
+and B2C marketing and understand
+
+13
+00:01:14,886 --> 00:01:19,367
+how professional marketers
+approach both business models.
+
+14
+00:01:24,834 --> 00:01:29,644
+Let's begin with B2B. The letters
+stand for business to business.
+
+15
+00:01:30,544 --> 00:01:35,303
+One organisation sells a product or
+a service to another organisation.
+
+16
+00:01:35,303 --> 00:01:38,091
+The buyer is not shopping for themselves.
+
+17
+00:01:38,091 --> 00:01:42,035
+They're buying something that
+helps their company to work,
+
+18
+00:01:42,035 --> 00:01:44,053
+to save money, or to grow.
+
+19
+00:01:44,953 --> 00:01:48,917
+Many of these sellers are
+names that you've never heard.
+
+20
+00:01:48,917 --> 00:01:54,406
+But every shop, every hospital and
+every factory has to buy from somebody.
+
+21
+00:01:56,273 --> 00:02:02,371
+You can see B2B marketing in many places,
+although most of us never notice it.
+
+22
+00:02:03,271 --> 00:02:07,365
+It's in the meeting, where two
+companies discuss a contract.
+
+23
+00:02:07,365 --> 00:02:09,138
+It's in the demonstration,
+
+24
+00:02:09,138 --> 00:02:13,618
+where a software company shows
+its product to an organisation.
+
+25
+00:02:14,518 --> 00:02:17,694
+It's in the proposal that
+a consultant presents.
+
+26
+00:02:17,694 --> 00:02:22,311
+It's in the procurement team,
+comparing one supplier with another.
+
+27
+00:02:23,211 --> 00:02:26,425
+It's in the conversation at an industry event.
+
+28
+00:02:26,425 --> 00:02:32,127
+And it's in the presentation of a service
+that a thousand employees might use.
+
+29
+00:02:33,994 --> 00:02:36,814
+Here are four common examples.
+
+30
+00:02:37,714 --> 00:02:42,175
+A software company sells a
+CRM system to another company.
+
+31
+00:02:42,175 --> 00:02:45,541
+CRM means customer relationship management.
+
+32
+00:02:45,541 --> 00:02:51,504
+It helps a sales team to remember
+every customer, and every conversation.
+
+33
+00:02:52,404 --> 00:02:57,392
+A digital marketing agency offers
+SEO services to other businesses.
+
+34
+00:02:57,392 --> 00:03:03,747
+A wholesale supplier sells products to
+retailers, by the box and not by the piece.
+
+35
+00:03:04,647 --> 00:03:08,608
+And an IT consultancy
+designs business solutions,
+
+36
+00:03:08,608 --> 00:03:12,011
+such as a safer network for a law firm.
+
+37
+00:03:13,878 --> 00:03:18,458
+So who are we talking to? We
+call them organisational buyers.
+
+38
+00:03:19,358 --> 00:03:22,850
+The person who uses the
+product wants it to be easy.
+
+39
+00:03:22,850 --> 00:03:28,423
+The manager wants better results. The
+finance director wants to know the full cost.
+
+40
+00:03:28,423 --> 00:03:32,501
+And the technical team wants
+to know whether it's secure.
+
+41
+00:03:33,401 --> 00:03:37,884
+They work for the same company,
+but they ask different questions.
+
+42
+00:03:37,884 --> 00:03:41,402
+B2B marketing means promoting
+products and services
+
+43
+00:03:41,402 --> 00:03:45,100
+to all of these people,
+and helping them to agree.
+
+44
+00:03:50,568 --> 00:03:56,132
+Now, let's look at the other side. B2C.
+It stands for business to consumer.
+
+45
+00:03:57,032 --> 00:04:01,828
+A company sells directly to individual
+people, who buy for themselves,
+
+46
+00:04:01,828 --> 00:04:03,952
+for their family, or as a gift.
+
+47
+00:04:03,952 --> 00:04:09,821
+The money comes out of their own pocket,
+and the product goes into their own life.
+
+48
+00:04:10,720 --> 00:04:15,557
+Think about your own week. A coffee,
+a film, a new pair of trainers.
+
+49
+00:04:15,557 --> 00:04:17,336
+In each of those moments,
+
+50
+00:04:17,336 --> 00:04:21,854
+somebody was doing B2C marketing,
+and you were the audience.
+
+51
+00:04:23,720 --> 00:04:27,485
+This is the marketing that
+we all meet, every day.
+
+52
+00:04:28,384 --> 00:04:31,541
+Somebody orders shoes online, from the sofa.
+
+53
+00:04:31,541 --> 00:04:34,698
+Somebody tries on a coat in a fashion store.
+
+54
+00:04:34,698 --> 00:04:38,894
+Somebody compares headphones
+on an electronics website.
+
+55
+00:04:39,793 --> 00:04:42,461
+Friends order dinner in a restaurant.
+
+56
+00:04:42,461 --> 00:04:48,767
+A family sees an advertisement between two
+videos. And a parcel arrives at the door.
+
+57
+00:04:50,633 --> 00:04:53,418
+Again, here are four examples.
+
+58
+00:04:54,318 --> 00:04:59,587
+A clothing brand sells directly to its
+customers, through its own website.
+
+59
+00:04:59,587 --> 00:05:05,034
+A restaurant serves individual guests,
+and lets them book a table online.
+
+60
+00:05:05,934 --> 00:05:11,163
+An ecommerce store sells electronics,
+from chargers to televisions.
+
+61
+00:05:11,163 --> 00:05:15,769
+And an online education platform
+sells courses to learners.
+
+62
+00:05:15,769 --> 00:05:20,936
+In fact, a student who pays for
+a course is a B2C customer too.
+
+63
+00:05:22,803 --> 00:05:26,272
+B2C marketing targets individual consumers,
+
+64
+00:05:26,272 --> 00:05:30,637
+who purchase products or
+services for personal use.
+
+65
+00:05:31,536 --> 00:05:34,997
+They usually ask simpler
+questions. Do I like it?
+
+66
+00:05:34,997 --> 00:05:39,555
+Can I afford it? Will it arrive
+on time? And can I return it?
+
+67
+00:05:40,454 --> 00:05:42,906
+That doesn't make them easy to win.
+
+68
+00:05:42,906 --> 00:05:46,940
+Consumers have many choices,
+and very little patience.
+
+69
+00:05:48,806 --> 00:05:53,940
+Here's an interesting point. The same
+product can belong to both worlds.
+
+70
+00:05:54,839 --> 00:05:58,917
+A student buys one laptop
+for university. That's B2C.
+
+71
+00:05:58,917 --> 00:06:03,860
+A company buys two hundred
+laptops for its staff. That's B2B.
+
+72
+00:06:04,760 --> 00:06:10,374
+The laptop hasn't changed. What has changed
+is the buyer, and the reason for buying.
+
+73
+00:06:10,374 --> 00:06:15,102
+So always look at the customer
+first, and only then at the product.
+
+74
+00:06:20,568 --> 00:06:24,565
+We know the two definitions.
+Now, let's compare them properly.
+
+75
+00:06:24,565 --> 00:06:26,749
+There are six key differences.
+
+76
+00:06:27,247 --> 00:06:31,203
+The target audience, the buying
+decision, the sales cycle,
+
+77
+00:06:31,203 --> 00:06:35,818
+the communication, the relationship,
+and the marketing channels.
+
+78
+00:06:37,102 --> 00:06:39,804
+Number one. The target audience.
+
+79
+00:06:40,302 --> 00:06:46,741
+B2B marketing speaks to businesses,
+organisations and professional decision-makers.
+
+80
+00:06:46,741 --> 00:06:50,387
+The audience is often
+small, and very specific.
+
+81
+00:06:50,387 --> 00:06:54,593
+For example, operations
+managers in food companies.
+
+82
+00:06:55,091 --> 00:06:59,645
+B2C marketing speaks to individual
+consumers and households.
+
+83
+00:06:59,645 --> 00:07:05,132
+The audience is often much larger,
+such as parents of young children.
+
+84
+00:07:06,417 --> 00:07:09,191
+Number two. The buying decision.
+
+85
+00:07:09,689 --> 00:07:15,891
+In B2B, a decision often involves multiple
+stakeholders and a formal evaluation.
+
+86
+00:07:15,891 --> 00:07:21,025
+One person can love your product,
+and another can still say no.
+
+87
+00:07:21,522 --> 00:07:27,891
+In B2C, it's often one person, or one
+household, sitting at the kitchen table.
+
+88
+00:07:29,175 --> 00:07:31,201
+Number three. The sales cycle.
+
+89
+00:07:31,201 --> 00:07:35,435
+That's the time between the
+first contact and the purchase.
+
+90
+00:07:35,933 --> 00:07:39,068
+In B2B, it's often longer and more complex.
+
+91
+00:07:39,068 --> 00:07:43,182
+There are meetings, questions,
+budgets and contracts.
+
+92
+00:07:43,680 --> 00:07:48,675
+In B2C, it can be shorter, depending
+on the product and the purchase.
+
+93
+00:07:48,675 --> 00:07:52,473
+A sandwich takes a minute.
+A sofa may take weeks.
+
+94
+00:07:53,757 --> 00:07:56,903
+Number four. Marketing communication.
+
+95
+00:07:57,400 --> 00:08:01,733
+B2B messages often focus on
+expertise, business value,
+
+96
+00:08:01,733 --> 00:08:05,665
+efficiency and return on
+investment. For example:
+
+97
+00:08:05,665 --> 00:08:09,847
+reduce the time that your
+team spends on reports.
+
+98
+00:08:10,345 --> 00:08:15,163
+B2C messages often focus on
+customer needs, product benefits,
+
+99
+00:08:15,163 --> 00:08:21,811
+experience and convenience. For example:
+warm, light, and at your door by Friday.
+
+100
+00:08:23,095 --> 00:08:25,751
+Number five. The relationship.
+
+101
+00:08:26,249 --> 00:08:30,318
+B2B often involves long-term
+commercial relationships.
+
+102
+00:08:30,318 --> 00:08:36,522
+A contract may be renewed, year after
+year, with the same people on both sides.
+
+103
+00:08:37,019 --> 00:08:42,944
+B2C can be a single transaction, but it
+can also become an ongoing relationship,
+
+104
+00:08:42,944 --> 00:08:47,194
+when a customer comes back
+to a brand that they trust.
+
+105
+00:08:48,478 --> 00:08:51,473
+And number six. The marketing channels.
+
+106
+00:08:51,970 --> 00:08:55,329
+Typical B2B channels are LinkedIn, email,
+
+107
+00:08:55,329 --> 00:08:59,347
+industry events, SEO and professional content.
+
+108
+00:08:59,845 --> 00:09:03,601
+Typical B2C channels are Instagram, Facebook,
+
+109
+00:09:03,601 --> 00:09:07,774
+TikTok, YouTube, ecommerce
+SEO and advertising.
+
+110
+00:09:09,058 --> 00:09:12,063
+Let's put all six into one table.
+
+111
+00:09:12,561 --> 00:09:17,678
+Organisations, or individuals. Several
+stakeholders, or one household.
+
+112
+00:09:17,678 --> 00:09:22,795
+A longer cycle, or a shorter one.
+Business value, or personal benefit.
+
+113
+00:09:22,795 --> 00:09:26,961
+A long-term contract, or a
+purchase that may be repeated.
+
+114
+00:09:26,961 --> 00:09:30,720
+And professional channels,
+or consumer channels.
+
+115
+00:09:31,218 --> 00:09:35,446
+You may want to pause here, and
+copy this table into your notes.
+
+116
+00:09:36,731 --> 00:09:42,790
+But please read it carefully. These are
+common tendencies, and not absolute rules.
+
+117
+00:09:43,288 --> 00:09:48,844
+A small business owner may buy a cheap
+software tool in five minutes, alone.
+
+118
+00:09:48,844 --> 00:09:53,187
+A family may spend six months
+choosing a house or a car.
+
+119
+00:09:53,685 --> 00:09:57,182
+A B2B brand can succeed with short videos.
+
+120
+00:09:57,182 --> 00:10:01,762
+And a B2C brand can sell
+with long, expert articles.
+
+121
+00:10:02,260 --> 00:10:07,279
+There's also a human being on both
+sides. Business buyers have feelings,
+
+122
+00:10:07,279 --> 00:10:09,648
+and consumers can be very logical.
+
+123
+00:10:09,648 --> 00:10:15,684
+So use the table as a starting point, and
+then check it against your own customers.
+
+124
+00:10:20,568 --> 00:10:23,824
+Let's watch a B2B purchase from the inside.
+
+125
+00:10:23,824 --> 00:10:29,679
+Sample Office Supplies is a fictional
+company that sells desks and chairs.
+
+126
+00:10:30,372 --> 00:10:34,355
+Its website looks fine, but
+it brings very few enquiries.
+
+127
+00:10:34,355 --> 00:10:39,984
+The sales manager says: we need help.
+And that's how a buying process begins.
+
+128
+00:10:41,552 --> 00:10:43,899
+Now, follow the seven steps.
+
+129
+00:10:44,592 --> 00:10:48,864
+First, the business identifies
+the problem, and writes it down.
+
+130
+00:10:48,864 --> 00:10:52,030
+Our website doesn't bring enough enquiries.
+
+131
+00:10:52,723 --> 00:10:56,572
+Second, the management team
+researches possible agencies.
+
+132
+00:10:56,572 --> 00:11:00,805
+They search on Google, and they
+ask people that they trust.
+
+133
+00:11:01,499 --> 00:11:06,205
+Third, they compare service providers,
+and make a shortlist of three.
+
+134
+00:11:06,898 --> 00:11:10,373
+Fourth, they review
+portfolios and case studies.
+
+135
+00:11:10,373 --> 00:11:13,735
+Has this agency solved a problem like ours?
+
+136
+00:11:14,429 --> 00:11:18,831
+Fifth, they request proposals.
+Sixth, they evaluate the pricing,
+
+137
+00:11:18,831 --> 00:11:22,546
+together with the business
+value that they can expect.
+
+138
+00:11:22,546 --> 00:11:25,617
+The cheapest proposal doesn't always win.
+
+139
+00:11:26,310 --> 00:11:31,541
+And finally, they select an agency,
+and both sides sign the agreement.
+
+140
+00:11:33,109 --> 00:11:36,746
+So the path looks like
+this. Problem, research,
+
+141
+00:11:36,746 --> 00:11:40,556
+comparison, proposal, evaluation and purchase.
+
+142
+00:11:41,250 --> 00:11:43,329
+And notice something important.
+
+143
+00:11:43,329 --> 00:11:48,090
+The buyers did a lot of their research
+before they spoke to any agency.
+
+144
+00:11:48,090 --> 00:11:52,315
+Your website and your content
+were already in the conversation,
+
+145
+00:11:52,315 --> 00:11:54,040
+even when you weren't.
+
+146
+00:11:55,608 --> 00:11:59,091
+What helps an agency to win? Five things.
+
+147
+00:11:59,785 --> 00:12:04,714
+Trust, because a wrong choice can
+hurt the buyer's reputation at work.
+
+148
+00:12:04,714 --> 00:12:08,306
+Expertise, which you can
+prove with useful content.
+
+149
+00:12:08,306 --> 00:12:12,218
+Case studies, which show
+real work for real clients.
+
+150
+00:12:12,911 --> 00:12:16,485
+Clear communication, with
+quick and honest answers.
+
+151
+00:12:16,485 --> 00:12:21,320
+And measurable business outcomes.
+Don't only promise better rankings.
+
+152
+00:12:21,320 --> 00:12:24,863
+Explain how you'll measure
+enquiries and sales.
+
+153
+00:12:26,432 --> 00:12:29,598
+Here's a professional tip. Inside the company,
+
+154
+00:12:29,598 --> 00:12:32,833
+there's usually one person
+who likes your idea,
+
+155
+00:12:32,833 --> 00:12:35,698
+and must explain it to everybody else.
+
+156
+00:12:36,392 --> 00:12:40,701
+Help that person. Give them a
+one-page summary, a clear price,
+
+157
+00:12:40,701 --> 00:12:45,400
+and answers to the questions that
+the finance director will ask.
+
+158
+00:12:50,568 --> 00:12:56,030
+Now, let's change the scene completely.
+This is Daniel. He's a fictional customer,
+
+159
+00:12:56,030 --> 00:13:01,142
+and his phone has a cracked screen,
+and a battery that dies at lunchtime.
+
+160
+00:13:02,042 --> 00:13:06,356
+He needs a new smartphone. There's
+no committee, and no contract.
+
+161
+00:13:06,356 --> 00:13:10,190
+There's only Daniel, his
+budget, and his free evening.
+
+162
+00:13:12,058 --> 00:13:14,760
+Let's follow him, step by step.
+
+163
+00:13:15,660 --> 00:13:21,250
+He identifies the need. A good battery,
+a good camera, and a fair price.
+
+164
+00:13:22,150 --> 00:13:24,526
+He searches Google for smartphones.
+
+165
+00:13:24,526 --> 00:13:29,596
+He compares brands and prices, and
+quickly ends up with two favourites.
+
+166
+00:13:30,496 --> 00:13:35,697
+He reads product reviews, and he starts
+with the bad ones. Many people do.
+
+167
+00:13:35,697 --> 00:13:40,375
+He watches product videos, to
+see the phone in somebody's hand.
+
+168
+00:13:41,275 --> 00:13:45,524
+He visits an ecommerce website,
+and checks the delivery date.
+
+169
+00:13:45,524 --> 00:13:48,240
+He adds the phone to the shopping cart.
+
+170
+00:13:48,240 --> 00:13:52,390
+And finally, he completes the
+purchase, with a few taps.
+
+171
+00:13:54,258 --> 00:14:00,660
+His path has five stages. Need, discovery,
+research, comparison and purchase.
+
+172
+00:14:01,560 --> 00:14:06,545
+It isn't always a straight line.
+People jump back, they get distracted,
+
+173
+00:14:06,545 --> 00:14:10,126
+and they return three days
+later on another device.
+
+174
+00:14:10,126 --> 00:14:15,291
+A low-cost product may need only a
+minute. A phone usually needs more.
+
+175
+00:14:17,158 --> 00:14:21,154
+What helped Daniel to say
+yes? Again, five things.
+
+176
+00:14:22,054 --> 00:14:25,901
+Product presentation, because
+he can't touch the phone.
+
+177
+00:14:25,901 --> 00:14:30,867
+Clear photographs and a good description
+do that job. Customer reviews,
+
+178
+00:14:30,867 --> 00:14:36,013
+because he trusts other buyers.
+Pricing, with no surprises at the end.
+
+179
+00:14:36,913 --> 00:14:42,438
+Convenience, such as fast delivery
+and easy returns. And user experience.
+
+180
+00:14:42,438 --> 00:14:46,926
+If the website is slow or
+confusing, he'll simply leave.
+
+181
+00:14:48,794 --> 00:14:54,075
+One more thing about that website.
+Many shopping carts are never paid for.
+
+182
+00:14:54,975 --> 00:14:58,221
+Sometimes the delivery cost appears too late.
+
+183
+00:14:58,221 --> 00:15:01,972
+Sometimes the customer must
+create an account first.
+
+184
+00:15:01,972 --> 00:15:06,045
+And sometimes, a favourite
+payment method is missing.
+
+185
+00:15:06,945 --> 00:15:08,863
+Remove those small obstacles,
+
+186
+00:15:08,863 --> 00:15:12,818
+and you help people to finish
+what they already started.
+
+187
+00:15:18,286 --> 00:15:22,397
+It's time to build a strategy.
+We'll start with B2B.
+
+188
+00:15:22,963 --> 00:15:27,937
+Meet Sample Search Agency. It's a
+fictional digital marketing agency,
+
+189
+00:15:27,937 --> 00:15:31,542
+and it sells SEO services
+to businesses in the UK.
+
+190
+00:15:31,542 --> 00:15:34,137
+It doesn't need a million followers.
+
+191
+00:15:34,137 --> 00:15:38,640
+It needs a small number of the
+right companies to trust it.
+
+192
+00:15:39,206 --> 00:15:44,819
+It has also made a choice. It focuses
+on trade and manufacturing companies,
+
+193
+00:15:44,819 --> 00:15:49,111
+because a clear focus makes
+expertise easier to prove.
+
+194
+00:15:50,494 --> 00:15:53,084
+So what does its marketing look like?
+
+195
+00:15:53,650 --> 00:15:57,947
+It has a LinkedIn company page,
+where the team shares short,
+
+196
+00:15:57,947 --> 00:16:02,029
+practical advice. It publishes
+professional SEO articles,
+
+197
+00:16:02,029 --> 00:16:06,146
+that answer the questions
+its buyers type into Google.
+
+198
+00:16:06,712 --> 00:16:10,413
+It writes industry case
+studies. The problem, the work,
+
+199
+00:16:10,413 --> 00:16:13,440
+and the result, with the client's permission.
+
+200
+00:16:13,440 --> 00:16:18,534
+Its business website explains the
+services, the process, and the people.
+
+201
+00:16:19,100 --> 00:16:22,138
+It uses email outreach, in small numbers.
+
+202
+00:16:22,138 --> 00:16:28,538
+Each message is personal and relevant, it
+follows the law, and it's easy to say no.
+
+203
+00:16:29,104 --> 00:16:33,895
+It offers discovery meetings, where
+the team listens more than it talks.
+
+204
+00:16:33,895 --> 00:16:35,891
+And it sends client proposals,
+
+205
+00:16:35,891 --> 00:16:39,867
+that repeat the client's goal
+in the client's own words.
+
+206
+00:16:41,250 --> 00:16:45,432
+Put it together, and you have
+a B2B marketing strategy.
+
+207
+00:16:45,998 --> 00:16:49,495
+Professional authority,
+plus educational content,
+
+208
+00:16:49,495 --> 00:16:55,098
+plus relationship building, plus lead
+generation, plus business conversion.
+
+209
+00:16:55,664 --> 00:17:00,650
+Read it from the first word to the
+last. Authority earns attention,
+
+210
+00:17:00,650 --> 00:17:06,556
+education earns trust, and relationships
+turn that trust into conversations.
+
+211
+00:17:07,939 --> 00:17:11,248
+Let's see how that creates a qualified lead.
+
+212
+00:17:11,814 --> 00:17:16,033
+An operations manager reads an
+article about slow websites.
+
+213
+00:17:16,033 --> 00:17:21,254
+She downloads a checklist, and agrees
+to receive emails. Two weeks later,
+
+214
+00:17:21,254 --> 00:17:27,297
+she reads a case study from her own
+industry. Then she books a discovery meeting.
+
+215
+00:17:27,863 --> 00:17:32,860
+The agency asks three questions. Is
+there a real need? Is there a budget?
+
+216
+00:17:32,860 --> 00:17:34,708
+And who makes the decision?
+
+217
+00:17:34,708 --> 00:17:38,860
+Now it's a qualified lead,
+and not just a name on a list.
+
+218
+00:17:39,426 --> 00:17:43,302
+Credibility came first. The sale came later.
+
+219
+00:17:48,286 --> 00:17:49,720
+Now, the B2C side.
+
+220
+00:17:49,720 --> 00:17:55,789
+Sample Threads is a fictional fashion
+brand, and it sells clothes online.
+
+221
+00:17:56,638 --> 00:18:00,909
+Its customers don't want a proposal.
+They want to see the jacket,
+
+222
+00:18:00,909 --> 00:18:04,905
+imagine themselves in it, and
+feel sure that it will fit.
+
+223
+00:18:06,699 --> 00:18:09,267
+Here's what its marketing looks like.
+
+224
+00:18:10,116 --> 00:18:14,228
+Instagram Reels show the clothes
+in motion, on real streets.
+
+225
+00:18:14,228 --> 00:18:18,271
+Facebook advertising reaches
+people who may like the style,
+
+226
+00:18:18,271 --> 00:18:21,605
+and people who have already visited the shop.
+
+227
+00:18:22,454 --> 00:18:26,576
+Product photography shows every
+angle, and the true colour.
+
+228
+00:18:26,576 --> 00:18:31,257
+An influencer collaboration shows
+how one creator wears the jacket,
+
+229
+00:18:31,257 --> 00:18:34,092
+and it's clearly marked as an advert.
+
+230
+00:18:34,941 --> 00:18:38,956
+Shopping listings show the
+picture, the price and the shop,
+
+231
+00:18:38,956 --> 00:18:44,469
+directly in the search results. An ecommerce
+landing page makes it easy to choose
+
+232
+00:18:44,469 --> 00:18:50,367
+a size, and to buy. And promotional emails
+tell subscribers about a new collection.
+
+233
+00:18:52,162 --> 00:18:56,130
+So a B2C marketing strategy looks like this.
+
+234
+00:18:56,979 --> 00:18:59,919
+Brand awareness, plus customer engagement,
+
+235
+00:18:59,919 --> 00:19:04,720
+plus product discovery, plus
+conversion, plus customer retention.
+
+236
+00:19:05,569 --> 00:19:08,785
+Again, the order matters.
+People notice the brand,
+
+237
+00:19:08,785 --> 00:19:12,579
+they start to interact, they
+find something that they love,
+
+238
+00:19:12,579 --> 00:19:17,073
+and they buy it. And then, if you
+look after them, they come back.
+
+239
+00:19:18,867 --> 00:19:25,163
+B2C marketers often encourage people to
+act now. That's fine, if it's honest.
+
+240
+00:19:26,012 --> 00:19:30,199
+A sale that really ends on
+Sunday is useful information.
+
+241
+00:19:30,199 --> 00:19:36,205
+A countdown that starts again every
+morning is a trick, and customers notice.
+
+242
+00:19:37,054 --> 00:19:42,892
+An honest reason to buy today can bring
+you a sale. Trust brings you the next one.
+
+243
+00:19:48,286 --> 00:19:51,331
+Let's place two businesses side by side.
+
+244
+00:19:52,231 --> 00:19:55,991
+Business A sells CRM
+software to other companies.
+
+245
+00:19:55,991 --> 00:19:59,674
+Business B sells clothing
+directly to consumers.
+
+246
+00:19:59,674 --> 00:20:04,605
+Both are fictional, and both
+use digital marketing every day.
+
+247
+00:20:06,473 --> 00:20:09,305
+Now, compare them, line by line.
+
+248
+00:20:10,205 --> 00:20:14,463
+The target audience. Sales
+managers in growing companies,
+
+249
+00:20:14,463 --> 00:20:17,849
+or people who love simple, modern clothes.
+
+250
+00:20:18,749 --> 00:20:20,501
+The marketing objective.
+
+251
+00:20:20,501 --> 00:20:25,495
+Qualified leads for the sales
+team, or orders in the online shop.
+
+252
+00:20:26,395 --> 00:20:31,134
+The communication. Clear and
+expert, or visual and friendly.
+
+253
+00:20:32,034 --> 00:20:37,093
+The customer journey. From an article,
+to a demonstration, to a contract.
+
+254
+00:20:37,093 --> 00:20:40,808
+Or from a video, to a
+product page, to a checkout.
+
+255
+00:20:41,708 --> 00:20:45,726
+The channels. LinkedIn, search
+and email, or Instagram,
+
+256
+00:20:45,726 --> 00:20:50,432
+shopping adverts and email. Yes,
+email appears on both sides.
+
+257
+00:20:51,332 --> 00:20:56,469
+The conversion goal. A booked
+demonstration, or a completed purchase.
+
+258
+00:20:57,369 --> 00:21:02,782
+And the performance indicators. Cost
+per qualified lead and contract value,
+
+259
+00:21:02,782 --> 00:21:06,135
+or conversion rate and average order value.
+
+260
+00:21:07,035 --> 00:21:11,001
+Can you see the pattern?
+Business A usually needs fewer,
+
+261
+00:21:11,001 --> 00:21:15,571
+larger decisions. Business B
+usually needs many smaller ones.
+
+262
+00:21:17,439 --> 00:21:20,662
+What would happen if they
+exchanged strategies?
+
+263
+00:21:21,562 --> 00:21:26,650
+The clothing brand asks you to book a
+meeting before you can buy a T-shirt.
+
+264
+00:21:26,650 --> 00:21:29,228
+And the software company puts a yearly
+
+265
+00:21:29,228 --> 00:21:32,734
+contract behind a button
+that says: add to cart.
+
+266
+00:21:33,634 --> 00:21:37,998
+Neither strategy is wrong.
+It's simply in the wrong place.
+
+267
+00:21:43,465 --> 00:21:46,755
+Before we finish, here's your exercise.
+
+268
+00:21:47,655 --> 00:21:50,754
+Choose one B2B company, and one B2C company.
+
+269
+00:21:50,754 --> 00:21:56,600
+Look at the website and the social media
+of each one. Write down who they speak to,
+
+270
+00:21:56,600 --> 00:22:02,485
+and what they promise. Then find one idea
+that each could borrow from the other.
+
+271
+00:22:03,385 --> 00:22:06,424
+It takes about twenty minutes. And after that,
+
+272
+00:22:06,424 --> 00:22:09,448
+you'll look at every website in a new way.
+
+273
+00:22:11,316 --> 00:22:15,307
+B2B and B2C marketing serve
+different customer groups
+
+274
+00:22:15,307 --> 00:22:19,247
+and often require different
+marketing approaches.
+
+275
+00:22:20,147 --> 00:22:23,813
+B2B marketing focuses on
+organisational buyers,
+
+276
+00:22:23,813 --> 00:22:27,573
+professional value and relationship building.
+
+277
+00:22:28,473 --> 00:22:32,403
+B2C marketing focuses on individual consumers,
+
+278
+00:22:32,403 --> 00:22:36,241
+product benefits and customer experiences.
+
+279
+00:22:38,109 --> 00:22:43,283
+However, both models need strong marketing
+strategies, customer understanding,
+
+280
+00:22:43,283 --> 00:22:47,314
+appropriate digital channels
+and performance measurement.
+
+281
+00:22:49,182 --> 00:22:51,622
+As a professional digital marketer,
+
+282
+00:22:51,622 --> 00:22:54,689
+your job is to understand the business model
+
+283
+00:22:54,689 --> 00:22:57,728
+before selecting the marketing strategy.
+
+284
+00:23:01,796 --> 00:23:08,138
+In Lesson 1.6, we'll explain the
+digital marketing channels, one by one.
+
+285
+00:23:09,038 --> 00:23:12,151
+Thank you for learning with
+me. I'll see you there.
