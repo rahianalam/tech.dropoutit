@@ -19,6 +19,7 @@ const LESSON_1_4 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const LESSON_1_5 = 'bb64e32ea025e7a3bd5eca655cec4e4c63250348';
 const LESSON_1_6 = 'de580fa34068adf5b6f5f8f105893587e4fb56a4';
 const LESSON_1_7 = '466ace0ffe19607bc27cd4395966e5affcd2dd51';
+const LESSON_1_8 = '36fa849ea2a0b7b2a9984b7029d19a74d3aa6bec';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -73,6 +74,20 @@ const modules = [
         durationSec: 1351,
         content:
           'Ten digital marketing roles and their daily work, freelancing, remote and agency careers, how to build an honest portfolio, the technical and professional skills employers look for, and a seven-stage career roadmap.',
+      },
+      {
+        title: 'Lesson 1.8: Understanding the Marketing Funnel',
+        mediaKey: file(LESSON_1_8, 'lesson-1-8/dm-masterclass-lesson-1-8.mp4'),
+        durationSec: 1513,
+        content:
+          'TOFU, MOFU and BOFU explained, the content and KPIs that fit each stage, retention and advocacy, one customer journey from first search to recommendation, and a funnel plan built on screen. Assignment: build a marketing funnel for a business.',
+      },
+      {
+        title: 'Lesson 1.8 (বাংলা): Marketing Funnel সহজ ভাষায়',
+        mediaKey: file(LESSON_1_8, 'lesson-1-8-bn/dm-masterclass-lesson-1-8-bn.mp4'),
+        durationSec: 1651,
+        content:
+          'বাংলা ভাষায় TOFU, MOFU ও BOFU, প্রতিটি ধাপের কনটেন্ট ও KPI, Retention ও Advocacy, একজন ক্রেতার পুরো যাত্রা, আর স্ক্রিনে একটি ফানেল প্ল্যান তৈরি। অ্যাসাইনমেন্ট: একটি ব্যবসার জন্য Marketing Funnel তৈরি করুন।',
       },
     ],
   },
