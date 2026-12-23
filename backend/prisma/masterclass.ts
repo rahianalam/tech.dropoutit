@@ -18,6 +18,7 @@ const LESSON_1_3 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const LESSON_1_4 = 'a152133a2449d013ea23e2e785e8a50f1805ad0d';
 const LESSON_1_5 = 'bb64e32ea025e7a3bd5eca655cec4e4c63250348';
 const LESSON_1_6 = 'de580fa34068adf5b6f5f8f105893587e4fb56a4';
+const LESSON_1_7 = '466ace0ffe19607bc27cd4395966e5affcd2dd51';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -65,6 +66,13 @@ const modules = [
         durationSec: 1324,
         content:
           'What a marketing channel is, how owned, paid and earned media differ and work together, eight major digital channels, a complete case study of a fictional online fashion store, and five questions for choosing the right channels.',
+      },
+      {
+        title: 'Lesson 1.7: Digital Marketing Career Opportunities',
+        mediaKey: file(LESSON_1_7, 'lesson-1-7/dm-masterclass-lesson-1-7.mp4'),
+        durationSec: 1351,
+        content:
+          'Ten digital marketing roles and their daily work, freelancing, remote and agency careers, how to build an honest portfolio, the technical and professional skills employers look for, and a seven-stage career roadmap.',
       },
     ],
   },
