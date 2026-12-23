@@ -5,13 +5,15 @@
  *   docker compose exec api node dist/seed/masterclass.js (server, after seed.js made the admin)
  *
  * Safe to run again: it adds what is missing and leaves everything edited in the admin panel alone.
- * The lesson plays from this public repository, pinned to the commit that added it. To serve it from your own storage
- * instead, upload the same file on the lesson in the admin panel (Admin, Courses, Edit).
+ * The lessons play from this public repository, each pinned to the commit that added it. To serve one from your own
+ * storage instead, upload the same file on the lesson in the admin panel (Admin, Courses, Edit).
  */
 import { PrismaClient } from '@prisma/client';
 
 const prisma = new PrismaClient();
-const FILES = 'https://raw.githubusercontent.com/rahianalam/tech.dropoutit/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1';
+const file = (commit: string, path: string) => `https://raw.githubusercontent.com/rahianalam/tech.dropoutit/${commit}/content/dm-masterclass/${path}`;
+const LESSON_1_1 = '24597a4fbb50bfe84755a5edbcd97118e3c05860';
+const LESSON_1_2 = '66a815a11276583b83b0bf3ab1b45f49100d9e37';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -20,10 +22,17 @@ const modules = [
     lessons: [
       {
         title: 'Lesson 1.1: What is Digital Marketing?',
-        mediaKey: `${FILES}/dm-masterclass-lesson-1-1.mp4`,
+        mediaKey: file(LESSON_1_1, 'lesson-1-1/dm-masterclass-lesson-1-1.mp4'),
         durationSec: 1080,
         content:
           'What digital marketing is, how it turns strangers into customers, its seven major channels, and how a London restaurant uses SEO, paid advertising, social media and its website together to win a booking.',
+      },
+      {
+        title: 'Lesson 1.2: Traditional Marketing vs Digital Marketing',
+        mediaKey: file(LESSON_1_2, 'lesson-1-2/dm-masterclass-lesson-1-2.mp4'),
+        durationSec: 1168,
+        content:
+          'What traditional and digital marketing each do well, six major differences, a fashion launch planned both ways, how to read CTR, conversion rate, CPL and ROAS, and how to combine both in one integrated strategy.',
       },
     ],
   },
@@ -44,8 +53,8 @@ async function main() {
         subtitle: 'Learn how real businesses use digital channels to win customers and revenue',
         description:
           'A practical, plain-English course for complete beginners. Each lesson explains one idea at a time and shows it working in a realistic business.\n\nNew lessons are added module by module.',
-        thumbnailUrl: `${FILES}/cover.jpg`,
-        // Free while there is one lesson. Set the price in the admin panel when more are ready.
+        thumbnailUrl: file(LESSON_1_1, 'lesson-1-1/cover.jpg'),
+        // Free while there are only a few lessons. Set the price in the admin panel when more are ready.
         isFree: true,
         pricePaisa: 0,
         level: 'BEGINNER',

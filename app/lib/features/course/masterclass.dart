@@ -8,14 +8,43 @@ import '../../core/widgets.dart';
 import '../home/home_screen.dart';
 import 'course_screens.dart';
 
-/// The official course's first lesson, built into the app so it plays without an
+/// The official course's free lessons, built into the app so they play without an
 /// account and before the API is online. The same course is published on the
 /// server by backend/prisma/masterclass.ts; once the catalogue lists it, the
 /// Home card opens that course instead.
 const masterclassTitle = 'Professional Digital Marketing Masterclass';
 const _cover = 'assets/courses/dm-masterclass-cover.jpg';
-const _lessonUrl =
-    'https://raw.githubusercontent.com/rahianalam/tech.dropoutit/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1/dm-masterclass-lesson-1-1.mp4';
+const _repo = 'https://raw.githubusercontent.com/rahianalam/tech.dropoutit';
+
+typedef MasterclassLesson = ({String title, String url, int minutes, List<(String, String)> points});
+
+/// Each video is pinned to the commit that added it, so its link never changes.
+const masterclassLessons = <MasterclassLesson>[
+  (
+    title: 'Lesson 1.1: What is Digital Marketing?',
+    url: '$_repo/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1/dm-masterclass-lesson-1-1.mp4',
+    minutes: 18,
+    points: [
+      ('What digital marketing is, in plain English', 'ডিজিটাল মার্কেটিং কী, সহজ ভাষায়'),
+      ('How it turns strangers into customers', 'কীভাবে অচেনা মানুষ কাস্টমার হয়'),
+      ('The seven major channels', 'প্রধান সাতটি চ্যানেল'),
+      ('How a restaurant uses them together', 'একটি রেস্টুরেন্ট কীভাবে সব একসাথে কাজে লাগায়'),
+    ],
+  ),
+  (
+    title: 'Lesson 1.2: Traditional Marketing vs Digital Marketing',
+    url: '$_repo/66a815a11276583b83b0bf3ab1b45f49100d9e37/content/dm-masterclass/lesson-1-2/dm-masterclass-lesson-1-2.mp4',
+    minutes: 19,
+    points: [
+      ('What each approach is, and where it is strong', 'কোন পদ্ধতি কী, আর কোথায় শক্তিশালী'),
+      ('Six major differences, side by side', 'পাশাপাশি ছয়টি বড় পার্থক্য'),
+      ('How to read CTR, CPL and ROAS', 'CTR, CPL ও ROAS কীভাবে বুঝবেন'),
+      ('How to combine both in one strategy', 'দুটিকে কীভাবে এক পরিকল্পনায় মেলাবেন'),
+    ],
+  ),
+];
+
+String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
 
 class MasterclassCard extends ConsumerWidget {
   const MasterclassCard({super.key});
@@ -26,7 +55,7 @@ class MasterclassCard extends ConsumerWidget {
     final live = newest.cast<Map<String, dynamic>>().where((c) => c['title'] == masterclassTitle).firstOrNull;
     final text = Theme.of(context).textTheme;
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-      SectionHeader(t('Free lesson', 'ফ্রি লেসন'), subtitle: t('Watch now, no account needed', 'এখনই দেখুন, অ্যাকাউন্ট লাগবে না')),
+      SectionHeader(t('Free lessons', 'ফ্রি লেসন'), subtitle: t('Watch now, no account needed', 'এখনই দেখুন, অ্যাকাউন্ট লাগবে না')),
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16),
         child: Card(
@@ -43,7 +72,10 @@ class MasterclassCard extends ConsumerWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(masterclassTitle, style: text.titleMedium),
                   const SizedBox(height: 4),
-                  Text(t('Lesson 1.1 · What is Digital Marketing? · 18 min', 'লেসন ১.১ · What is Digital Marketing? · ১৮ মিনিট'), style: text.bodySmall),
+                  Text(
+                    t('Module 01 · ${masterclassLessons.length} video lessons', 'মডিউল ০১ · ${_bn(masterclassLessons.length)}টি ভিডিও লেসন'),
+                    style: text.bodySmall,
+                  ),
                 ]),
               ),
             ]),
@@ -54,49 +86,75 @@ class MasterclassCard extends ConsumerWidget {
   }
 }
 
-class MasterclassScreen extends StatelessWidget {
+class MasterclassScreen extends StatefulWidget {
   const MasterclassScreen({super.key});
+
+  @override
+  State<MasterclassScreen> createState() => _MasterclassScreenState();
+}
+
+class _MasterclassScreenState extends State<MasterclassScreen> {
+  int _current = 0;
 
   @override
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     final scheme = Theme.of(context).colorScheme;
+    final lesson = masterclassLessons[_current];
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Brand.tealDeep,
         foregroundColor: Colors.white,
         title: const Text(masterclassTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 16, color: Colors.white)),
       ),
-      body: ListView(padding: EdgeInsets.zero, children: [
-        LessonPlayer(url: _lessonUrl, onProgress: (_, _) {}),
-        Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      // The player stays in view while the lesson list scrolls; on a wide or
+      // rotated screen it is capped so the list keeps its space.
+      body: Column(children: [
+        ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * .55),
+          child: LessonPlayer(key: ValueKey(lesson.url), url: lesson.url, onProgress: (_, _) {}),
+        ),
+        Expanded(
+          child: ListView(padding: const EdgeInsets.all(16), children: [
             Text('Module 01: Introduction to Digital Marketing', style: text.labelMedium?.copyWith(color: scheme.primary)),
             const SizedBox(height: 4),
-            Text('Lesson 1.1: What is Digital Marketing?', style: text.titleLarge),
+            Text(lesson.title, style: text.titleLarge),
             const SizedBox(height: 4),
-            Text(t('18 min · English, with subtitles', '১৮ মিনিট · ইংরেজি, সাবটাইটেলসহ'), style: text.bodySmall),
+            Text(_length(lesson, subtitles: true), style: text.bodySmall),
             const SizedBox(height: 16),
             Text(t('What you will learn', 'যা শিখবেন'), style: text.titleMedium),
             const SizedBox(height: 8),
-            for (final x in [
-              t('What digital marketing is, in plain English', 'ডিজিটাল মার্কেটিং কী, সহজ ভাষায়'),
-              t('How it turns strangers into customers', 'কীভাবে অচেনা মানুষ কাস্টমার হয়'),
-              t('The seven major channels', 'প্রধান সাতটি চ্যানেল'),
-              t('How a restaurant uses them together', 'একটি রেস্টুরেন্ট কীভাবে সব একসাথে কাজে লাগায়'),
-            ])
+            for (final (en, bn) in lesson.points)
               Padding(
                 padding: const EdgeInsets.only(bottom: 8),
                 child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   const Icon(Icons.check_circle_rounded, size: 20, color: Brand.success),
                   const SizedBox(width: 10),
-                  Expanded(child: Text(x)),
+                  Expanded(child: Text(t(en, bn))),
                 ]),
+              ),
+            const SizedBox(height: 16),
+            Text(t('All lessons', 'সব লেসন'), style: text.titleMedium),
+            const SizedBox(height: 8),
+            for (final (i, l) in masterclassLessons.indexed)
+              Card(
+                clipBehavior: Clip.antiAlias,
+                child: ListTile(
+                  selected: i == _current,
+                  leading: Icon(i == _current ? Icons.play_circle_fill_rounded : Icons.play_circle_outline_rounded),
+                  title: Text(l.title),
+                  subtitle: Text(_length(l)),
+                  onTap: () => setState(() => _current = i),
+                ),
               ),
           ]),
         ),
       ]),
     );
   }
+
+  String _length(MasterclassLesson l, {bool subtitles = false}) => t(
+        '${l.minutes} min${subtitles ? ' · English, with subtitles' : ''}',
+        '${_bn(l.minutes)} মিনিট${subtitles ? ' · ইংরেজি, সাবটাইটেলসহ' : ''}',
+      );
 }
