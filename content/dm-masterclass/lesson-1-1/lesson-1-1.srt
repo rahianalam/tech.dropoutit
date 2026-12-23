@@ -1,0 +1,1080 @@
+1
+00:00:01,600 --> 00:00:06,022
+Right now, somewhere in the world,
+a customer is picking up a phone,
+
+2
+00:00:06,022 --> 00:00:09,719
+opening a laptop, and
+searching for something to buy.
+
+3
+00:00:10,504 --> 00:00:16,264
+Every day, businesses of every size
+compete to be the one that customer finds.
+
+4
+00:00:17,049 --> 00:00:21,841
+Some of them do it by luck. The most
+successful ones do it by design.
+
+5
+00:00:22,626 --> 00:00:26,119
+That design has a name: digital marketing.
+
+6
+00:00:28,970 --> 00:00:33,191
+Welcome to the Professional
+Digital Marketing Masterclass.
+
+7
+00:00:39,242 --> 00:00:44,677
+This is Module One, Lesson
+1.1. What is digital marketing?
+
+8
+00:00:48,978 --> 00:00:51,546
+I'll be your instructor for this lesson,
+
+9
+00:00:51,546 --> 00:00:55,649
+and you don't need any marketing
+experience to follow along.
+
+10
+00:00:56,434 --> 00:00:59,717
+By the end, you'll be able to do four things.
+
+11
+00:01:00,502 --> 00:01:04,310
+You'll define digital
+marketing in plain English.
+
+12
+00:01:05,095 --> 00:01:08,868
+You'll explain how it turns
+strangers into customers.
+
+13
+00:01:09,653 --> 00:01:12,193
+You'll name its seven major channels.
+
+14
+00:01:12,978 --> 00:01:19,034
+And you'll describe how real businesses
+use it to generate customers and revenue.
+
+15
+00:01:19,819 --> 00:01:23,866
+We'll keep the language simple,
+and we'll follow one realistic
+
+16
+00:01:23,866 --> 00:01:28,749
+business from start to finish. So
+take out a notebook, and let's begin.
+
+17
+00:01:34,050 --> 00:01:37,973
+Let's start with a simple
+question. What is marketing?
+
+18
+00:01:38,597 --> 00:01:43,303
+Marketing is everything a business
+does to understand what people need,
+
+19
+00:01:43,303 --> 00:01:46,999
+show them something of
+value, and earn their custom.
+
+20
+00:01:47,623 --> 00:01:50,839
+Digital marketing does exactly the same job.
+
+21
+00:01:50,839 --> 00:01:57,228
+It simply does it in the place where people
+now spend so much of their time: online.
+
+22
+00:01:58,695 --> 00:02:02,318
+Here is a definition worth writing down.
+
+23
+00:02:02,943 --> 00:02:06,220
+Digital marketing is the
+promotion of products,
+
+24
+00:02:06,220 --> 00:02:10,792
+services and brands through
+digital channels and technologies.
+
+25
+00:02:11,417 --> 00:02:14,341
+Notice the two halves of that sentence.
+
+26
+00:02:14,965 --> 00:02:19,228
+The first half is the goal:
+promoting something of value.
+
+27
+00:02:19,853 --> 00:02:24,871
+The second half is the method:
+digital channels and technologies.
+
+28
+00:02:25,495 --> 00:02:30,806
+The goal is as old as business itself.
+It's the method that has changed.
+
+29
+00:02:32,274 --> 00:02:36,329
+So what are those channels? Think
+of a business at the centre,
+
+30
+00:02:36,329 --> 00:02:39,850
+connected to its customers
+by six familiar routes.
+
+31
+00:02:40,474 --> 00:02:45,364
+Search engines help people find you
+at the very moment they are looking.
+
+32
+00:02:45,988 --> 00:02:50,861
+Your website is your home online,
+open twenty-four hours a day.
+
+33
+00:02:51,485 --> 00:02:56,553
+Social media lets you build an
+audience and hold a conversation.
+
+34
+00:02:57,177 --> 00:03:02,205
+Email marketing brings people back
+with useful, relevant messages.
+
+35
+00:03:02,829 --> 00:03:08,150
+Online advertising places your
+offer in front of a chosen audience.
+
+36
+00:03:08,775 --> 00:03:13,748
+And video marketing shows, rather
+than tells, people what you do.
+
+37
+00:03:15,216 --> 00:03:18,885
+There is one more thing
+that makes digital special.
+
+38
+00:03:19,510 --> 00:03:24,167
+Put up a poster, and it says the same
+thing to everyone who walks past.
+
+39
+00:03:24,167 --> 00:03:27,763
+You rarely know who read
+it, or what they did next.
+
+40
+00:03:28,387 --> 00:03:33,440
+Go digital, and you can choose who sees
+your message, respond when they reply,
+
+41
+00:03:33,440 --> 00:03:37,641
+measure what happened, and
+improve it, often on the same day.
+
+42
+00:03:39,109 --> 00:03:42,593
+Now, let me clear up a
+common misunderstanding.
+
+43
+00:03:43,217 --> 00:03:48,959
+Many beginners think that digital
+marketing means posting on social media.
+
+44
+00:03:48,959 --> 00:03:52,312
+Posting is one activity, in one channel.
+
+45
+00:03:52,937 --> 00:03:58,982
+Digital marketing is the whole system.
+So next, let's see how that system works.
+
+46
+00:04:04,050 --> 00:04:07,951
+Think about the last thing you
+bought after looking online.
+
+47
+00:04:08,410 --> 00:04:11,389
+Perhaps you searched for
+it, read a few reviews,
+
+48
+00:04:11,389 --> 00:04:15,052
+compared two or three websites,
+and then made a choice.
+
+49
+00:04:15,510 --> 00:04:19,156
+At every step, some business
+was either there to help you,
+
+50
+00:04:19,156 --> 00:04:21,166
+or missing from the picture.
+
+51
+00:04:21,624 --> 00:04:23,804
+Each of those steps feels small.
+
+52
+00:04:23,804 --> 00:04:28,208
+Together, they form what marketers
+call the customer journey.
+
+53
+00:04:29,435 --> 00:04:35,227
+The journey has seven stages. Let's walk
+through them with one simple example:
+
+54
+00:04:35,227 --> 00:04:38,819
+a small online shop that sells running shoes.
+
+55
+00:04:39,277 --> 00:04:43,042
+Stage one is the business.
+Before any promotion begins,
+
+56
+00:04:43,042 --> 00:04:48,381
+the shop decides who it wants to reach,
+and why those people should choose it.
+
+57
+00:04:48,381 --> 00:04:52,396
+Without that clarity, every
+later stage becomes harder.
+
+58
+00:04:52,854 --> 00:04:58,406
+Stage two is digital marketing channels.
+The shop appears in search results,
+
+59
+00:04:58,406 --> 00:05:03,331
+publishes helpful videos, and
+runs a small advertising campaign.
+
+60
+00:05:03,790 --> 00:05:08,868
+Stage three is potential customers.
+These are real people with a real need,
+
+61
+00:05:08,868 --> 00:05:12,862
+such as a beginner training
+for a first five-kilometre run.
+
+62
+00:05:12,862 --> 00:05:17,242
+The closer the message is to
+their need, the better it works.
+
+63
+00:05:17,701 --> 00:05:21,772
+Stage four is the website visit.
+Our runner clicks through,
+
+64
+00:05:21,772 --> 00:05:26,119
+and in just a few seconds decides
+whether the page looks clear,
+
+65
+00:05:26,119 --> 00:05:31,268
+fast and trustworthy. If it does,
+the runner stays. If not, they leave.
+
+66
+00:05:31,727 --> 00:05:33,837
+Stage five is lead generation.
+
+67
+00:05:33,837 --> 00:05:39,112
+A lead is someone who has shown interest
+and shared a way to stay in touch.
+
+68
+00:05:39,112 --> 00:05:43,722
+Here, the runner signs up by
+email for a free shoe size guide.
+
+69
+00:05:44,181 --> 00:05:48,569
+Stage six is sales. A helpful
+email and a clear product page
+
+70
+00:05:48,569 --> 00:05:53,134
+answer the final questions,
+and the runner places an order.
+
+71
+00:05:53,593 --> 00:05:57,964
+And stage seven is customer
+retention. The shop says thank you,
+
+72
+00:05:57,964 --> 00:06:03,210
+offers good support, and sends a
+reminder when it's time for a new pair.
+
+73
+00:06:04,437 --> 00:06:08,130
+Now, not everyone who starts
+this journey will finish it,
+
+74
+00:06:08,130 --> 00:06:10,323
+and that is completely normal.
+
+75
+00:06:10,782 --> 00:06:14,309
+Many people see a message.
+Fewer visit the website.
+
+76
+00:06:14,309 --> 00:06:18,364
+Fewer still become leads,
+and a smaller group will buy.
+
+77
+00:06:18,822 --> 00:06:23,135
+The marketer's job is to find the
+stage where most people leave,
+
+78
+00:06:23,135 --> 00:06:25,205
+and make that stage better.
+
+79
+00:06:25,663 --> 00:06:30,860
+If plenty of people visit but nobody
+buys, more advertising won't fix it.
+
+80
+00:06:30,860 --> 00:06:33,815
+The answer is probably on the website.
+
+81
+00:06:35,042 --> 00:06:37,577
+And look at the end of the journey.
+
+82
+00:06:38,035 --> 00:06:42,367
+A happy customer can buy again,
+leave a review, and tell a friend.
+
+83
+00:06:42,367 --> 00:06:45,571
+That brings new people back to the beginning.
+
+84
+00:06:46,030 --> 00:06:51,303
+So the journey becomes a cycle, and
+that cycle is how a business grows.
+
+85
+00:06:51,762 --> 00:06:56,351
+Keeping an existing customer
+happy is not the end of marketing.
+
+86
+00:06:56,351 --> 00:06:59,223
+It's one of its most valuable parts.
+
+87
+00:07:04,050 --> 00:07:09,714
+Let's make this real. We're in London,
+a city with thousands of places to eat.
+
+88
+00:07:09,985 --> 00:07:16,178
+Imagine a small, family-run Italian
+restaurant. We'll call it Trattoria Esempio.
+
+89
+00:07:16,449 --> 00:07:21,132
+The restaurant is fictional, and so
+are the screens you're about to see.
+
+90
+00:07:21,132 --> 00:07:26,066
+But the marketing behind them works
+in the same way for real businesses.
+
+91
+00:07:27,020 --> 00:07:30,174
+The food is excellent. The problem is simple.
+
+92
+00:07:30,174 --> 00:07:33,468
+On weekday evenings, too
+many tables are empty.
+
+93
+00:07:33,468 --> 00:07:37,183
+The owner has relied on
+passers-by and word of mouth,
+
+94
+00:07:37,183 --> 00:07:39,886
+and neither one is easy to control.
+
+95
+00:07:40,157 --> 00:07:45,176
+People nearby would love this place.
+They just don't know that it exists.
+
+96
+00:07:46,131 --> 00:07:52,028
+Now, meet a customer. It's Thursday afternoon,
+and she's planning a birthday dinner.
+
+97
+00:07:52,298 --> 00:07:56,581
+She picks up her phone, opens
+a search engine such as Google,
+
+98
+00:07:56,581 --> 00:07:59,990
+and types: best Italian restaurant in London.
+
+99
+00:08:00,261 --> 00:08:03,019
+What appears next is a page of results,
+
+100
+00:08:03,019 --> 00:08:07,371
+and our restaurant can appear
+on it in two different ways.
+
+101
+00:08:08,326 --> 00:08:10,920
+The first is a sponsored advertisement.
+
+102
+00:08:10,920 --> 00:08:14,180
+The restaurant has chosen
+to pay for this search,
+
+103
+00:08:14,180 --> 00:08:17,623
+and the result is clearly
+labelled as sponsored.
+
+104
+00:08:17,893 --> 00:08:22,397
+In most search campaigns, the
+advertiser pays when somebody clicks.
+
+105
+00:08:22,397 --> 00:08:25,740
+That's why this is often called pay per click.
+
+106
+00:08:26,010 --> 00:08:31,303
+It can start working quickly. But when
+the budget stops, the advert stops too.
+
+107
+00:08:31,303 --> 00:08:33,474
+So the owner sets a daily limit,
+
+108
+00:08:33,474 --> 00:08:37,321
+and shows the advert only
+to people searching nearby.
+
+109
+00:08:38,275 --> 00:08:40,899
+The second way is an organic result.
+
+110
+00:08:40,899 --> 00:08:44,648
+Nobody pays the search
+engine for this position.
+
+111
+00:08:44,918 --> 00:08:48,720
+It's earned, with a useful
+website, clear page titles,
+
+112
+00:08:48,720 --> 00:08:52,560
+genuine reviews, and accurate
+business information.
+
+113
+00:08:52,831 --> 00:08:57,941
+This is search engine optimisation,
+or SEO It usually takes longer,
+
+114
+00:08:57,941 --> 00:09:04,217
+often several months, but the benefit
+can continue long after the work is done.
+
+115
+00:09:05,172 --> 00:09:08,716
+She clicks, and arrives on
+the restaurant's website.
+
+116
+00:09:08,716 --> 00:09:12,238
+This is where many
+businesses lose the customer.
+
+117
+00:09:12,508 --> 00:09:16,907
+A good page answers her questions
+quickly. What kind of food is it?
+
+118
+00:09:16,907 --> 00:09:20,440
+Where is it? What does it
+cost? And how do I book?
+
+119
+00:09:20,711 --> 00:09:24,162
+The page loads fast, it reads well on a phone,
+
+120
+00:09:24,162 --> 00:09:30,566
+and the most important button is impossible
+to miss. That is website optimisation.
+
+121
+00:09:31,520 --> 00:09:34,232
+But she isn't quite ready. Like many of us,
+
+122
+00:09:34,232 --> 00:09:38,708
+she wants to see the place first,
+so she looks at its social media.
+
+123
+00:09:38,979 --> 00:09:41,640
+She finds fresh pasta from the kitchen,
+
+124
+00:09:41,640 --> 00:09:46,870
+a short video of the chefs at work,
+and friendly replies to other guests.
+
+125
+00:09:47,140 --> 00:09:49,757
+Social media didn't start this journey,
+
+126
+00:09:49,757 --> 00:09:52,842
+but it builds the trust that moves it forward.
+
+127
+00:09:52,842 --> 00:09:56,264
+Notice that the restaurant
+isn't shouting, buy now.
+
+128
+00:09:56,264 --> 00:10:00,069
+It's simply showing what an
+evening there feels like.
+
+129
+00:10:01,024 --> 00:10:07,157
+Now she's confident. She goes back to the
+website and opens the reservation form.
+
+130
+00:10:07,427 --> 00:10:13,141
+She chooses Saturday, a table for six,
+adds her email address, and confirms.
+
+131
+00:10:13,411 --> 00:10:18,101
+One search has become a booking. And
+because she agreed to receive news from
+
+132
+00:10:18,101 --> 00:10:20,508
+the restaurant, it can invite her back.
+
+133
+00:10:20,508 --> 00:10:23,656
+The owner can also see
+where the booking came from,
+
+134
+00:10:23,656 --> 00:10:27,423
+and that helps decide where
+to spend next month's budget.
+
+135
+00:10:28,378 --> 00:10:33,957
+So, which channel won this customer? The
+honest answer is: all of them, together.
+
+136
+00:10:34,228 --> 00:10:37,414
+SEO helped her discover the restaurant.
+
+137
+00:10:37,684 --> 00:10:41,793
+Paid advertising made sure
+it was visible straight away.
+
+138
+00:10:42,064 --> 00:10:44,850
+Social media built her trust.
+
+139
+00:10:45,121 --> 00:10:50,012
+And website optimisation turned
+her interest into a reservation.
+
+140
+00:10:50,283 --> 00:10:53,669
+Remove any one of them,
+and the result gets weaker.
+
+141
+00:10:53,669 --> 00:10:59,495
+That's why professionals plan their channels
+as a team, and never as separate tasks.
+
+142
+00:11:04,050 --> 00:11:08,526
+Now that you've seen the channels
+working together, let's look at each one.
+
+143
+00:11:08,526 --> 00:11:12,764
+There are seven you should know. For
+each one, I'll explain what it is,
+
+144
+00:11:12,764 --> 00:11:16,415
+give you a quick example, and
+tell you what it does best.
+
+145
+00:11:17,662 --> 00:11:21,816
+Number one: Search Engine Optimisation, or SEO
+
+146
+00:11:22,288 --> 00:11:25,440
+This means improving your website so that it
+
+147
+00:11:25,440 --> 00:11:28,841
+appears higher in the unpaid search results.
+
+148
+00:11:29,313 --> 00:11:33,145
+Think of a local plumber whose
+page answers the question,
+
+149
+00:11:33,145 --> 00:11:35,210
+how do I fix a leaking tap?
+
+150
+00:11:35,682 --> 00:11:39,313
+It's best for steady, long-term visibility.
+
+151
+00:11:40,560 --> 00:11:45,277
+Number two: Search Engine
+Advertising, such as Google Ads.
+
+152
+00:11:45,749 --> 00:11:50,579
+You choose the searches that matter,
+write an advert, and set a budget.
+
+153
+00:11:51,051 --> 00:11:57,082
+An emergency locksmith, for example, can
+appear exactly when someone is locked out.
+
+154
+00:11:57,554 --> 00:12:00,793
+It's best for fast, measurable demand.
+
+155
+00:12:02,040 --> 00:12:05,197
+Number three: Social Media Marketing.
+
+156
+00:12:05,669 --> 00:12:08,444
+You share content, talk with followers,
+
+157
+00:12:08,444 --> 00:12:13,461
+and run paid campaigns on the
+platforms your audience already uses.
+
+158
+00:12:13,933 --> 00:12:19,261
+A clothing shop might show a new collection,
+and answer questions in the comments.
+
+159
+00:12:19,733 --> 00:12:22,737
+It's best for awareness and community.
+
+160
+00:12:23,984 --> 00:12:26,757
+Number four: Content Marketing.
+
+161
+00:12:27,229 --> 00:12:33,175
+You publish something genuinely useful,
+such as articles, guides or podcasts.
+
+162
+00:12:33,647 --> 00:12:37,182
+An accountant who explains
+tax deadlines in plain
+
+163
+00:12:37,182 --> 00:12:41,039
+English earns trust long
+before the first meeting.
+
+164
+00:12:41,511 --> 00:12:44,265
+It's best for building authority.
+
+165
+00:12:45,512 --> 00:12:48,182
+Number five: Email Marketing.
+
+166
+00:12:48,654 --> 00:12:53,360
+You send relevant messages to people
+who have given you permission.
+
+167
+00:12:53,832 --> 00:12:59,465
+A bookshop might recommend a new title,
+based on what a reader enjoyed before.
+
+168
+00:12:59,937 --> 00:13:03,139
+It's best for repeat business and loyalty.
+
+169
+00:13:04,386 --> 00:13:07,137
+Number six: Video Marketing.
+
+170
+00:13:07,609 --> 00:13:12,762
+You use moving pictures to demonstrate,
+to teach, or to tell a story.
+
+171
+00:13:13,235 --> 00:13:18,106
+A furniture maker can show a table
+being built in sixty seconds.
+
+172
+00:13:18,578 --> 00:13:21,545
+It's best for showing how something works.
+
+173
+00:13:22,792 --> 00:13:26,053
+And number seven: Influencer Marketing.
+
+174
+00:13:26,525 --> 00:13:30,814
+You partner with a person whose
+audience already trusts them.
+
+175
+00:13:31,286 --> 00:13:35,971
+A food creator might visit a new
+café and share an honest review,
+
+176
+00:13:35,971 --> 00:13:39,752
+clearly labelled as an
+advert when it's paid for.
+
+177
+00:13:40,224 --> 00:13:44,086
+It's best for credibility
+with a specific audience.
+
+178
+00:13:45,333 --> 00:13:47,834
+You don't need all seven on day one.
+
+179
+00:13:47,834 --> 00:13:52,629
+Choose the one or two that your
+customers actually use, do them well,
+
+180
+00:13:52,629 --> 00:13:53,741
+and then expand.
+
+181
+00:13:53,741 --> 00:13:59,203
+A focused plan on two channels will
+usually beat a scattered plan on seven.
+
+182
+00:14:04,050 --> 00:14:09,553
+So, why do businesses invest in all of
+this? Here are seven clear benefits.
+
+183
+00:14:10,919 --> 00:14:15,740
+First, you can reach targeted audiences.
+Instead of speaking to everyone,
+
+184
+00:14:15,740 --> 00:14:20,826
+you speak to the people most likely to
+care. You can choose them by location,
+
+185
+00:14:20,826 --> 00:14:24,774
+by interest, or by what they're
+searching for right now.
+
+186
+00:14:26,140 --> 00:14:28,725
+Second, you increase brand awareness.
+
+187
+00:14:28,725 --> 00:14:32,078
+When people see you
+regularly, in useful places,
+
+188
+00:14:32,078 --> 00:14:35,082
+they remember you when it's time to choose.
+
+189
+00:14:35,082 --> 00:14:38,406
+Familiar names feel safer than unknown ones.
+
+190
+00:14:39,771 --> 00:14:42,258
+Third, you generate qualified leads.
+
+191
+00:14:42,258 --> 00:14:45,782
+Qualified means that the
+person has a genuine need,
+
+192
+00:14:45,782 --> 00:14:48,338
+and is a good fit for what you offer.
+
+193
+00:14:48,338 --> 00:14:51,447
+Ten qualified leads are often worth more than
+
+194
+00:14:51,447 --> 00:14:55,013
+a thousand visitors who
+were never going to buy.
+
+195
+00:14:56,379 --> 00:15:00,546
+Fourth, you increase online
+sales. Customers can discover,
+
+196
+00:15:00,546 --> 00:15:05,143
+compare and buy at any hour,
+without waiting for a shop to open.
+
+197
+00:15:05,143 --> 00:15:10,637
+Even a small local business can sell
+to people far beyond its own street.
+
+198
+00:15:12,003 --> 00:15:16,075
+Fifth, you build customer
+relationships. Helpful emails,
+
+199
+00:15:16,075 --> 00:15:21,674
+quick replies and good service turn a
+single purchase into long-term loyalty.
+
+200
+00:15:21,674 --> 00:15:26,069
+And loyal customers are often
+the ones who recommend you.
+
+201
+00:15:27,435 --> 00:15:32,750
+Sixth, you can measure marketing performance.
+You can see how many people viewed,
+
+202
+00:15:32,750 --> 00:15:37,344
+clicked and bought, so your decisions
+rest on evidence, not guesswork.
+
+203
+00:15:37,344 --> 00:15:40,756
+If one campaign brings in
+sales and another doesn't,
+
+204
+00:15:40,756 --> 00:15:43,369
+you'll know where to put your money.
+
+205
+00:15:44,735 --> 00:15:48,713
+And seventh, you improve
+marketing strategies using data.
+
+206
+00:15:48,713 --> 00:15:53,669
+Test two versions, keep the better
+one, and repeat. Small improvements,
+
+207
+00:15:53,669 --> 00:15:59,084
+made every week, add up. Over a year,
+that habit can transform a business.
+
+208
+00:16:04,050 --> 00:16:06,783
+Let's bring the whole lesson together.
+
+209
+00:16:07,457 --> 00:16:10,734
+Digital marketing is the
+promotion of products,
+
+210
+00:16:10,734 --> 00:16:15,307
+services and brands through
+digital channels and technologies.
+
+211
+00:16:15,981 --> 00:16:20,224
+It works as a journey: from the
+business, through its channels,
+
+212
+00:16:20,224 --> 00:16:24,985
+to potential customers, website
+visits, leads, sales and retention.
+
+213
+00:16:25,660 --> 00:16:30,573
+It has seven major channels, and they
+are strongest when they work together.
+
+214
+00:16:31,248 --> 00:16:35,970
+And its great advantage is that you
+can target, measure and improve.
+
+215
+00:16:35,970 --> 00:16:38,817
+Think back to our restaurant: one search,
+
+216
+00:16:38,817 --> 00:16:43,164
+four channels working together,
+and one happy table of six.
+
+217
+00:16:44,705 --> 00:16:47,712
+Before the next lesson, try a short exercise.
+
+218
+00:16:47,712 --> 00:16:52,239
+Choose a local business that you
+know, and search for it online.
+
+219
+00:16:52,913 --> 00:16:55,975
+Then write down three
+things: where it appears,
+
+220
+00:16:55,975 --> 00:17:00,786
+what its website asks you to do, and
+one thing that you would improve.
+
+221
+00:17:01,460 --> 00:17:03,221
+There are no wrong answers.
+
+222
+00:17:03,221 --> 00:17:07,592
+The aim is to start seeing the
+internet the way a marketer sees it.
+
+223
+00:17:07,592 --> 00:17:12,605
+If you can explain your notes to a
+friend, you've understood this lesson.
+
+224
+00:17:14,145 --> 00:17:18,382
+If you remember only one idea
+from today, make it this.
+
+225
+00:17:19,056 --> 00:17:25,098
+Digital marketing is more than posting on
+social media or running advertisements.
+
+226
+00:17:25,772 --> 00:17:30,024
+Digital marketing is a complete
+business growth process.
+
+227
+00:17:33,764 --> 00:17:38,974
+In the next lesson, we'll compare
+traditional marketing with digital marketing,
+
+228
+00:17:38,974 --> 00:17:41,730
+and you'll learn when to use each one.
+
+229
+00:17:42,404 --> 00:17:45,910
+Thank you for watching. I'll
+see you in the next lesson.

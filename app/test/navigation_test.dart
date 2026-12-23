@@ -69,6 +69,19 @@ void main() {
     expect(_where(router), '/search');
   });
 
+  testWidgets('the free masterclass lesson opens from Home without signing in', (tester) async {
+    await boot(tester);
+    router.go('/');
+    await settle(tester);
+    await tester.drag(find.byType(CustomScrollView), const Offset(0, -300));
+    await tester.pump(const Duration(seconds: 1));
+    await tester.tap(find.byIcon(Icons.play_circle_fill_rounded));
+    await settle(tester);
+    expect(find.text('Lesson 1.1: What is Digital Marketing?'), findsOneWidget);
+    await back(tester);
+    expect(_where(router), '/');
+  });
+
   testWidgets('back from the login page lands on Home instead of closing the app', (tester) async {
     await boot(tester);
     router.go('/learning'); // needs login, so the router opens the login page

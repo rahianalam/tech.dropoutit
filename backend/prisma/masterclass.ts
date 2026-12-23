@@ -1,0 +1,81 @@
+/**
+ * Publishes the official "Professional Digital Marketing Masterclass" under the admin's profile.
+ *
+ *   npm run seed:masterclass                              (local)
+ *   docker compose exec api node dist/seed/masterclass.js (server, after seed.js made the admin)
+ *
+ * Safe to run again: it adds what is missing and leaves everything edited in the admin panel alone.
+ * The lesson plays from this public repository, pinned to the commit that added it. To serve it from your own storage
+ * instead, upload the same file on the lesson in the admin panel (Admin, Courses, Edit).
+ */
+import { PrismaClient } from '@prisma/client';
+
+const prisma = new PrismaClient();
+const FILES = 'https://raw.githubusercontent.com/rahianalam/tech.dropoutit/24597a4fbb50bfe84755a5edbcd97118e3c05860/content/dm-masterclass/lesson-1-1';
+const TITLE = 'Professional Digital Marketing Masterclass';
+
+const modules = [
+  {
+    title: 'Module 01: Introduction to Digital Marketing',
+    lessons: [
+      {
+        title: 'Lesson 1.1: What is Digital Marketing?',
+        mediaKey: `${FILES}/dm-masterclass-lesson-1-1.mp4`,
+        durationSec: 1080,
+        content:
+          'What digital marketing is, how it turns strangers into customers, its seven major channels, and how a London restaurant uses SEO, paid advertising, social media and its website together to win a booking.',
+      },
+    ],
+  },
+];
+
+async function main() {
+  const admin = await prisma.user.findFirst({ where: { roles: { some: { role: 'ADMIN' } } }, orderBy: { createdAt: 'asc' } });
+  if (!admin) throw new Error('No admin yet. Run the main seed first (ADMIN_EMAIL / ADMIN_PASSWORD).');
+  const category = await prisma.category.findUnique({ where: { slug: 'digital-marketing' } });
+
+  const course =
+    (await prisma.course.findFirst({ where: { teacherId: admin.id, title: TITLE } })) ??
+    (await prisma.course.create({
+      data: {
+        teacherId: admin.id,
+        categoryId: category?.id ?? null,
+        title: TITLE,
+        subtitle: 'Learn how real businesses use digital channels to win customers and revenue',
+        description:
+          'A practical, plain-English course for complete beginners. Each lesson explains one idea at a time and shows it working in a realistic business.\n\nNew lessons are added module by module.',
+        thumbnailUrl: `${FILES}/cover.jpg`,
+        // Free while there is one lesson. Set the price in the admin panel when more are ready.
+        isFree: true,
+        pricePaisa: 0,
+        level: 'BEGINNER',
+        language: 'en',
+        status: 'PUBLISHED',
+        isFeatured: true,
+        publishedAt: new Date(),
+        outcomes: [
+          'Define digital marketing in plain English',
+          'Explain the customer journey from first search to repeat purchase',
+          'Name the seven major digital marketing channels and what each does best',
+          'Describe how SEO, paid ads, social media and a website work together',
+        ],
+        requirements: ['No marketing experience needed'],
+        audience: ['Complete beginners', 'Small business owners', 'Students who want a marketing career'],
+      },
+    }));
+
+  for (const [mi, m] of modules.entries()) {
+    const section =
+      (await prisma.section.findFirst({ where: { courseId: course.id, title: m.title } })) ??
+      (await prisma.section.create({ data: { courseId: course.id, title: m.title, position: mi } }));
+    for (const [li, l] of m.lessons.entries()) {
+      const existing = await prisma.lesson.findFirst({ where: { sectionId: section.id, title: l.title } });
+      if (!existing) await prisma.lesson.create({ data: { ...l, sectionId: section.id, position: li, type: 'VIDEO', isPreview: true } });
+    }
+  }
+  console.log(`Course ready: ${TITLE} (${course.id})`);
+}
+
+main()
+  .catch((e) => { console.error(e); process.exitCode = 1; })
+  .finally(() => prisma.$disconnect());

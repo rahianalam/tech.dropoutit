@@ -6,6 +6,7 @@ import '../../core/auth.dart';
 import '../../core/i18n.dart';
 import '../../core/theme.dart';
 import '../../core/widgets.dart';
+import '../course/masterclass.dart';
 import '../learning/my_learning_screen.dart';
 
 /// What the catalogue is asked for. Used by the home rows and the search screen.
@@ -54,7 +55,7 @@ class HomeScreen extends ConsumerWidget {
 
   static const _popular = CourseFilter(pageSize: 12);
   static const _topRated = CourseFilter(sort: 'rating', pageSize: 12);
-  static const _newest = CourseFilter(sort: 'newest', pageSize: 12);
+  static const newest = CourseFilter(sort: 'newest', pageSize: 12);
   static const _free = CourseFilter(free: true, pageSize: 12);
 
   @override
@@ -63,7 +64,7 @@ class HomeScreen extends ConsumerWidget {
     Future<void> refresh() async {
       ref.invalidate(categoriesProvider);
       ref.invalidate(mentorsProvider);
-      for (final f in [_popular, _topRated, _newest, _free]) {
+      for (final f in [_popular, _topRated, newest, _free]) {
         ref.invalidate(coursesProvider(f));
       }
       if (me != null) ref.invalidate(myEnrollmentsProvider);
@@ -76,6 +77,7 @@ class HomeScreen extends ConsumerWidget {
         child: CustomScrollView(slivers: [
           SliverToBoxAdapter(child: _Hero(name: me?.name)),
           if (me != null) const SliverToBoxAdapter(child: _ContinueLearning()),
+          const SliverToBoxAdapter(child: MasterclassCard()),
           const SliverToBoxAdapter(child: _Categories()),
           SliverToBoxAdapter(
             child: _CourseRow(
@@ -99,7 +101,7 @@ class HomeScreen extends ConsumerWidget {
           SliverToBoxAdapter(
             child: _CourseRow(
               title: t('New & noteworthy', 'নতুন কোর্স'),
-              filter: _newest,
+              filter: newest,
               seeAll: '/search?sort=newest',
             ),
           ),

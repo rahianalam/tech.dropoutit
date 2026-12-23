@@ -12,6 +12,7 @@
     "lint": "tsc --noEmit -p tsconfig.json",
     "test": "jest --runInBand",
     "seed:demo": "ts-node prisma/demo.ts",
+    "seed:masterclass": "ts-node prisma/masterclass.ts",
     "admin:reset": "ts-node prisma/admin.ts"
   },
   "prisma": {

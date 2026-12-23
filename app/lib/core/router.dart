@@ -8,6 +8,7 @@ import '../features/admin/money_screens.dart';
 import '../features/auth/auth_screens.dart';
 import '../features/booking/booking_screens.dart';
 import '../features/course/course_screens.dart';
+import '../features/course/masterclass.dart';
 import '../features/home/home_screen.dart';
 import '../features/home/search_screen.dart';
 import '../features/account/account_screens.dart';
@@ -112,6 +113,7 @@ final routerProvider = Provider<GoRouter>((ref) {
               // Login sits on top of Home too, so back from it never closes the app.
               GoRoute(parentNavigatorKey: rootKey, path: 'login', builder: (_, s) => LoginScreen(as: s.uri.queryParameters['as'], ref: s.uri.queryParameters['ref'])),
               GoRoute(parentNavigatorKey: rootKey, path: 'register', builder: (_, s) => LoginScreen(register: true, as: s.uri.queryParameters['as'], ref: s.uri.queryParameters['ref'])),
+              GoRoute(parentNavigatorKey: rootKey, path: 'masterclass', builder: (_, _) => const MasterclassScreen()),
               GoRoute(parentNavigatorKey: rootKey, path: 'courses/:id', builder: (_, s) => CourseDetailScreen(s.pathParameters['id']!)),
               GoRoute(parentNavigatorKey: rootKey, path: 'lessons/:id', builder: (_, s) => LessonScreen(s.pathParameters['id']!)),
               GoRoute(parentNavigatorKey: rootKey, path: 'teachers/:id', builder: (_, s) => TeacherProfileScreen(s.pathParameters['id']!)),
