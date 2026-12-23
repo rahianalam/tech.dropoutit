@@ -21,5 +21,6 @@ Each lesson has a folder in `studio/lessons/`; everything else is shared, so the
 3. `timeline.py` fits every scene to its planned length and writes the subtitles. `music.py` writes the background music.
 4. `film/build.py` builds `film.html` from the lesson's `shots.js` and `film.json` (photos, scene names, credits). `film/stills.cjs` saves one picture per visual cue and reports text that is cut off or behind the subtitles.
 5. `film/render.cjs <first frame> <last frame> <out.mp4>` films it into `build/<id>/seg/`, and `mix.sh` adds the sound and subtitles.
+6. `web.sh <master.mp4> <out.mp4>` makes the small copy that goes into this folder and the app (about 1.6 MB a minute, still 1080p). Keep the master outside git.
 
 The scripts expect the Kokoro model files in `studio/tts/`, the Lucide icons in `studio/icons/`, the photos in `studio/photos/` and the Open Images lists in `studio/oi/`. These are downloads and are not in git.
