@@ -1,0 +1,58 @@
+{
+ "id": "1.7",
+ "names": [
+  "Introduction",
+  "The Career Map",
+  "SEO Specialist",
+  "PPC Specialist",
+  "Social Media and Content",
+  "Digital Marketing Analyst",
+  "Freelancing",
+  "Remote, Agency and Contract Work",
+  "Your Professional Portfolio",
+  "Essential Skills",
+  "Career Roadmap",
+  "Lesson Summary"
+ ],
+ "notice": "The example people, businesses and figures are fictional. Interfaces are illustrative.<br>Platform names are trademarks of their owners. No endorsement implied.",
+ "photos": {
+  "seo": "5b5c187854464c3a",
+  "ads": "2a7f66464242753b",
+  "creator": "8de12cf5e5636532",
+  "screens": "ad7048596f0e7a5f",
+  "home": "69ea275962c314b5",
+  "lamp": "00a36f96e31731c4",
+  "agency": "9b010d0128f888e7",
+  "agency2": "3a739b0a9f2c748c",
+  "meet": "3d274a29972b35a3",
+  "team": "3f81dc46066404ab",
+  "plan": "e9114065de005073",
+  "notes": "065f414dc792f85d",
+  "talk": "4c61bb8eab1b58f0",
+  "library": "1a00561698778497",
+  "shop": "1f4495cae0b8ba72",
+  "pots": "823577f6881dbd5d",
+  "leaf": "8b446d0901e48196",
+  "zebra": "c4b7e2e710b56119",
+  "cacti": "564cf93866cc4127",
+  "phone": "043f3655deab6e7c",
+  "citynight": "65b3751f8d953e23"
+ },
+ "warm": [
+  "shop",
+  "pots",
+  "leaf",
+  "zebra",
+  "cacti"
+ ],
+ "uncropped": [],
+ "focus": {},
+ "box": {
+  "lamp": [
+   0,
+   0.1,
+   0.72,
+   0.9
+  ]
+ }
+}

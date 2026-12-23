@@ -1,0 +1,1255 @@
+1
+00:00:01,600 --> 00:00:07,044
+It's nine o'clock, and six digital
+marketing professionals start their day.
+
+2
+00:00:07,044 --> 00:00:12,779
+An SEO specialist researches keywords.
+A Google Ads manager analyses campaigns.
+
+3
+00:00:12,779 --> 00:00:15,610
+A social media manager creates content.
+
+4
+00:00:15,610 --> 00:00:19,167
+A marketing analyst reviews
+a performance report.
+
+5
+00:00:19,167 --> 00:00:22,869
+A freelancer joins an online
+meeting with a client.
+
+6
+00:00:22,869 --> 00:00:26,240
+And an agency team plans its next campaign.
+
+7
+00:00:26,451 --> 00:00:29,958
+Six different working days, in one industry.
+
+8
+00:00:31,976 --> 00:00:36,563
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+9
+00:00:41,781 --> 00:00:47,593
+This is Lesson 1.7. Digital
+marketing career opportunities.
+
+10
+00:00:51,061 --> 00:00:55,728
+Digital marketing is not just a
+collection of marketing techniques.
+
+11
+00:00:55,728 --> 00:01:01,202
+It is also a professional industry
+offering different career opportunities.
+
+12
+00:01:01,413 --> 00:01:06,124
+You can specialise in SEO,
+paid advertising, social media,
+
+13
+00:01:06,124 --> 00:01:10,679
+content marketing, analytics
+or marketing automation.
+
+14
+00:01:11,547 --> 00:01:15,871
+You can work for a company,
+join a digital marketing agency,
+
+15
+00:01:15,871 --> 00:01:20,156
+become a freelancer or
+eventually build your own agency.
+
+16
+00:01:20,367 --> 00:01:24,568
+In this lesson, we will explore
+the different career paths,
+
+17
+00:01:24,568 --> 00:01:27,772
+essential skills and practical steps required
+
+18
+00:01:27,772 --> 00:01:31,582
+to build a successful
+career in digital marketing.
+
+19
+00:01:36,050 --> 00:01:40,213
+Let's open the career map.
+Here are ten common paths.
+
+20
+00:01:41,113 --> 00:01:45,563
+Number one, the SEO specialist,
+who helps people to find
+
+21
+00:01:45,563 --> 00:01:50,171
+a website through organic
+search. Two, the PPC specialist.
+
+22
+00:01:50,171 --> 00:01:55,586
+PPC means pay per click, so this
+person manages paid advertising.
+
+23
+00:01:56,486 --> 00:02:01,608
+Three, the social media manager. Four,
+the content marketing specialist.
+
+24
+00:02:01,608 --> 00:02:04,524
+And five, the email marketing specialist,
+
+25
+00:02:04,524 --> 00:02:08,330
+who keeps in touch with
+subscribers and customers.
+
+26
+00:02:09,230 --> 00:02:14,851
+Six, the digital marketing executive,
+who supports several channels at once.
+
+27
+00:02:14,851 --> 00:02:19,539
+Seven, the marketing analyst,
+who turns data into decisions.
+
+28
+00:02:20,439 --> 00:02:26,211
+Eight, the growth marketing specialist,
+who tests ideas to win and keep customers.
+
+29
+00:02:26,211 --> 00:02:32,053
+Nine, the performance marketing manager,
+who is responsible for measurable results.
+
+30
+00:02:32,053 --> 00:02:38,005
+And ten, the digital marketing strategist,
+who connects everything into one plan.
+
+31
+00:02:39,873 --> 00:02:44,887
+Ten titles can feel like a lot, so
+let's sort them into three groups.
+
+32
+00:02:45,787 --> 00:02:48,822
+Channel specialists go deep into one area.
+
+33
+00:02:48,822 --> 00:02:52,724
+Generalists and analysts
+look across several channels.
+
+34
+00:02:52,724 --> 00:02:56,120
+And managers and strategists
+set the direction,
+
+35
+00:02:56,120 --> 00:02:59,260
+normally after some years of experience.
+
+36
+00:03:01,128 --> 00:03:04,101
+Each role has different responsibilities,
+
+37
+00:03:04,101 --> 00:03:09,066
+and different skill requirements.
+But be careful with job titles.
+
+38
+00:03:09,966 --> 00:03:14,802
+In a small company, a digital
+marketing executive may write posts,
+
+39
+00:03:14,802 --> 00:03:18,246
+send emails and build
+reports, all in one week.
+
+40
+00:03:18,246 --> 00:03:22,966
+In a large company, one person
+may work only on technical SEO
+
+41
+00:03:23,866 --> 00:03:27,616
+So when you read a job advert,
+don't stop at the title.
+
+42
+00:03:27,616 --> 00:03:31,956
+Read the responsibilities, and
+the skills that they ask for.
+
+43
+00:03:37,424 --> 00:03:41,528
+Let's visit the first desk.
+This is the SEO specialist,
+
+44
+00:03:41,528 --> 00:03:44,838
+and there are five main responsibilities.
+
+45
+00:03:45,738 --> 00:03:52,191
+Improve organic search visibility. Research
+keywords. Optimise website content.
+
+46
+00:03:52,191 --> 00:03:57,588
+Identify technical SEO issues.
+And analyse organic performance.
+
+47
+00:03:59,455 --> 00:04:01,916
+What does that look like in practice?
+
+48
+00:04:01,916 --> 00:04:06,091
+Our client is Sample Plants,
+a fictional online plant shop.
+
+49
+00:04:06,991 --> 00:04:12,325
+It starts with keyword research. What
+do people type before they buy a plant?
+
+50
+00:04:12,325 --> 00:04:14,127
+Next, competitor analysis.
+
+51
+00:04:14,127 --> 00:04:18,811
+Which pages already answer that
+question, and what do they miss?
+
+52
+00:04:19,711 --> 00:04:25,089
+On-page optimisation means a clear
+title, useful text and helpful links.
+
+53
+00:04:25,089 --> 00:04:30,543
+A technical audit looks for problems,
+such as broken links or slow pages.
+
+54
+00:04:30,543 --> 00:04:35,500
+Backlink analysis checks which
+other websites link to the shop.
+
+55
+00:04:36,400 --> 00:04:41,262
+Google Search Console shows the
+searches that bring people from Google.
+
+56
+00:04:41,262 --> 00:04:46,786
+And finally, a performance report explains
+what changed, and what to do next.
+
+57
+00:04:48,653 --> 00:04:52,175
+Four tools appear in many job adverts.
+
+58
+00:04:53,075 --> 00:04:58,202
+Google Search Console, which is free,
+shows how your own website performs
+
+59
+00:04:58,202 --> 00:05:04,030
+in Google Search. Semrush and Ahrefs help
+with keywords, competitors and backlinks.
+
+60
+00:05:04,030 --> 00:05:09,617
+And Screaming Frog crawls a website,
+page by page, to find technical issues.
+
+61
+00:05:10,517 --> 00:05:14,477
+Tools find the data. You
+still have to understand it.
+
+62
+00:05:16,345 --> 00:05:19,174
+So which skills matter most here?
+
+63
+00:05:20,074 --> 00:05:25,044
+Analytical thinking, because you need
+to find the reason behind a change.
+
+64
+00:05:25,044 --> 00:05:29,401
+Research skills, because every
+page begins with a real question.
+
+65
+00:05:29,401 --> 00:05:33,668
+And search engine knowledge,
+because search keeps changing.
+
+66
+00:05:34,568 --> 00:05:36,575
+SEO also teaches patience.
+
+67
+00:05:36,575 --> 00:05:41,535
+Good work today may need months
+before the results are clear.
+
+68
+00:05:47,003 --> 00:05:52,840
+At the next desk, everything moves
+faster. This is the PPC specialist.
+
+69
+00:05:53,740 --> 00:05:58,306
+The main responsibilities are
+to plan advertising campaigns,
+
+70
+00:05:58,306 --> 00:06:02,720
+manage advertising budgets,
+optimise campaign performance,
+
+71
+00:06:02,720 --> 00:06:07,232
+analyse conversions, and
+improve advertising efficiency.
+
+72
+00:06:09,100 --> 00:06:12,833
+Here's a normal week,
+again with Sample Plants.
+
+73
+00:06:13,733 --> 00:06:19,122
+The specialist opens Google Ads, and
+checks which searches brought visitors.
+
+74
+00:06:19,122 --> 00:06:23,981
+Then Meta Ads Manager, for the
+adverts on Facebook and Instagram.
+
+75
+00:06:24,881 --> 00:06:29,718
+Campaign planning comes before
+any spending: one goal, one offer,
+
+76
+00:06:29,718 --> 00:06:35,002
+one landing page. Audience targeting
+decides who should see the advert.
+
+77
+00:06:35,002 --> 00:06:39,270
+Budget allocation divides
+the money between campaigns.
+
+78
+00:06:40,170 --> 00:06:44,159
+Conversion tracking records the
+orders that followed a click.
+
+79
+00:06:44,159 --> 00:06:48,660
+And the performance report shows
+the client where the money went.
+
+80
+00:06:50,527 --> 00:06:56,484
+Here's the kind of decision that a PPC
+specialist makes, with sample numbers.
+
+81
+00:06:57,384 --> 00:07:01,878
+Campaign A cost three hundred
+pounds, and brought ten orders.
+
+82
+00:07:01,878 --> 00:07:06,225
+So each order cost thirty
+pounds. Campaign B cost the same,
+
+83
+00:07:06,225 --> 00:07:10,821
+but it brought twenty orders.
+Each one cost fifteen pounds.
+
+84
+00:07:11,721 --> 00:07:15,934
+Should all the money move to
+campaign B? Perhaps. But first,
+
+85
+00:07:15,934 --> 00:07:18,883
+a professional asks what customers bought,
+
+86
+00:07:18,883 --> 00:07:23,627
+and whether campaign B can grow
+without becoming more expensive.
+
+87
+00:07:25,495 --> 00:07:28,983
+You can see the three
+skills behind that answer.
+
+88
+00:07:29,883 --> 00:07:34,677
+Analytical skills, to read the numbers.
+Advertising platform knowledge,
+
+89
+00:07:34,677 --> 00:07:38,122
+to change the right setting.
+And budget management,
+
+90
+00:07:38,122 --> 00:07:43,774
+because it's somebody else's money, and
+you must be able to explain every pound.
+
+91
+00:07:49,241 --> 00:07:53,499
+Now, a more creative desk.
+The social media manager.
+
+92
+00:07:54,399 --> 00:08:00,446
+This person manages the company's social
+media accounts, develops content strategies,
+
+93
+00:08:00,446 --> 00:08:05,604
+increases audience engagement, and
+monitors social media performance.
+
+94
+00:08:07,472 --> 00:08:10,281
+Let's plan a week for Sample Plants.
+
+95
+00:08:11,181 --> 00:08:16,992
+First, a content calendar: what we
+publish, where, and when. Next, the design.
+
+96
+00:08:16,992 --> 00:08:22,829
+In a tool such as Canva, a simple
+photograph becomes a clear, branded post.
+
+97
+00:08:23,729 --> 00:08:28,068
+Then, a short video. Three
+scenes: the problem, the solution,
+
+98
+00:08:28,068 --> 00:08:32,194
+and the healthy plant. The
+posts are scheduled in advance,
+
+99
+00:08:32,194 --> 00:08:36,001
+so nobody has to press a
+button on Sunday morning.
+
+100
+00:08:36,901 --> 00:08:40,045
+But community management can't be scheduled.
+
+101
+00:08:40,045 --> 00:08:45,512
+Real people ask real questions, and
+they expect a kind and useful answer.
+
+102
+00:08:47,379 --> 00:08:52,289
+Very close to this role, we find
+the content marketing specialist.
+
+103
+00:08:53,189 --> 00:08:57,656
+The main responsibilities are
+to develop content strategies,
+
+104
+00:08:57,656 --> 00:09:01,527
+research content topics,
+create educational content,
+
+105
+00:09:01,527 --> 00:09:06,244
+manage editorial calendars, and
+measure content performance.
+
+106
+00:09:08,112 --> 00:09:12,048
+For Sample Plants, the
+specialist plans a blog article:
+
+107
+00:09:12,048 --> 00:09:14,696
+why do my plant's leaves turn yellow?
+
+108
+00:09:14,696 --> 00:09:19,669
+It moves from research, to draft,
+to expert check, to publication.
+
+109
+00:09:20,569 --> 00:09:24,850
+A month later, the content report
+shows how many people read it,
+
+110
+00:09:24,850 --> 00:09:28,578
+how long they stayed, and
+how many visited the shop.
+
+111
+00:09:30,445 --> 00:09:32,187
+So what's the difference?
+
+112
+00:09:32,187 --> 00:09:36,995
+The social media manager works close
+to the conversation, day by day.
+
+113
+00:09:36,995 --> 00:09:42,332
+The content specialist builds resources
+that stay useful for a long time.
+
+114
+00:09:43,232 --> 00:09:46,770
+In many small companies, one person does both.
+
+115
+00:09:46,770 --> 00:09:51,097
+And in both roles, clear
+writing is a real advantage.
+
+116
+00:09:56,564 --> 00:10:00,901
+The next desk is quieter, but
+every other desk depends on it.
+
+117
+00:10:00,901 --> 00:10:03,283
+The digital marketing analyst.
+
+118
+00:10:04,183 --> 00:10:08,869
+The analyst tracks marketing
+performance, analyses website traffic,
+
+119
+00:10:08,869 --> 00:10:11,108
+measures campaign effectiveness,
+
+120
+00:10:11,108 --> 00:10:15,974
+identifies growth opportunities,
+and prepares performance reports.
+
+121
+00:10:17,841 --> 00:10:20,111
+The toolbox looks like this.
+
+122
+00:10:21,011 --> 00:10:26,865
+Google Analytics Four shows how visitors
+arrive, and what they do on the website.
+
+123
+00:10:26,865 --> 00:10:31,562
+Google Tag Manager helps to install
+and manage the tracking tags.
+
+124
+00:10:31,562 --> 00:10:37,738
+Looker Studio, which Google now calls Data
+Studio, turns data into visual reports.
+
+125
+00:10:38,638 --> 00:10:42,177
+Google Sheets is for
+calculations and quick checks.
+
+126
+00:10:42,177 --> 00:10:45,578
+With these, the analyst
+builds a campaign report.
+
+127
+00:10:45,578 --> 00:10:50,963
+And a conversion analysis, which shows
+where people leave before they buy.
+
+128
+00:10:52,831 --> 00:10:55,956
+But the real skill isn't opening a dashboard.
+
+129
+00:10:55,956 --> 00:10:59,540
+It's interpreting it.
+Look at this sample month.
+
+130
+00:11:00,440 --> 00:11:03,640
+Visits went up by thirty percent. Wonderful!
+
+131
+00:11:03,640 --> 00:11:07,714
+But the orders stayed the
+same. So the analyst asks why,
+
+132
+00:11:07,714 --> 00:11:12,837
+and finds that most new visitors
+came for one free guide, and left.
+
+133
+00:11:13,737 --> 00:11:18,621
+The recommendation: add a clear link
+from the guide to the right plants,
+
+134
+00:11:18,621 --> 00:11:22,012
+and measure again. One
+number is only information.
+
+135
+00:11:22,012 --> 00:11:25,721
+A number with a reason and
+a next step is analysis.
+
+136
+00:11:27,589 --> 00:11:30,910
+This career suits people who enjoy questions.
+
+137
+00:11:31,810 --> 00:11:35,426
+Data interpretation tells
+you what the numbers mean.
+
+138
+00:11:35,426 --> 00:11:38,625
+Analytical thinking tells you why it happened.
+
+139
+00:11:38,625 --> 00:11:42,213
+And clear reporting helps
+busy people to decide.
+
+140
+00:11:43,113 --> 00:11:48,340
+And please remember: an honest
+analyst also reports the bad news.
+
+141
+00:11:53,808 --> 00:11:58,751
+So far, we've visited offices.
+Now, let's visit a home office.
+
+142
+00:11:58,751 --> 00:12:04,742
+This is Maya, a fictional freelancer
+who specialises in SEO and content.
+
+143
+00:12:05,642 --> 00:12:09,829
+A freelancer is self-employed,
+and works with several clients.
+
+144
+00:12:09,829 --> 00:12:12,530
+You choose your services and your hours,
+
+145
+00:12:12,530 --> 00:12:16,089
+but you're also responsible
+for finding the work.
+
+146
+00:12:17,956 --> 00:12:19,837
+How does Maya work?
+
+147
+00:12:20,737 --> 00:12:25,271
+She builds a profile that names
+one clear service, and not twenty.
+
+148
+00:12:25,271 --> 00:12:29,462
+She creates a portfolio, with
+examples that people can check.
+
+149
+00:12:29,462 --> 00:12:33,009
+She searches for projects
+that match her skills.
+
+150
+00:12:33,909 --> 00:12:39,202
+She writes a proposal for each client,
+and shows that she has read the brief.
+
+151
+00:12:39,202 --> 00:12:44,194
+In an online meeting, she asks
+questions before she offers solutions.
+
+152
+00:12:45,094 --> 00:12:49,385
+She delivers a report, in simple
+language, on the agreed date.
+
+153
+00:12:49,385 --> 00:12:52,983
+And because her clients
+live in different countries,
+
+154
+00:12:52,983 --> 00:12:58,009
+she confirms the time zone, the
+currency and the deadline in writing.
+
+155
+00:12:59,876 --> 00:13:02,693
+Where do freelancers find clients?
+
+156
+00:13:03,593 --> 00:13:08,083
+On Upwork, clients post projects,
+and freelancers send proposals.
+
+157
+00:13:08,083 --> 00:13:13,196
+On Fiverr, freelancers publish their
+services, and clients can order them.
+
+158
+00:13:13,196 --> 00:13:16,650
+And on LinkedIn, you build
+a professional network,
+
+159
+00:13:16,650 --> 00:13:19,318
+and people discover your knowledge.
+
+160
+00:13:20,218 --> 00:13:24,366
+Each platform has its own rules
+and fees, and they change.
+
+161
+00:13:24,366 --> 00:13:30,195
+So read them before you begin, and never
+pay a stranger who promises you work.
+
+162
+00:13:32,062 --> 00:13:35,769
+What can you offer? SEO. Google Ads. Meta Ads.
+
+163
+00:13:35,769 --> 00:13:39,725
+Social media management. Or content marketing.
+
+164
+00:13:40,625 --> 00:13:45,734
+Start with one, and describe the
+result of the work. Not only: I do SEO.
+
+165
+00:13:45,734 --> 00:13:50,952
+But: I review your website, and give
+you a clear list of improvements.
+
+166
+00:13:52,820 --> 00:13:57,056
+Now, an honest word.
+Freelancing isn't a shortcut.
+
+167
+00:13:57,956 --> 00:14:02,573
+It requires professional communication,
+careful client management,
+
+168
+00:14:02,573 --> 00:14:05,092
+and skills that you can demonstrate.
+
+169
+00:14:05,092 --> 00:14:10,729
+Income can change from month to month,
+and nobody can guarantee you projects.
+
+170
+00:14:16,196 --> 00:14:20,468
+Let's compare two more working
+environments. Remote employment.
+
+171
+00:14:20,468 --> 00:14:25,621
+Daniel, a fictional marketer, works
+from home for one international company.
+
+172
+00:14:25,621 --> 00:14:28,536
+His day begins with a short online meeting.
+
+173
+00:14:28,536 --> 00:14:31,587
+The team shares its tasks on a project board,
+
+174
+00:14:31,587 --> 00:14:35,973
+so everybody can see what's in
+progress, and what's finished.
+
+175
+00:14:37,841 --> 00:14:41,689
+And here's an agency. One
+team, and several clients.
+
+176
+00:14:41,689 --> 00:14:47,905
+In the morning, they discuss a client's
+campaign. At noon, they check an SEO report.
+
+177
+00:14:47,905 --> 00:14:52,226
+In the afternoon, they present
+an advertising strategy.
+
+178
+00:14:53,126 --> 00:14:54,891
+Agency life can be fast,
+
+179
+00:14:54,891 --> 00:14:59,629
+and it's a good place to see
+many industries in a short time.
+
+180
+00:15:01,497 --> 00:15:04,970
+Here are five ways to work, side by side.
+
+181
+00:15:05,870 --> 00:15:10,923
+Full-time employment: one employer,
+a regular salary, and a stable team.
+
+182
+00:15:10,923 --> 00:15:15,836
+Remote employment: also one employer,
+but you work from another place.
+
+183
+00:15:15,836 --> 00:15:21,139
+Agency employment: the agency employs
+you, and you work for its clients.
+
+184
+00:15:22,039 --> 00:15:27,214
+Contract-based work: an agreed project
+or period, with a clear end date.
+
+185
+00:15:27,214 --> 00:15:32,567
+And freelancing: you run your own
+small business, with several clients.
+
+186
+00:15:33,467 --> 00:15:36,458
+None of them is the best one for everybody.
+
+187
+00:15:36,458 --> 00:15:42,064
+Contracts and rights are different in
+every country, so read before you sign.
+
+188
+00:15:43,931 --> 00:15:47,381
+But four habits are valuable in all of them.
+
+189
+00:15:48,281 --> 00:15:52,651
+Teamwork, because campaigns are
+rarely built alone. Deadlines,
+
+190
+00:15:52,651 --> 00:15:56,528
+because a late campaign can
+miss the season. Reporting,
+
+191
+00:15:56,528 --> 00:16:01,321
+because people need to see progress.
+And professional communication,
+
+192
+00:16:01,321 --> 00:16:06,012
+because a problem that is shared
+early is much easier to solve.
+
+193
+00:16:11,480 --> 00:16:17,090
+Whichever path you choose, one question
+always comes. Can you show me your work?
+
+194
+00:16:17,990 --> 00:16:23,374
+A certificate shows that you studied.
+A portfolio shows what you can do.
+
+195
+00:16:25,242 --> 00:16:29,839
+Let's look at a sample portfolio
+website. It has eight sections.
+
+196
+00:16:30,739 --> 00:16:35,685
+One, a professional introduction:
+who you are, and who you help.
+
+197
+00:16:35,685 --> 00:16:40,089
+Two, skills and specialisations.
+Three, SEO case studies.
+
+198
+00:16:40,089 --> 00:16:43,430
+Four, examples of advertising campaigns.
+
+199
+00:16:44,330 --> 00:16:48,293
+Five, social media projects.
+Six, analytics reports.
+
+200
+00:16:48,293 --> 00:16:53,781
+Seven, client testimonials, but only
+genuine ones, used with permission.
+
+201
+00:16:53,781 --> 00:16:57,994
+And eight, contact information,
+that's easy to find.
+
+202
+00:16:59,861 --> 00:17:03,399
+What makes a project convincing? Five things.
+
+203
+00:17:04,299 --> 00:17:09,299
+The actual work, and your own part in
+it. The objective: what was the problem?
+
+204
+00:17:09,299 --> 00:17:13,146
+The methodology: what did you
+do, and why? The deliverables:
+
+205
+00:17:13,146 --> 00:17:14,941
+what did the client receive?
+
+206
+00:17:14,941 --> 00:17:19,551
+And results that can be verified,
+with their source and their dates.
+
+207
+00:17:21,418 --> 00:17:26,130
+Here's an example. This is a sample
+project, created for this lesson.
+
+208
+00:17:26,130 --> 00:17:29,317
+The business and the numbers are fictional.
+
+209
+00:17:30,217 --> 00:17:35,553
+The objective: help Sample Plants to
+appear for questions about plant care.
+
+210
+00:17:35,553 --> 00:17:40,960
+The method: keyword research, six
+improved pages, and better internal links.
+
+211
+00:17:40,960 --> 00:17:45,763
+The deliverables: an audit, a
+content plan and a monthly report.
+
+212
+00:17:46,663 --> 00:17:51,543
+The sample result: organic clicks
+grew from four hundred to five hundred
+
+213
+00:17:51,543 --> 00:17:56,219
+and sixty a month, in four months,
+measured in Google Search Console.
+
+214
+00:17:56,219 --> 00:18:01,552
+The lesson learned: two pages didn't
+improve, and here's what I'd try next.
+
+215
+00:18:03,419 --> 00:18:08,672
+But I don't have any clients yet! That's
+normal, and you have honest options.
+
+216
+00:18:09,572 --> 00:18:14,849
+Improve your own website or blog. Help
+a local charity, with its permission.
+
+217
+00:18:14,849 --> 00:18:19,612
+Or complete a practice project,
+and label it clearly as practice.
+
+218
+00:18:20,512 --> 00:18:24,015
+Never invent a client, a
+testimonial or a result.
+
+219
+00:18:24,015 --> 00:18:29,233
+In a professional career, trust is
+worth more than one impressive number.
+
+220
+00:18:29,233 --> 00:18:33,844
+And never publish a client's
+private data without permission.
+
+221
+00:18:39,311 --> 00:18:43,083
+Now, let's put the skills
+together. There are two sides.
+
+222
+00:18:43,983 --> 00:18:48,563
+Technical skills: SEO, Google
+Ads, Meta Ads, analytics,
+
+223
+00:18:48,563 --> 00:18:54,393
+content marketing, social media,
+AI tools and marketing automation.
+
+224
+00:18:55,293 --> 00:19:00,307
+Professional skills: communication,
+critical thinking, problem-solving,
+
+225
+00:19:00,307 --> 00:19:05,713
+time management, presentation, client
+management and analytical thinking.
+
+226
+00:19:07,580 --> 00:19:13,458
+Why do you need both? Imagine an excellent
+technical audit that nobody understands.
+
+227
+00:19:13,458 --> 00:19:16,894
+The client does nothing, so nothing improves.
+
+228
+00:19:17,794 --> 00:19:21,862
+Now, imagine a wonderful
+presentation with the wrong advice.
+
+229
+00:19:21,862 --> 00:19:25,930
+That's even worse. Technical
+skills help you to do the work.
+
+230
+00:19:25,930 --> 00:19:29,909
+Professional skills help the
+work to make a difference.
+
+231
+00:19:31,776 --> 00:19:33,963
+You don't need everything at once.
+
+232
+00:19:33,963 --> 00:19:37,494
+Many professionals grow in
+the shape of a letter T.
+
+233
+00:19:38,394 --> 00:19:43,481
+A broad understanding of all the
+channels, and a deep knowledge of one.
+
+234
+00:19:44,381 --> 00:19:49,924
+AI tools can help with ideas, drafts
+and data. But you must check the facts,
+
+235
+00:19:49,924 --> 00:19:55,425
+protect private information, and take
+responsibility for the final work.
+
+236
+00:20:00,892 --> 00:20:04,520
+Let's draw your roadmap. It has seven stages.
+
+237
+00:20:05,420 --> 00:20:09,410
+Stage one. Learn the fundamentals
+of digital marketing.
+
+238
+00:20:09,410 --> 00:20:12,892
+That's exactly what you're
+doing now. Stage two.
+
+239
+00:20:12,892 --> 00:20:17,462
+Develop specialist skills, in
+the area that interests you most.
+
+240
+00:20:17,462 --> 00:20:21,920
+Stage three. Complete practical
+projects, even small ones.
+
+241
+00:20:22,820 --> 00:20:27,058
+Stage four. Build a professional
+portfolio. Stage five.
+
+242
+00:20:27,058 --> 00:20:30,757
+Apply for jobs or freelance
+projects. Stage six.
+
+243
+00:20:30,757 --> 00:20:34,089
+Develop your experience, and specialise.
+
+244
+00:20:34,989 --> 00:20:40,898
+And stage seven. Progress into senior
+roles, or into agency management.
+
+245
+00:20:42,766 --> 00:20:46,839
+How long does it take? There's
+no honest single answer.
+
+246
+00:20:47,739 --> 00:20:53,292
+It depends on your starting point, your
+practice time, and the job market where you
+
+247
+00:20:53,292 --> 00:20:59,027
+live. No course can guarantee you a job
+or an income, and this one doesn't either.
+
+248
+00:20:59,927 --> 00:21:05,137
+What you can control is continuous
+learning, and practical experience.
+
+249
+00:21:07,004 --> 00:21:10,237
+So here's your exercise for this week.
+
+250
+00:21:11,137 --> 00:21:16,508
+Choose two roles from the career map.
+Read three real job adverts for each one.
+
+251
+00:21:16,508 --> 00:21:19,908
+Write down the skills that
+appear again and again.
+
+252
+00:21:19,908 --> 00:21:24,169
+Then choose one skill, and plan
+one small practice project.
+
+253
+00:21:29,637 --> 00:21:33,310
+Digital marketing offers
+multiple career paths,
+
+254
+00:21:33,310 --> 00:21:39,171
+from SEO and paid advertising to content
+marketing, analytics and strategy.
+
+255
+00:21:39,171 --> 00:21:43,719
+You do not need to master
+every discipline immediately.
+
+256
+00:21:44,335 --> 00:21:50,089
+Start with the fundamentals, select an
+area of interest, develop practical skills,
+
+257
+00:21:50,089 --> 00:21:54,409
+build a portfolio and continuously
+improve your knowledge.
+
+258
+00:21:55,865 --> 00:21:59,873
+Remember, employers and clients
+value the ability to solve
+
+259
+00:21:59,873 --> 00:22:03,924
+real business problems, not
+just theoretical knowledge.
+
+260
+00:22:07,580 --> 00:22:12,852
+In Lesson 1.8, we'll explore the
+marketing funnel, step by step.
+
+261
+00:22:13,468 --> 00:22:16,581
+Thank you for learning with
+me. I'll see you there.
