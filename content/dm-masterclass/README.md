@@ -13,6 +13,7 @@
 | 1.8 Understanding the Marketing Funnel, in Bangla (27:31, 1080p) | [dm-masterclass-lesson-1-8-bn.mp4](lesson-1-8-bn/dm-masterclass-lesson-1-8-bn.mp4) | [lesson-1-8-bn.srt](lesson-1-8-bn/lesson-1-8-bn.srt) (also burned in) | [CREDITS.md](lesson-1-8-bn/CREDITS.md) |
 | 2.1 Understanding Marketing Strategy and Business Fundamentals (25:28, 1080p) | [dm-masterclass-lesson-2-1.mp4](lesson-2-1/dm-masterclass-lesson-2-1.mp4) | [lesson-2-1.srt](lesson-2-1/lesson-2-1.srt) (also burned in) | [CREDITS.md](lesson-2-1/CREDITS.md) |
 | 2.2 Market Research, Competitor Analysis and Customer Insights (30:16, 1080p) | [dm-masterclass-lesson-2-2.mp4](lesson-2-2/dm-masterclass-lesson-2-2.mp4) | [lesson-2-2.srt](lesson-2-2/lesson-2-2.srt) (also burned in) | [CREDITS.md](lesson-2-2/CREDITS.md) |
+| 2.3 Marketing Goals, KPIs and SMART Objectives (32:27, 1080p) | [dm-masterclass-lesson-2-3.mp4](lesson-2-3/dm-masterclass-lesson-2-3.mp4) | [lesson-2-3.srt](lesson-2-3/lesson-2-3.srt) (also burned in) | [CREDITS.md](lesson-2-3/CREDITS.md) |
 
 The videos are in git only so that they have a public link while the server is offline. GitHub refuses files over 100 MB and every video stays in the history, so once the server is running, upload lessons through the admin panel (server storage) instead.
 
