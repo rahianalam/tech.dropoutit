@@ -152,6 +152,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to build a KPI dashboard that ends with an action', 'কাজের সিদ্ধান্ত দেয় এমন KPI ড্যাশবোর্ড কীভাবে বানাবেন'),
     ],
   ),
+  (
+    title: 'Lesson 2.4: Developing a Complete Digital Marketing Strategy',
+    url: '$_repo/5e76e11c5b2c12d60c12863f903cc72b04d8a402/content/dm-masterclass/lesson-2-4/dm-masterclass-lesson-2-4.mp4',
+    minutes: 37,
+    points: [
+      ('What a digital marketing strategy is, and how it differs from single activities', 'ডিজিটাল মার্কেটিং স্ট্র্যাটেজি কী, আর আলাদা আলাদা কাজের সঙ্গে এর পার্থক্য কোথায়'),
+      ('A nine-step framework, from understanding the business to the action plan', 'ব্যবসা বোঝা থেকে কাজের পরিকল্পনা পর্যন্ত নয় ধাপের কাঠামো'),
+      ('How to choose channels, plan the funnel, split a budget and pick KPIs', 'চ্যানেল বাছাই, ফানেল সাজানো, বাজেট ভাগ ও KPI ঠিক করার উপায়'),
+      ('How to build a 90-day action plan, with a full example strategy', 'পুরো একটি উদাহরণসহ ৯০ দিনের কাজের পরিকল্পনা কীভাবে বানাবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

@@ -23,6 +23,7 @@ const LESSON_1_8 = '36fa849ea2a0b7b2a9984b7029d19a74d3aa6bec';
 const LESSON_2_1 = 'cf61c5fda4a3559fb704882e6eac69b828a1d21a';
 const LESSON_2_2 = 'fd6a5553cb3971f5e200e92dc047d5ce7291e439';
 const LESSON_2_3 = '2a21c41a5bab759848b03190482d9825718dae28';
+const LESSON_2_4 = '5e76e11c5b2c12d60c12863f903cc72b04d8a402';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -117,6 +118,13 @@ const modules = [
         durationSec: 1947,
         content:
           'Business goals and marketing goals, SMART objectives, ten important KPIs with formulas, vanity and meaningful metrics, KPIs by channel, a KPI dashboard in a spreadsheet, and the fictional TechZone case study. Assignment: build a marketing goals and KPI framework.',
+      },
+      {
+        title: 'Lesson 2.4: Developing a Complete Digital Marketing Strategy',
+        mediaKey: file(LESSON_2_4, 'lesson-2-4/dm-masterclass-lesson-2-4.mp4'),
+        durationSec: 2243,
+        content:
+          'What a digital marketing strategy is and a nine-step framework to build one: business understanding, research, audience and personas, SMART objectives, channels, the integrated funnel, budget, KPIs with tracking, and a 90-day action plan, with the fictional Online Learning Hub case study. Assignment: create a complete digital marketing strategy.',
       },
     ],
   },
