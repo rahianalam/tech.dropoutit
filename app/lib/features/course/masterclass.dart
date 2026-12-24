@@ -119,6 +119,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to build a funnel plan with KPIs', 'KPI-সহ ফানেল প্ল্যান কীভাবে বানাবেন'),
     ],
   ),
+  (
+    title: 'Lesson 2.1: Understanding Marketing Strategy and Business Fundamentals',
+    url: '$_repo/cf61c5fda4a3559fb704882e6eac69b828a1d21a/content/dm-masterclass/lesson-2-1/dm-masterclass-lesson-2-1.mp4',
+    minutes: 25,
+    points: [
+      ('How a business creates value and earns money', 'একটি ব্যবসা কীভাবে মূল্য তৈরি করে ও আয় করে'),
+      ('How to set clear, measurable objectives', 'পরিষ্কার, মাপা যায় এমন লক্ষ্য কীভাবে ঠিক করবেন'),
+      ('Target audience, value proposition, business models and SWOT', 'Target Audience, Value Proposition, Business Model ও SWOT'),
+      ('How to write a complete strategy document', 'পুরো একটি কৌশলের ডকুমেন্ট কীভাবে লিখবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
@@ -230,8 +241,11 @@ class _MasterclassScreenState extends State<MasterclassScreen> {
     );
   }
 
-  String _length(MasterclassLesson l, {bool subtitles = false}) => t(
-        '${l.minutes} min${subtitles ? ' · English, with subtitles' : ''}',
-        '${_bn(l.minutes)} মিনিট${subtitles ? ' · ইংরেজি, সাবটাইটেলসহ' : ''}',
-      );
+  String _length(MasterclassLesson l, {bool subtitles = false}) {
+    final bangla = l.title.contains('(বাংলা)');
+    return t(
+      '${l.minutes} min${subtitles ? ' · ${bangla ? 'Bangla' : 'English'}, with subtitles' : ''}',
+      '${_bn(l.minutes)} মিনিট${subtitles ? ' · ${bangla ? 'বাংলা' : 'ইংরেজি'}, সাবটাইটেলসহ' : ''}',
+    );
+  }
 }
