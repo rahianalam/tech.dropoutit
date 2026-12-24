@@ -21,6 +21,7 @@ const LESSON_1_6 = 'de580fa34068adf5b6f5f8f105893587e4fb56a4';
 const LESSON_1_7 = '466ace0ffe19607bc27cd4395966e5affcd2dd51';
 const LESSON_1_8 = '36fa849ea2a0b7b2a9984b7029d19a74d3aa6bec';
 const LESSON_2_1 = 'cf61c5fda4a3559fb704882e6eac69b828a1d21a';
+const LESSON_2_2 = 'fd6a5553cb3971f5e200e92dc047d5ce7291e439';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -101,6 +102,13 @@ const modules = [
         durationSec: 1528,
         content:
           'How a business works and earns, what a marketing strategy is, measurable objectives, target audiences and personas, the Unique Value Proposition, business models, SWOT analysis, and a full strategy document built on screen. Assignment: create a basic business marketing strategy.',
+      },
+      {
+        title: 'Lesson 2.2: Market Research, Competitor Analysis and Customer Insights',
+        mediaKey: file(LESSON_2_2, 'lesson-2-2/dm-masterclass-lesson-2-2.mp4'),
+        durationSec: 1816,
+        content:
+          'Primary and secondary research, target market segmentation, direct and indirect competitors, practical research tools and their limits, customer insights and pain points, personas, market gaps, and a full research case study. Assignment: conduct a market and competitor analysis.',
       },
     ],
   },

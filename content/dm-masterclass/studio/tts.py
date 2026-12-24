@@ -12,7 +12,7 @@ def init():
 from lesson import spoken as fix
 OV={'tɹˌatəɹˈiːə ɛsˈɛmpɪˌQ':'tɹˌatəɹˈiːə ɛzˈɛmpiːˌQ'}
 # words the pronunciation dictionary does not know
-SAY={'SWOT':'[SWOT](/swˈɒt/)','TOFU':'[TOFU](/tˈQfˌuː/)','MOFU':'[MOFU](/mˈQfˌuː/)','BOFU':'[BOFU](/bˈQfˌuː/)','TechZone':'Tech Zone','Retargeting':'[Retargeting](/ɹˌiːtˈɑːɡɪtɪŋ/)','KPIs':'[KPIs](/kˌApˌiːˈIz/)','KPI':'[KPI](/kˌApˌiːˈI/)'}
+SAY={'Semrush':'[Semrush](/sˈɛmɹʌʃ/)','Ahrefs':'[Ahrefs](/ˈAʧɹˌɛfs/)','Similarweb':'[Similarweb](/sˈɪmɪləwˌɛb/)','SWOT':'[SWOT](/swˈɒt/)','TOFU':'[TOFU](/tˈQfˌuː/)','MOFU':'[MOFU](/mˈQfˌuː/)','BOFU':'[BOFU](/bˈQfˌuː/)','TechZone':'Tech Zone','Retargeting':'[Retargeting](/ɹˌiːtˈɑːɡɪtɪŋ/)','KPIs':'[KPIs](/kˌApˌiːˈIz/)','KPI':'[KPI](/kˌApˌiːˈI/)'}
 def ph(t):
     t=fix(t)
     for a,b in SAY.items(): t=re.sub(r'\b'+a+r'\b',b,t)
