@@ -1,0 +1,1847 @@
+1
+00:00:01,600 --> 00:00:05,871
+Imagine a business owner, in
+front of a marketing dashboard.
+
+2
+00:00:05,871 --> 00:00:11,817
+Website traffic is rising, week after
+week. But sales are not increasing at all.
+
+3
+00:00:12,717 --> 00:00:17,094
+The owner turns to the marketing
+team, and asks one question.
+
+4
+00:00:17,094 --> 00:00:22,080
+How much value is all this marketing
+activity actually generating?
+
+5
+00:00:23,948 --> 00:00:28,950
+Nobody in the room has an answer.
+The team can show hundreds of posts,
+
+6
+00:00:28,950 --> 00:00:33,274
+thousands of visitors and a
+long report with many charts.
+
+7
+00:00:34,174 --> 00:00:37,679
+But nobody can say whether
+the work was successful,
+
+8
+00:00:37,679 --> 00:00:40,747
+because nobody agreed what success means.
+
+9
+00:00:43,765 --> 00:00:48,352
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+10
+00:00:54,569 --> 00:01:01,561
+This is Module 2, Lesson 2.3. Marketing
+goals, KPIs and SMART objectives.
+
+11
+00:01:06,028 --> 00:01:10,328
+Many businesses invest in
+marketing without clearly defining
+
+12
+00:01:10,328 --> 00:01:14,341
+what they want to achieve.
+They publish, they advertise,
+
+13
+00:01:14,341 --> 00:01:18,819
+they send emails. But activity
+is not the same as progress.
+
+14
+00:01:19,719 --> 00:01:23,255
+Without a goal, you can't say
+whether a campaign worked.
+
+15
+00:01:23,255 --> 00:01:25,653
+You can only say that it happened.
+
+16
+00:01:27,520 --> 00:01:31,942
+In this lesson, we'll connect
+marketing goals to business goals.
+
+17
+00:01:31,942 --> 00:01:35,950
+We'll write SMART objectives.
+We'll choose the right KPIs,
+
+18
+00:01:35,950 --> 00:01:41,936
+and calculate them step by step. And we'll
+build a KPI dashboard, in a spreadsheet.
+
+19
+00:01:47,403 --> 00:01:52,075
+Let's start with two kinds of goals.
+Business goals, and marketing goals.
+
+20
+00:01:52,075 --> 00:01:55,140
+They're connected, but they're not the same.
+
+21
+00:01:57,008 --> 00:02:01,541
+Business goals describe what the
+whole company wants to achieve.
+
+22
+00:02:01,541 --> 00:02:03,420
+Here are five examples.
+
+23
+00:02:04,320 --> 00:02:09,116
+Increase annual revenue. Enter new
+markets. Improve profitability.
+
+24
+00:02:09,116 --> 00:02:13,185
+Acquire more customers. And
+increase customer retention,
+
+25
+00:02:13,185 --> 00:02:16,778
+which means that more customers stay with you.
+
+26
+00:02:18,645 --> 00:02:24,051
+Marketing goals describe how marketing
+will contribute to those results.
+
+27
+00:02:24,051 --> 00:02:25,953
+Here are six examples.
+
+28
+00:02:26,853 --> 00:02:28,761
+Generate qualified leads.
+
+29
+00:02:28,761 --> 00:02:33,513
+Increase relevant website
+traffic. Improve brand awareness.
+
+30
+00:02:34,413 --> 00:02:38,371
+Increase product enquiries.
+Improve conversion rates.
+
+31
+00:02:38,371 --> 00:02:40,935
+And encourage repeat purchases.
+
+32
+00:02:42,803 --> 00:02:48,023
+Let's connect the two, with an
+example. Imagine an ecommerce business.
+
+33
+00:02:48,923 --> 00:02:52,217
+The business goal is to
+increase online revenue.
+
+34
+00:02:52,217 --> 00:02:57,088
+So one marketing goal could be to
+improve the purchase conversion rate.
+
+35
+00:02:57,088 --> 00:03:01,044
+Another could be to increase
+relevant website traffic.
+
+36
+00:03:01,944 --> 00:03:06,961
+Both of them can lead to more revenue.
+But look at the word: relevant.
+
+37
+00:03:08,828 --> 00:03:13,365
+Let's compare two months, with
+illustrative numbers. In month one,
+
+38
+00:03:13,365 --> 00:03:17,558
+the store has ten thousand
+visits, and two hundred purchases.
+
+39
+00:03:17,558 --> 00:03:23,169
+In month two, it has fifteen thousand
+visits, and still two hundred purchases.
+
+40
+00:03:24,069 --> 00:03:29,248
+Traffic went up by fifty percent.
+The business sold exactly the same.
+
+41
+00:03:30,148 --> 00:03:34,213
+More traffic is not automatically
+a successful outcome.
+
+42
+00:03:34,213 --> 00:03:38,528
+The traffic must support a
+relevant business objective.
+
+43
+00:03:40,395 --> 00:03:45,655
+So we always work through one chain.
+The business goal. The marketing goal.
+
+44
+00:03:45,655 --> 00:03:51,446
+The campaign objective. The marketing
+activities. And finally, the measurement.
+
+45
+00:03:52,346 --> 00:03:56,018
+Then we use the measurement
+to check the first box again.
+
+46
+00:03:56,018 --> 00:03:58,201
+Did we move the business goal?
+
+47
+00:04:00,068 --> 00:04:05,670
+Let's fill in the chain for our store. The
+business goal: increase online revenue.
+
+48
+00:04:05,670 --> 00:04:09,564
+The marketing goal: improve
+the purchase conversion rate.
+
+49
+00:04:09,564 --> 00:04:14,937
+The campaign objective: bring back
+people who left a product in the basket.
+
+50
+00:04:15,837 --> 00:04:20,143
+The activities: a reminder email,
+and a simpler checkout page.
+
+51
+00:04:20,143 --> 00:04:26,226
+The measurement: the number of completed
+purchases, compared with the period before.
+
+52
+00:04:27,126 --> 00:04:31,850
+If an activity doesn't fit into
+this chain, ask why you're doing it.
+
+53
+00:04:37,318 --> 00:04:41,623
+Now let's turn a goal into an
+objective that you can manage.
+
+54
+00:04:41,623 --> 00:04:44,384
+A useful framework is called SMART.
+
+55
+00:04:45,284 --> 00:04:48,472
+Specific. Measurable. Achievable. Relevant.
+
+56
+00:04:48,472 --> 00:04:52,651
+And time-bound. Let's look
+at the letters one by one.
+
+57
+00:04:54,519 --> 00:05:00,443
+S is for specific. The objective should
+clearly explain what needs to improve.
+
+58
+00:05:01,343 --> 00:05:07,534
+Improve our marketing is not specific.
+Increase organic website sessions is specific.
+
+59
+00:05:07,534 --> 00:05:11,572
+Now everybody knows which
+number, and which channel.
+
+60
+00:05:13,439 --> 00:05:19,300
+M is for measurable. You should be able
+to track progress using reliable data.
+
+61
+00:05:20,200 --> 00:05:23,723
+So ask two questions. Where
+will this number come from?
+
+62
+00:05:23,723 --> 00:05:28,842
+And do we know the number today? That
+starting point is called the baseline.
+
+63
+00:05:30,709 --> 00:05:34,312
+A is for achievable. The
+target should be realistic,
+
+64
+00:05:34,312 --> 00:05:36,918
+based on your available resources.
+
+65
+00:05:37,818 --> 00:05:42,469
+Look at the time, the budget and
+the people that you really have.
+
+66
+00:05:42,469 --> 00:05:46,869
+A target that nobody believes
+in doesn't motivate anybody.
+
+67
+00:05:48,736 --> 00:05:54,395
+R is for relevant. The objective should
+support a genuine business priority.
+
+68
+00:05:55,295 --> 00:06:00,982
+A simple test is to ask: if we reach this
+target, what gets better for the business?
+
+69
+00:06:00,982 --> 00:06:04,820
+If there's no clear answer,
+choose another objective.
+
+70
+00:06:06,687 --> 00:06:08,100
+T is for time-bound.
+
+71
+00:06:08,100 --> 00:06:12,872
+The objective should have a clear
+deadline or evaluation period.
+
+72
+00:06:13,772 --> 00:06:17,081
+And always name the period
+that you compare with.
+
+73
+00:06:17,081 --> 00:06:21,674
+Three months against the previous
+three months is a fair comparison.
+
+74
+00:06:21,674 --> 00:06:26,787
+But remember the season. For many
+shops, December is not a normal month.
+
+75
+00:06:28,655 --> 00:06:34,863
+Let's see SMART in action. Here is a weak
+objective. We want more website traffic.
+
+76
+00:06:35,763 --> 00:06:38,621
+How much more? From which channel? By when?
+
+77
+00:06:38,621 --> 00:06:42,060
+Compared with what? The
+sentence doesn't answer.
+
+78
+00:06:43,928 --> 00:06:49,103
+Here is a stronger one. Increase organic
+website sessions by twenty percent,
+
+79
+00:06:49,103 --> 00:06:54,393
+over the next three months, compared
+with the previous three-month period.
+
+80
+00:06:55,293 --> 00:06:59,849
+What should improve? Organic
+sessions. By how much? Twenty percent.
+
+81
+00:06:59,849 --> 00:07:05,268
+By when? In three months. And compared
+with what? The previous three months.
+
+82
+00:07:07,135 --> 00:07:12,073
+Let's put numbers on it. Suppose that
+the store had ten thousand organic
+
+83
+00:07:12,073 --> 00:07:15,846
+sessions in the last three
+months. That's the baseline.
+
+84
+00:07:15,846 --> 00:07:19,069
+Twenty percent of ten
+thousand is two thousand.
+
+85
+00:07:19,069 --> 00:07:22,200
+So the target is twelve thousand sessions.
+
+86
+00:07:23,100 --> 00:07:27,862
+Halfway through, after six weeks,
+you can already check the direction.
+
+87
+00:07:27,862 --> 00:07:30,085
+Are we close to six thousand?
+
+88
+00:07:31,952 --> 00:07:34,414
+But why twenty percent, and not fifty?
+
+89
+00:07:34,414 --> 00:07:39,523
+A target should not be a random number.
+It should be based on three things.
+
+90
+00:07:40,423 --> 00:07:45,654
+Historical performance. How fast did
+we grow before? Available resources.
+
+91
+00:07:45,654 --> 00:07:50,671
+How many good pages can we really
+produce? And realistic expectations.
+
+92
+00:07:50,671 --> 00:07:55,149
+Is there enough demand, and
+how strong are the competitors?
+
+93
+00:07:56,049 --> 00:08:01,686
+If you have no history yet, measure for
+one month first. Then set the target.
+
+94
+00:08:03,554 --> 00:08:06,383
+Let's practise with two more goals.
+
+95
+00:08:07,283 --> 00:08:11,013
+Get more customers is weak.
+Here's a better version.
+
+96
+00:08:11,013 --> 00:08:15,173
+Win forty new customers from
+Google Ads within two months,
+
+97
+00:08:15,173 --> 00:08:18,866
+at an acquisition cost
+of thirty pounds or less.
+
+98
+00:08:19,766 --> 00:08:25,249
+Improve our emails is weak, too. Try this.
+Increase repeat purchases from email,
+
+99
+00:08:25,249 --> 00:08:30,091
+from sixty to seventy-five a month,
+by the end of the next quarter.
+
+100
+00:08:30,991 --> 00:08:36,296
+Pause the video, and write one SMART
+objective for a business that you know.
+
+101
+00:08:38,163 --> 00:08:42,148
+Before we continue, let's
+look at three common mistakes.
+
+102
+00:08:43,048 --> 00:08:46,847
+The first one is to write
+an activity as an objective.
+
+103
+00:08:46,847 --> 00:08:52,725
+Publish twenty posts is a task. The
+objective is what those posts should change.
+
+104
+00:08:53,625 --> 00:08:56,564
+The second one is a target without a baseline.
+
+105
+00:08:56,564 --> 00:09:00,902
+If you don't know where you start,
+twenty percent means nothing.
+
+106
+00:09:01,802 --> 00:09:05,810
+And the third one is too many
+objectives at the same time.
+
+107
+00:09:05,810 --> 00:09:09,515
+A small team can follow
+two or three of them well.
+
+108
+00:09:14,982 --> 00:09:19,731
+Once we've defined our objectives,
+we need a way to measure them.
+
+109
+00:09:19,731 --> 00:09:22,977
+KPI stands for Key Performance Indicator.
+
+110
+00:09:23,877 --> 00:09:26,048
+A KPI is a measurable value,
+
+111
+00:09:26,048 --> 00:09:31,494
+that helps you to evaluate progress
+towards an important objective.
+
+112
+00:09:33,362 --> 00:09:38,944
+Suppose that your marketing objective
+is to generate more qualified leads.
+
+113
+00:09:38,944 --> 00:09:42,362
+Possible KPIs could include three numbers.
+
+114
+00:09:43,262 --> 00:09:46,512
+The number of qualified
+leads. The cost per lead.
+
+115
+00:09:46,512 --> 00:09:51,936
+And the lead conversion rate, which tells
+you how many leads become customers.
+
+116
+00:09:52,836 --> 00:09:58,387
+Together, they answer three questions.
+How many? How expensive? And how good?
+
+117
+00:10:00,254 --> 00:10:06,017
+Now suppose that you manage an ecommerce
+store. Your KPIs will look different.
+
+118
+00:10:06,917 --> 00:10:10,600
+Completed purchases.
+Revenue. The conversion rate.
+
+119
+00:10:10,600 --> 00:10:13,354
+And the customer acquisition cost.
+
+120
+00:10:15,222 --> 00:10:20,717
+But not every metric is a KPI. A metric
+is any number that you can measure.
+
+121
+00:10:20,717 --> 00:10:25,803
+A KPI is an important measurement,
+that is linked to an objective.
+
+122
+00:10:26,703 --> 00:10:32,797
+Every KPI is a metric. But only
+a few metrics deserve to be KPIs.
+
+123
+00:10:34,665 --> 00:10:39,298
+The same number can even change
+its role. Take video views.
+
+124
+00:10:40,198 --> 00:10:46,137
+If the objective is brand awareness, views
+from the right audience can be a KPI.
+
+125
+00:10:46,137 --> 00:10:52,401
+If the objective is online sales, the same
+views are only supporting information.
+
+126
+00:10:53,301 --> 00:10:57,464
+So the objective comes first,
+and the KPI comes second.
+
+127
+00:10:57,464 --> 00:11:01,324
+Three to five KPIs are
+usually enough for one plan.
+
+128
+00:11:01,324 --> 00:11:04,375
+If everything is key, nothing is key.
+
+129
+00:11:06,242 --> 00:11:11,978
+There's another useful difference. Some
+KPIs move early, and others move late.
+
+130
+00:11:12,878 --> 00:11:17,060
+Leading indicators move early.
+For example, organic clicks,
+
+131
+00:11:17,060 --> 00:11:20,037
+enquiries or products added to the basket.
+
+132
+00:11:20,037 --> 00:11:23,902
+They warn you while you
+can still change something.
+
+133
+00:11:24,802 --> 00:11:28,736
+Lagging indicators move
+late. For example, revenue,
+
+134
+00:11:28,736 --> 00:11:34,386
+customer acquisition cost or retention.
+They confirm the final result.
+
+135
+00:11:35,286 --> 00:11:38,678
+A good plan needs both. If
+you only look at revenue,
+
+136
+00:11:38,678 --> 00:11:42,908
+you'll discover the problem when
+the quarter is already over.
+
+137
+00:11:48,376 --> 00:11:52,843
+Let's look at ten important digital
+marketing KPIs. For each one,
+
+138
+00:11:52,843 --> 00:11:56,004
+you'll see what it means, how to calculate it,
+
+139
+00:11:56,004 --> 00:11:59,621
+and an example. All the
+numbers are illustrative.
+
+140
+00:12:00,521 --> 00:12:06,284
+And one warning before we start. Platforms
+may define their metrics differently.
+
+141
+00:12:06,284 --> 00:12:10,784
+So always read the definition
+inside the tool that you use.
+
+142
+00:12:12,652 --> 00:12:17,769
+Number one. Website traffic. It tells
+you how many people visit your website,
+
+143
+00:12:17,769 --> 00:12:21,540
+and how often. But there
+are three different numbers.
+
+144
+00:12:22,440 --> 00:12:25,662
+Users are the people. Sessions are the visits.
+
+145
+00:12:25,662 --> 00:12:28,713
+Page views are the pages that they open.
+
+146
+00:12:29,613 --> 00:12:33,821
+For example, one person visits
+your website in the morning,
+
+147
+00:12:33,821 --> 00:12:38,029
+and again in the evening. Each
+time, she opens three pages.
+
+148
+00:12:38,029 --> 00:12:41,773
+That's one user, two
+sessions and six page views.
+
+149
+00:12:43,641 --> 00:12:48,772
+Number two. Conversion rate. It shows
+how many visits lead to the action
+
+150
+00:12:48,772 --> 00:12:51,195
+that you want, such as a purchase.
+
+151
+00:12:51,195 --> 00:12:56,469
+Divide the conversions by the total
+number of eligible visits or sessions,
+
+152
+00:12:56,469 --> 00:12:58,715
+and multiply by one hundred.
+
+153
+00:12:59,615 --> 00:13:03,951
+For example, a thousand sessions
+generate fifty purchases.
+
+154
+00:13:03,951 --> 00:13:06,892
+The conversion rate is five percent.
+
+155
+00:13:07,792 --> 00:13:12,239
+But be careful with the denominator,
+the number at the bottom.
+
+156
+00:13:12,239 --> 00:13:15,753
+Some reports divide by
+sessions, others by users.
+
+157
+00:13:15,753 --> 00:13:18,801
+So always write down which one you use.
+
+158
+00:13:20,668 --> 00:13:23,259
+Number three. Cost per lead, or CPL.
+
+159
+00:13:23,259 --> 00:13:27,362
+It tells you how much you pay
+for one potential customer.
+
+160
+00:13:27,362 --> 00:13:31,066
+Divide the campaign cost
+by the number of leads.
+
+161
+00:13:31,966 --> 00:13:35,731
+For example, a campaign
+costs five hundred pounds,
+
+162
+00:13:35,731 --> 00:13:40,951
+and generates one hundred leads.
+The cost per lead is five pounds.
+
+163
+00:13:41,851 --> 00:13:46,834
+A cheap lead is not always a good
+lead. So check the quality, too.
+
+164
+00:13:48,702 --> 00:13:52,137
+Number four. Customer
+acquisition cost, or CAC.
+
+165
+00:13:52,137 --> 00:13:56,230
+It tells you how much you
+spend to win one new customer.
+
+166
+00:13:56,230 --> 00:14:02,619
+Divide the total relevant acquisition costs
+by the number of new customers acquired.
+
+167
+00:14:03,519 --> 00:14:06,516
+Total means more than adverts. For example:
+
+168
+00:14:06,516 --> 00:14:11,256
+three thousand pounds for advertising,
+fifteen hundred for marketing
+
+169
+00:14:11,256 --> 00:14:16,804
+and sales salaries, and five hundred
+for tools. That's five thousand pounds.
+
+170
+00:14:17,704 --> 00:14:21,746
+With one hundred new customers,
+the CAC is fifty pounds.
+
+171
+00:14:21,746 --> 00:14:25,572
+If you count only the adverts,
+you get thirty pounds,
+
+172
+00:14:25,572 --> 00:14:28,492
+and a picture that is too optimistic.
+
+173
+00:14:30,360 --> 00:14:33,348
+Number five. Return on ad spend, or ROAS.
+
+174
+00:14:33,348 --> 00:14:38,961
+It compares the revenue from advertising
+with the money that you spent on it.
+
+175
+00:14:38,961 --> 00:14:44,094
+Divide the attributed advertising
+revenue by the advertising spend.
+
+176
+00:14:44,994 --> 00:14:49,590
+For example, five hundred pounds
+of advertising generates two
+
+177
+00:14:49,590 --> 00:14:54,587
+thousand pounds of attributed
+revenue. The ROAS is four to one.
+
+178
+00:14:56,454 --> 00:15:01,447
+But ROAS is not the same as profit.
+It doesn't include product costs,
+
+179
+00:15:01,447 --> 00:15:05,315
+fulfilment, overheads and
+other business expenses.
+
+180
+00:15:06,215 --> 00:15:11,534
+In this example, all the costs together
+are two thousand and fifty pounds.
+
+181
+00:15:11,534 --> 00:15:16,383
+The ROAS is four to one, and the
+store still loses fifty pounds.
+
+182
+00:15:18,251 --> 00:15:21,086
+Number six. Click-through rate, or CTR.
+
+183
+00:15:21,086 --> 00:15:26,320
+It shows how often people click, after
+your advert or your link appears.
+
+184
+00:15:26,320 --> 00:15:31,367
+Divide the clicks by the impressions,
+and multiply by one hundred.
+
+185
+00:15:32,267 --> 00:15:35,789
+For example, ten thousand
+impressions and two hundred
+
+186
+00:15:35,789 --> 00:15:39,228
+clicks make a click-through
+rate of two percent.
+
+187
+00:15:41,095 --> 00:15:46,581
+Number seven. Cost per click, or CPC.
+It's the average price of one click.
+
+188
+00:15:46,581 --> 00:15:50,759
+Divide the advertising spend
+by the number of clicks.
+
+189
+00:15:51,659 --> 00:15:55,226
+If those two hundred clicks
+cost one hundred pounds,
+
+190
+00:15:55,226 --> 00:15:57,809
+the cost per click is fifty pence.
+
+191
+00:15:58,709 --> 00:16:02,044
+Remember, a click is not a customer yet.
+
+192
+00:16:03,912 --> 00:16:06,604
+Number eight. Customer retention rate.
+
+193
+00:16:06,604 --> 00:16:11,916
+It shows how many of your existing
+customers stay with you during a period.
+
+194
+00:16:11,916 --> 00:16:16,771
+Companies calculate it in different
+ways, so specify your method.
+
+195
+00:16:17,671 --> 00:16:22,102
+Here is a common one. Take the
+customers at the end of the period,
+
+196
+00:16:22,102 --> 00:16:26,649
+subtract the new ones, and divide
+by the customers at the start.
+
+197
+00:16:27,549 --> 00:16:30,796
+For example, you start
+with two hundred customers.
+
+198
+00:16:30,796 --> 00:16:35,212
+You finish with two hundred and
+thirty, and seventy of them are new.
+
+199
+00:16:35,212 --> 00:16:40,268
+So one hundred and sixty stayed, and
+the retention rate is eighty percent.
+
+200
+00:16:42,135 --> 00:16:48,117
+Number nine. Engagement rate. It shows how
+actively people respond to your content,
+
+201
+00:16:48,117 --> 00:16:53,988
+with likes, comments, shares or saves.
+But you must define what you divide by.
+
+202
+00:16:54,888 --> 00:16:58,564
+For example, a post gets
+three hundred interactions.
+
+203
+00:16:58,564 --> 00:17:02,806
+Divided by six thousand people
+reached, that's five percent.
+
+204
+00:17:02,806 --> 00:17:06,977
+Divided by ten thousand followers,
+it's only three percent.
+
+205
+00:17:06,977 --> 00:17:09,207
+Same post, different method.
+
+206
+00:17:11,074 --> 00:17:14,160
+And number ten. Organic search visibility.
+
+207
+00:17:14,160 --> 00:17:19,231
+It shows how easily people can find
+you in the unpaid search results.
+
+208
+00:17:19,231 --> 00:17:24,110
+There isn't one single formula.
+Instead, combine four measures.
+
+209
+00:17:25,010 --> 00:17:30,256
+Organic clicks. Impressions. Rankings,
+which means your average position.
+
+210
+00:17:30,256 --> 00:17:35,752
+And qualified organic sessions, the
+visits that really fit your business.
+
+211
+00:17:41,220 --> 00:17:45,840
+Some numbers look impressive, but they
+don't tell you much about the business.
+
+212
+00:17:45,840 --> 00:17:48,222
+They're often called vanity metrics.
+
+213
+00:17:49,122 --> 00:17:54,399
+Follower count. Likes. Impressions
+without context. And page views.
+
+214
+00:17:56,267 --> 00:18:01,170
+Let's compare two reports about the
+same campaign. The first one says:
+
+215
+00:18:01,170 --> 00:18:06,464
+fifty thousand impressions, and two
+thousand likes. It sounds wonderful.
+
+216
+00:18:07,364 --> 00:18:12,032
+The second one says: forty qualified
+leads, at twelve pounds each,
+
+217
+00:18:12,032 --> 00:18:15,003
+and eight new customers. It sounds modest.
+
+218
+00:18:15,003 --> 00:18:19,639
+But only the second report helps
+the owner to make a decision.
+
+219
+00:18:21,506 --> 00:18:25,762
+These metrics are not useless. But
+they should not automatically be
+
+220
+00:18:25,762 --> 00:18:30,525
+treated as evidence of business success.
+They're useful as an early signal,
+
+221
+00:18:30,525 --> 00:18:34,967
+and they become meaningful when
+they're connected to an objective.
+
+222
+00:18:36,835 --> 00:18:39,403
+Let's repair a vanity metric together.
+
+223
+00:18:39,403 --> 00:18:44,585
+Our post got fifty thousand impressions.
+That's a number without context.
+
+224
+00:18:45,485 --> 00:18:50,286
+Step one: add the audience. Were they
+the people that we want to reach?
+
+225
+00:18:50,286 --> 00:18:54,680
+Step two: add a comparison. Is
+that more or less than last month?
+
+226
+00:18:54,680 --> 00:18:57,094
+Step three: add the next action.
+
+227
+00:18:57,994 --> 00:19:02,642
+Now the sentence becomes useful.
+Sixty percent of the impressions were
+
+228
+00:19:02,642 --> 00:19:07,158
+in our target region, and searches
+for our brand name increased from
+
+229
+00:19:07,158 --> 00:19:12,737
+three hundred to three hundred and ninety.
+So we'll continue this series next month.
+
+230
+00:19:12,737 --> 00:19:16,506
+The numbers are illustrative,
+but the method is real.
+
+231
+00:19:18,374 --> 00:19:22,830
+So let's match the metric to the
+objective. For brand awareness,
+
+232
+00:19:22,830 --> 00:19:26,659
+look at reach, relevant
+impressions and brand searches.
+
+233
+00:19:26,659 --> 00:19:32,271
+For lead generation, look at qualified
+leads, cost per lead and lead quality.
+
+234
+00:19:33,171 --> 00:19:37,278
+For ecommerce, look at
+purchases, revenue, CAC and ROAS.
+
+235
+00:19:37,278 --> 00:19:41,093
+And for retention, look at
+the repeat purchase rate,
+
+236
+00:19:41,093 --> 00:19:46,184
+churn and customer retention. Churn
+means the customers who leave.
+
+237
+00:19:48,052 --> 00:19:51,613
+Here's a simple test for
+every number in your report.
+
+238
+00:19:51,613 --> 00:19:56,384
+Ask: so what? If this number goes
+up, will we do something differently?
+
+239
+00:19:56,384 --> 00:19:59,993
+If it goes down, will we
+do something differently?
+
+240
+00:20:00,893 --> 00:20:05,046
+If both answers are no, take
+it out of the main dashboard.
+
+241
+00:20:10,513 --> 00:20:14,241
+Every channel plays a different
+role in your strategy.
+
+242
+00:20:14,241 --> 00:20:19,600
+So its goals and its KPIs are different,
+too. Let's look at five channels.
+
+243
+00:20:21,468 --> 00:20:27,593
+SEO, or search engine optimisation. The
+goals are to increase qualified organic
+
+244
+00:20:27,593 --> 00:20:33,581
+traffic, to improve search visibility
+and to generate organic conversions.
+
+245
+00:20:34,481 --> 00:20:37,087
+Possible KPIs are organic clicks,
+
+246
+00:20:37,087 --> 00:20:41,363
+organic sessions, rankings
+and organic conversions.
+
+247
+00:20:42,263 --> 00:20:47,308
+SEO needs time. So measure it
+over months, and not over days.
+
+248
+00:20:49,176 --> 00:20:52,741
+Google Ads. The goals are
+to generate purchases,
+
+249
+00:20:52,741 --> 00:20:57,672
+to generate qualified leads and
+to improve campaign efficiency.
+
+250
+00:20:58,572 --> 00:21:02,768
+Possible KPIs are the click-through
+rate, the cost per click,
+
+251
+00:21:02,768 --> 00:21:06,321
+the conversion rate, the
+cost per lead and ROAS.
+
+252
+00:21:08,188 --> 00:21:10,966
+Meta Ads, on Facebook and Instagram.
+
+253
+00:21:10,966 --> 00:21:14,206
+The goals are to increase brand awareness,
+
+254
+00:21:14,206 --> 00:21:18,082
+to generate leads and to
+increase online sales.
+
+255
+00:21:18,982 --> 00:21:25,029
+Possible KPIs are reach, the cost per lead,
+the purchase conversion rate and ROAS.
+
+256
+00:21:25,029 --> 00:21:30,072
+For awareness, start with reach.
+For sales, start with purchases.
+
+257
+00:21:31,939 --> 00:21:36,329
+Social media marketing. The
+goals are to increase awareness,
+
+258
+00:21:36,329 --> 00:21:41,116
+to build community engagement
+and to generate website traffic.
+
+259
+00:21:42,016 --> 00:21:46,608
+Possible KPIs are reach, the
+engagement rate, referral traffic,
+
+260
+00:21:46,608 --> 00:21:51,961
+which means visits from social media
+to your website, and conversions.
+
+261
+00:21:53,828 --> 00:21:58,547
+And email marketing. The goals
+are to increase repeat purchases,
+
+262
+00:21:58,547 --> 00:22:03,074
+to improve customer retention
+and to generate conversions.
+
+263
+00:22:03,974 --> 00:22:07,823
+Possible KPIs are the click
+rate, the conversion rate,
+
+264
+00:22:07,823 --> 00:22:11,174
+revenue per recipient
+and the unsubscribe rate.
+
+265
+00:22:11,174 --> 00:22:16,521
+Be careful with the open rate. Some
+email apps load messages automatically,
+
+266
+00:22:16,521 --> 00:22:20,051
+so opens can look higher than they really are.
+
+267
+00:22:21,918 --> 00:22:25,289
+Be careful when you compare
+channels with each other.
+
+268
+00:22:25,289 --> 00:22:29,678
+A click-through rate in search
+divides the clicks by the impressions.
+
+269
+00:22:29,678 --> 00:22:33,621
+A click rate in email usually
+divides by the delivered emails.
+
+270
+00:22:33,621 --> 00:22:38,451
+The two percentages look similar, but
+they don't measure the same thing.
+
+271
+00:22:40,318 --> 00:22:44,146
+Channels also work together.
+Let's follow one customer.
+
+272
+00:22:44,146 --> 00:22:48,253
+She discovers a store in a
+social media post. A week later,
+
+273
+00:22:48,253 --> 00:22:53,932
+she finds it again in a search. And
+finally, she clicks on an email, and buys.
+
+274
+00:22:54,832 --> 00:22:59,621
+Which channel deserves the sale? The
+rule that shares the credit is called
+
+275
+00:22:59,621 --> 00:23:03,246
+attribution, and every platform
+may use a different one.
+
+276
+00:23:03,246 --> 00:23:07,259
+So don't simply add the sales
+from all the platforms together.
+
+277
+00:23:07,259 --> 00:23:11,207
+You could count the same purchase
+twice, or even three times.
+
+278
+00:23:11,207 --> 00:23:14,564
+Compare them with the
+real orders in your store.
+
+279
+00:23:16,432 --> 00:23:20,795
+Never select a KPI simply because
+it's available in a platform.
+
+280
+00:23:20,795 --> 00:23:25,643
+Start with the objective. Choose the
+question that you need to answer.
+
+281
+00:23:25,643 --> 00:23:29,149
+And only then, pick the
+metric that answers it.
+
+282
+00:23:34,616 --> 00:23:40,516
+Now it's time to work. Let's build a KPI
+dashboard for a fictional ecommerce store,
+
+283
+00:23:40,516 --> 00:23:43,539
+in a spreadsheet. We need nine columns.
+
+284
+00:23:44,439 --> 00:23:48,560
+The business objective. The
+marketing objective. The KPI.
+
+285
+00:23:48,560 --> 00:23:53,548
+The baseline, which is where we
+start. The target. The actual result.
+
+286
+00:23:53,548 --> 00:23:58,859
+The reporting period. The performance
+status. And the action required.
+
+287
+00:24:00,726 --> 00:24:05,112
+Now we add four KPIs, with
+their baselines and targets.
+
+288
+00:24:06,012 --> 00:24:11,490
+Organic sessions. The baseline is five
+thousand, and the target is six thousand.
+
+289
+00:24:11,490 --> 00:24:16,806
+The purchase conversion rate. From two
+percent, to two and a half percent.
+
+290
+00:24:17,706 --> 00:24:23,263
+Total online revenue. From twenty-four
+thousand, to twenty-eight thousand pounds.
+
+291
+00:24:23,263 --> 00:24:27,379
+And the customer acquisition
+cost. Today it's twenty pounds,
+
+292
+00:24:27,379 --> 00:24:31,197
+and we want eighteen or
+less. Here, lower is better.
+
+293
+00:24:33,064 --> 00:24:36,715
+Three months later, we
+enter the actual results.
+
+294
+00:24:37,615 --> 00:24:41,462
+Organic sessions: six thousand,
+one hundred and fifty.
+
+295
+00:24:41,462 --> 00:24:46,306
+The target is reached. The conversion
+rate: one point seven percent.
+
+296
+00:24:46,306 --> 00:24:50,331
+That's below the target,
+and even below the baseline.
+
+297
+00:24:51,231 --> 00:24:56,790
+Revenue: twenty-four thousand, four hundred
+and eighty pounds. Almost no change.
+
+298
+00:24:56,790 --> 00:25:01,974
+And the acquisition cost is twenty-one
+pounds, so it's above our limit.
+
+299
+00:25:03,842 --> 00:25:07,399
+Where do these results come
+from? Not from your memory.
+
+300
+00:25:07,399 --> 00:25:12,055
+Let the spreadsheet calculate them.
+Here is the raw data for the period:
+
+301
+00:25:12,055 --> 00:25:16,195
+twenty-four thousand sessions,
+four hundred and eight purchases,
+
+302
+00:25:16,195 --> 00:25:20,002
+the acquisition costs, and
+the number of new customers.
+
+303
+00:25:20,902 --> 00:25:25,655
+For the conversion rate, we divide
+the purchases by the sessions.
+
+304
+00:25:25,655 --> 00:25:28,800
+We type: equals, B three, divided by B two.
+
+305
+00:25:28,800 --> 00:25:32,267
+And the sheet shows one point seven percent.
+
+306
+00:25:33,167 --> 00:25:37,494
+For the CAC, we divide the
+costs by the new customers.
+
+307
+00:25:37,494 --> 00:25:43,113
+Equals, B four, divided by B five.
+The answer is twenty-one pounds.
+
+308
+00:25:44,013 --> 00:25:48,644
+If a number changes next month,
+the result changes automatically.
+
+309
+00:25:48,644 --> 00:25:52,029
+And everybody can see how it was calculated.
+
+310
+00:25:53,897 --> 00:25:59,504
+Now read the four lines together. Traffic
+increases, but conversions decline.
+
+311
+00:25:59,504 --> 00:26:03,541
+So the marketing team should
+investigate four areas.
+
+312
+00:26:04,441 --> 00:26:09,098
+Traffic quality. Did we attract the
+right people? The landing pages.
+
+313
+00:26:09,098 --> 00:26:13,344
+Do they keep the promise of the
+link? The product information.
+
+314
+00:26:13,344 --> 00:26:19,073
+Is anything missing? And the user experience.
+Is the checkout slow or confusing?
+
+315
+00:26:19,973 --> 00:26:23,434
+So the last column is the most important one.
+
+316
+00:26:23,434 --> 00:26:27,453
+A dashboard without an
+action is only decoration.
+
+317
+00:26:32,921 --> 00:26:37,766
+Let's bring everything together,
+with a case study. Imagine TechZone,
+
+318
+00:26:37,766 --> 00:26:43,915
+a fictional online electronics store. The
+business wants to increase online revenue.
+
+319
+00:26:45,782 --> 00:26:49,227
+The marketing team
+identifies three priorities.
+
+320
+00:26:49,227 --> 00:26:55,459
+Increase qualified website traffic. Improve
+the conversion rate of the product pages.
+
+321
+00:26:55,459 --> 00:26:58,494
+And acquire new customers efficiently.
+
+322
+00:27:00,362 --> 00:27:04,758
+For each priority, the team writes
+an objective. Objective one.
+
+323
+00:27:04,758 --> 00:27:08,596
+Increase qualified organic
+sessions by fifteen percent,
+
+324
+00:27:08,596 --> 00:27:14,010
+over the next three months, compared
+with the previous three-month period.
+
+325
+00:27:14,910 --> 00:27:17,687
+The baseline is eight thousand sessions.
+
+326
+00:27:17,687 --> 00:27:20,993
+So the target is nine thousand, two hundred.
+
+327
+00:27:22,860 --> 00:27:28,489
+Objective two. Improve the purchase
+conversion rate by one percentage point from
+
+328
+00:27:28,489 --> 00:27:34,157
+the baseline, within three months,
+subject to sufficient traffic and testing.
+
+329
+00:27:35,057 --> 00:27:40,459
+The baseline is two percent, so the
+target is three percent. Notice the words.
+
+330
+00:27:40,459 --> 00:27:45,446
+That is one percentage point, but
+it's fifty percent more purchases from
+
+331
+00:27:45,446 --> 00:27:51,030
+the same traffic. It's ambitious. So
+the team will test one change at a time.
+
+332
+00:27:52,897 --> 00:27:54,092
+Objective three.
+
+333
+00:27:54,092 --> 00:27:57,452
+Monitor the customer acquisition cost against
+
+334
+00:27:57,452 --> 00:28:00,764
+the company's allowable acquisition cost.
+
+335
+00:28:01,664 --> 00:28:06,559
+Suppose that a new customer brings
+forty-five pounds of gross profit,
+
+336
+00:28:06,559 --> 00:28:11,597
+on average. TechZone decides to spend
+a maximum of thirty pounds to win
+
+337
+00:28:11,597 --> 00:28:16,600
+that customer. The rest must cover
+the other costs, and the profit.
+
+338
+00:28:18,468 --> 00:28:22,564
+Then the team agrees on a
+reporting schedule. Every week,
+
+339
+00:28:22,564 --> 00:28:26,660
+a quick check for technical
+problems and unusual changes.
+
+340
+00:28:26,660 --> 00:28:30,469
+Every month, a full review
+of the KPIs, with actions.
+
+341
+00:28:30,469 --> 00:28:35,102
+And after three months, a
+decision: continue, change or stop.
+
+342
+00:28:36,970 --> 00:28:42,133
+Let's join the first monthly review.
+All the numbers are illustrative.
+
+343
+00:28:43,033 --> 00:28:47,645
+The store has two thousand, nine
+hundred qualified organic sessions.
+
+344
+00:28:47,645 --> 00:28:52,189
+For the target, it needs a little
+more than three thousand a month.
+
+345
+00:28:52,189 --> 00:28:56,936
+So it's slightly behind. The conversion
+rate is two point one percent.
+
+346
+00:28:56,936 --> 00:29:02,747
+It's moving, but slowly. And the CAC is
+twenty-nine pounds, just inside the limit.
+
+347
+00:29:03,647 --> 00:29:09,152
+So the team chooses two actions. Improve
+the three most visited buying guides,
+
+348
+00:29:09,152 --> 00:29:13,565
+and test clearer delivery
+information on the product pages.
+
+349
+00:29:14,465 --> 00:29:18,420
+Notice what they don't do. They
+don't change everything at once,
+
+350
+00:29:18,420 --> 00:29:21,328
+because then nobody would know what worked.
+
+351
+00:29:23,196 --> 00:29:28,677
+And here's the complete system. The
+business goal leads to SMART objectives.
+
+352
+00:29:28,677 --> 00:29:33,004
+The objectives lead to KPIs.
+The KPIs live in the dashboard.
+
+353
+00:29:33,004 --> 00:29:36,139
+And the dashboard leads to optimisation.
+
+354
+00:29:37,039 --> 00:29:40,560
+Then the circle starts
+again, with better knowledge.
+
+355
+00:29:46,028 --> 00:29:49,296
+Let's review the most important ideas.
+
+356
+00:29:50,187 --> 00:29:53,259
+Marketing goals must support business goals.
+
+357
+00:29:53,259 --> 00:29:58,776
+SMART objectives are specific, measurable,
+achievable, relevant and time-bound.
+
+358
+00:29:58,776 --> 00:30:03,355
+KPIs are the few measurements
+that are linked to an objective.
+
+359
+00:30:04,246 --> 00:30:08,313
+ROAS is not profit, and CAC
+includes more than adverts.
+
+360
+00:30:08,313 --> 00:30:11,965
+And every dashboard should end with an action.
+
+361
+00:30:13,819 --> 00:30:16,571
+Now it's your turn. In your assignment,
+
+362
+00:30:16,571 --> 00:30:21,761
+you'll build a marketing goals and
+KPI framework. Choose one business.
+
+363
+00:30:22,652 --> 00:30:28,186
+An ecommerce electronics store, a
+digital marketing agency, a restaurant,
+
+364
+00:30:28,186 --> 00:30:33,667
+an online education platform, a
+clothing brand or a software company.
+
+365
+00:30:35,521 --> 00:30:38,911
+Your framework should contain ten sections.
+
+366
+00:30:39,801 --> 00:30:45,664
+A business overview. Three business goals.
+Three corresponding marketing goals.
+
+367
+00:30:45,664 --> 00:30:49,773
+At least three SMART
+objectives. Five relevant KPIs.
+
+368
+00:30:50,663 --> 00:30:55,381
+Definitions and formulas, where
+they apply. Baseline measurements.
+
+369
+00:30:55,381 --> 00:31:00,243
+Proposed targets and a timeframe.
+A recommended reporting frequency.
+
+370
+00:31:00,243 --> 00:31:03,710
+And an action plan for improving performance.
+
+371
+00:31:05,563 --> 00:31:10,016
+Your main table could look like
+this one. Improve organic traffic:
+
+372
+00:31:10,016 --> 00:31:14,740
+from five thousand sessions to five
+thousand, seven hundred and fifty,
+
+373
+00:31:14,740 --> 00:31:19,598
+in three months. Improve conversions:
+from two percent to three percent,
+
+374
+00:31:19,598 --> 00:31:21,757
+in three months. Generate leads:
+
+375
+00:31:21,757 --> 00:31:25,853
+from eighty qualified leads
+to one hundred, in one month.
+
+376
+00:31:26,744 --> 00:31:29,879
+These numbers are fictional. Use your own,
+
+377
+00:31:29,879 --> 00:31:35,279
+and submit your work in Google
+Sheets, Excel, Google Docs or as a PDF
+
+378
+00:31:37,133 --> 00:31:39,085
+We'll look at six things.
+
+379
+00:31:39,976 --> 00:31:45,488
+Your understanding of business goals.
+The quality of your SMART objectives.
+
+380
+00:31:45,488 --> 00:31:50,192
+The relevance of the selected
+KPIs. The correct use of formulas.
+
+381
+00:31:50,192 --> 00:31:54,999
+Realistic targets. And a clear
+measurement and reporting plan.
+
+382
+00:31:56,852 --> 00:32:01,977
+In the next lesson, we'll bring together
+the market research, the audience,
+
+383
+00:32:01,977 --> 00:32:07,215
+the goals and the KPIs, to develop a
+complete digital marketing strategy.
+
+384
+00:32:09,069 --> 00:32:12,574
+Thank you for watching. I'll
+see you in the next lesson.
