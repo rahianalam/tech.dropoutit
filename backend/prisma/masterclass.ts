@@ -24,6 +24,7 @@ const LESSON_2_1 = 'cf61c5fda4a3559fb704882e6eac69b828a1d21a';
 const LESSON_2_2 = 'fd6a5553cb3971f5e200e92dc047d5ce7291e439';
 const LESSON_2_3 = '2a21c41a5bab759848b03190482d9825718dae28';
 const LESSON_2_4 = '5e76e11c5b2c12d60c12863f903cc72b04d8a402';
+const LESSON_2_5 = '4f00b7e6445375b26a486fcedf6d95bfd97f36db';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -125,6 +126,13 @@ const modules = [
         durationSec: 2243,
         content:
           'What a digital marketing strategy is and a nine-step framework to build one: business understanding, research, audience and personas, SMART objectives, channels, the integrated funnel, budget, KPIs with tracking, and a 90-day action plan, with the fictional Online Learning Hub case study. Assignment: create a complete digital marketing strategy.',
+      },
+      {
+        title: 'Lesson 2.5: Website Fundamentals – Building a High-Converting Website',
+        mediaKey: file(LESSON_2_5, 'lesson-2-5/dm-masterclass-lesson-2-5.mp4'),
+        durationSec: 2189,
+        content:
+          'What a website is and how it works: domain names, DNS and hosting, website types and structure, UX and UI, responsive and mobile-friendly design, speed and Core Web Vitals, landing pages, calls to action and content structure, with real browser recordings of fictional demonstration websites and a 12-step audit. Assignment: conduct a professional website audit.',
       },
     ],
   },
