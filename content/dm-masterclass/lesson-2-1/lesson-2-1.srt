@@ -1,0 +1,1439 @@
+1
+00:00:01,600 --> 00:00:06,869
+Imagine a business owner spending
+hundreds, or even thousands of pounds,
+
+2
+00:00:06,869 --> 00:00:11,480
+on digital advertising. The
+business receives website visitors,
+
+3
+00:00:11,480 --> 00:00:15,358
+social media engagement and
+thousands of impressions.
+
+4
+00:00:15,358 --> 00:00:19,121
+But despite all this
+activity, sales remain low.
+
+5
+00:00:20,989 --> 00:00:22,470
+What went wrong?
+
+6
+00:00:23,370 --> 00:00:26,743
+The problem may not be
+the advertising platform.
+
+7
+00:00:26,743 --> 00:00:30,718
+It may be the absence of a
+proper marketing strategy.
+
+8
+00:00:33,735 --> 00:00:39,093
+Welcome to Module 2 of the Professional
+Digital Marketing Masterclass.
+
+9
+00:00:45,310 --> 00:00:52,116
+This is Lesson 2.1. Understanding marketing
+strategy and business fundamentals.
+
+10
+00:00:56,583 --> 00:01:01,664
+Successful digital marketing is not
+simply about running advertisements,
+
+11
+00:01:01,664 --> 00:01:06,219
+publishing social media posts,
+or ranking websites on Google.
+
+12
+00:01:07,119 --> 00:01:10,178
+It starts with understanding the business.
+
+13
+00:01:12,046 --> 00:01:16,899
+Before choosing a marketing channel,
+a professional digital marketer
+
+14
+00:01:16,899 --> 00:01:21,681
+must understand the company's
+products and services, its customers,
+
+15
+00:01:21,681 --> 00:01:26,214
+its competitors, its objectives
+and its available resources.
+
+16
+00:01:28,081 --> 00:01:31,927
+In this lesson, we'll explore
+the fundamentals of business,
+
+17
+00:01:31,927 --> 00:01:37,197
+and learn how to build marketing strategies
+that support real business goals.
+
+18
+00:01:38,097 --> 00:01:43,353
+And at the end, we'll build a complete
+strategy document together, on screen.
+
+19
+00:01:48,820 --> 00:01:50,920
+Let's start with the basics.
+
+20
+00:01:51,820 --> 00:01:56,653
+A business is an organisation or
+activity that provides products
+
+21
+00:01:56,653 --> 00:02:01,812
+or services to customers, in
+exchange for value, usually revenue.
+
+22
+00:02:02,712 --> 00:02:06,254
+Every business operates
+with a particular purpose.
+
+23
+00:02:06,254 --> 00:02:11,708
+Some businesses sell physical products.
+Others provide professional services.
+
+24
+00:02:11,708 --> 00:02:16,138
+And some offer subscriptions,
+software or digital products.
+
+25
+00:02:18,006 --> 00:02:20,353
+Let's look at five examples.
+
+26
+00:02:21,253 --> 00:02:27,746
+An ecommerce company, selling electronics.
+A restaurant, selling food and beverages.
+
+27
+00:02:27,746 --> 00:02:33,175
+A digital marketing agency, providing
+SEO and advertising services.
+
+28
+00:02:34,075 --> 00:02:37,994
+A software company, selling
+subscription-based products.
+
+29
+00:02:37,994 --> 00:02:42,374
+And an online education platform,
+selling training courses.
+
+30
+00:02:44,241 --> 00:02:49,634
+Although these businesses operate differently,
+they all need the same four things.
+
+31
+00:02:50,534 --> 00:02:55,126
+Customers. A value proposition,
+which means a clear reason to buy.
+
+32
+00:02:55,126 --> 00:02:59,550
+A business model. And a sustainable
+way to generate revenue.
+
+33
+00:03:01,418 --> 00:03:05,346
+Let's make this real, with
+a small online bakery.
+
+34
+00:03:06,246 --> 00:03:10,745
+A customer pays twenty pounds for
+a cake. That money is revenue.
+
+35
+00:03:10,745 --> 00:03:15,033
+The ingredients, the box and
+the delivery cost twelve pounds.
+
+36
+00:03:15,033 --> 00:03:19,431
+So eight pounds are left, before
+rent, wages and marketing.
+
+37
+00:03:20,331 --> 00:03:25,910
+Now imagine that the bakery spends ten
+pounds on adverts to win that customer.
+
+38
+00:03:25,910 --> 00:03:30,451
+It loses money on this cake,
+unless the customer comes back.
+
+39
+00:03:31,351 --> 00:03:35,305
+That's why a marketer needs to
+know more than clicks and likes.
+
+40
+00:03:35,305 --> 00:03:38,693
+You need to know how the
+business earns its money.
+
+41
+00:03:40,560 --> 00:03:44,577
+So remember this simple
+formula. Product, plus customer,
+
+42
+00:03:44,577 --> 00:03:49,274
+plus value, plus revenue. These
+are the business fundamentals.
+
+43
+00:03:50,174 --> 00:03:51,677
+As a digital marketer,
+
+44
+00:03:51,677 --> 00:03:56,301
+understanding them helps you to
+make better marketing decisions.
+
+45
+00:04:01,769 --> 00:04:04,394
+So, what is a marketing strategy?
+
+46
+00:04:05,294 --> 00:04:10,450
+Marketing strategy is a structured
+approach that explains how a business
+
+47
+00:04:10,450 --> 00:04:15,641
+will attract, engage and retain
+customers, to achieve its objectives.
+
+48
+00:04:16,541 --> 00:04:20,544
+It provides direction for
+every marketing activity.
+
+49
+00:04:22,412 --> 00:04:24,881
+Think of it as a road map.
+
+50
+00:04:25,781 --> 00:04:30,033
+It begins with the business goal.
+Next comes the target audience.
+
+51
+00:04:30,033 --> 00:04:35,648
+Then positioning, which is the place that
+you want to have in the customer's mind.
+
+52
+00:04:36,548 --> 00:04:38,936
+After that, you choose the channels,
+
+53
+00:04:38,936 --> 00:04:43,232
+you plan the campaigns, and
+finally, you measure the results.
+
+54
+00:04:44,132 --> 00:04:48,418
+What you learn from measurement
+helps you to improve the next plan.
+
+55
+00:04:50,285 --> 00:04:54,650
+A marketing strategy answers
+six important questions.
+
+56
+00:04:55,550 --> 00:04:57,958
+What does the business want to achieve?
+
+57
+00:04:57,958 --> 00:05:02,344
+Who are its ideal customers? What
+problems does the business solve?
+
+58
+00:05:03,244 --> 00:05:05,885
+Why should customers choose this business?
+
+59
+00:05:05,885 --> 00:05:10,788
+Which marketing channels should be
+used? And how will success be measured?
+
+60
+00:05:12,655 --> 00:05:17,877
+For example, a restaurant may want
+to increase online food orders.
+
+61
+00:05:18,777 --> 00:05:23,148
+Its marketing strategy could
+include improving local SEO,
+
+62
+00:05:23,148 --> 00:05:26,139
+creating engaging social media content,
+
+63
+00:05:26,139 --> 00:05:29,667
+building an ordering page that is easy to use,
+
+64
+00:05:29,667 --> 00:05:33,138
+and running location-targeted advertising.
+
+65
+00:05:34,038 --> 00:05:39,276
+Notice that each activity supports
+one central business objective.
+
+66
+00:05:41,143 --> 00:05:47,127
+That is the difference between random
+marketing activities and strategic marketing.
+
+67
+00:05:48,027 --> 00:05:52,297
+Random marketing sounds like
+this. Let's post something today.
+
+68
+00:05:52,297 --> 00:05:56,197
+Everybody is on this platform,
+so let's go there too.
+
+69
+00:05:57,097 --> 00:05:59,746
+Strategic marketing sounds different.
+
+70
+00:05:59,746 --> 00:06:03,969
+Our customers search for lunch
+on Google at eleven o'clock,
+
+71
+00:06:03,969 --> 00:06:06,939
+so let's improve our local page first.
+
+72
+00:06:08,806 --> 00:06:13,466
+Two words are often confused
+here: strategy and tactics.
+
+73
+00:06:14,366 --> 00:06:17,452
+The strategy is the direction. For example:
+
+74
+00:06:17,452 --> 00:06:21,649
+become the first choice for
+office lunches in our area.
+
+75
+00:06:22,549 --> 00:06:26,482
+A tactic is one action that
+follows this direction.
+
+76
+00:06:26,482 --> 00:06:30,975
+For example: send a weekly
+menu email to local offices.
+
+77
+00:06:31,875 --> 00:06:35,854
+So when somebody gives you a
+long list of posts and adverts,
+
+78
+00:06:35,854 --> 00:06:39,221
+ask one question. Which
+goal does this support?
+
+79
+00:06:44,688 --> 00:06:50,448
+Before planning any campaign, you must
+understand what the business wants to achieve.
+
+80
+00:06:50,448 --> 00:06:53,069
+Common business objectives include:
+
+81
+00:06:53,969 --> 00:06:57,420
+Increasing revenue.
+Generating qualified leads.
+
+82
+00:06:57,420 --> 00:07:01,634
+Improving brand awareness.
+Increasing website traffic.
+
+83
+00:07:02,534 --> 00:07:06,473
+Acquiring new customers.
+Increasing repeat purchases.
+
+84
+00:07:06,473 --> 00:07:10,811
+Improving customer retention.
+And entering new markets.
+
+85
+00:07:12,678 --> 00:07:16,674
+However, objectives should
+be specific and measurable.
+
+86
+00:07:17,574 --> 00:07:24,165
+For example, increase sales is a general
+objective. How much? By when? Nobody knows.
+
+87
+00:07:25,065 --> 00:07:27,468
+A more useful objective might be:
+
+88
+00:07:27,468 --> 00:07:32,887
+increase monthly online orders by
+fifteen percent, within three months.
+
+89
+00:07:33,786 --> 00:07:37,148
+This gives the marketing
+team a clear direction,
+
+90
+00:07:37,148 --> 00:07:40,199
+and a timeframe for evaluating progress.
+
+91
+00:07:42,067 --> 00:07:45,352
+You may know this idea by the name SMART.
+
+92
+00:07:46,252 --> 00:07:50,183
+Specific. We know exactly what
+should change. Measurable.
+
+93
+00:07:50,183 --> 00:07:55,397
+We can count it. Achievable. It's
+possible with our budget and our team.
+
+94
+00:07:56,297 --> 00:08:01,579
+Relevant. It helps the business. And
+time-bound. There's a date on the calendar.
+
+95
+00:08:03,447 --> 00:08:06,624
+Let's put sample numbers on that objective.
+
+96
+00:08:06,624 --> 00:08:11,676
+Imagine that an online shop receives
+four hundred orders a month.
+
+97
+00:08:12,576 --> 00:08:15,740
+Fifteen percent of four hundred is sixty.
+
+98
+00:08:15,740 --> 00:08:20,235
+So the target is four hundred
+and sixty orders a month.
+
+99
+00:08:21,135 --> 00:08:24,485
+Now the team can check
+its progress every week.
+
+100
+00:08:24,485 --> 00:08:29,512
+But remember, this is an illustration,
+and not a guaranteed result.
+
+101
+00:08:31,379 --> 00:08:36,892
+Always remember: marketing objectives should
+support the wider business objectives.
+
+102
+00:08:36,892 --> 00:08:39,134
+Let me show you with a ladder.
+
+103
+00:08:40,034 --> 00:08:44,495
+At the top is the business
+objective: increase online revenue.
+
+104
+00:08:44,495 --> 00:08:47,085
+Below it is the marketing objective:
+
+105
+00:08:47,085 --> 00:08:50,683
+increase monthly online
+orders by fifteen percent.
+
+106
+00:08:50,683 --> 00:08:53,633
+And below that is the campaign objective:
+
+107
+00:08:53,633 --> 00:08:58,272
+bring more search visitors to
+the best-selling product pages.
+
+108
+00:08:59,172 --> 00:09:04,032
+When a manager asks why you're doing
+something, you can climb this ladder,
+
+109
+00:09:04,032 --> 00:09:07,828
+one step at a time, from the
+campaign to the business.
+
+110
+00:09:13,295 --> 00:09:17,226
+One of the most important
+responsibilities of a digital
+
+111
+00:09:17,226 --> 00:09:20,764
+marketer is understanding the target audience.
+
+112
+00:09:21,664 --> 00:09:25,043
+A target audience is the
+specific group of people
+
+113
+00:09:25,043 --> 00:09:29,499
+that a business wants to reach
+with its products or services.
+
+114
+00:09:30,399 --> 00:09:33,738
+It is not everybody. When
+you speak to everybody,
+
+115
+00:09:33,738 --> 00:09:37,397
+very few people feel that
+the message is for them.
+
+116
+00:09:39,264 --> 00:09:43,158
+So, what do you need to
+understand? There are eight areas.
+
+117
+00:09:44,058 --> 00:09:48,549
+Age range, and relevant
+demographics. Geographic location.
+
+118
+00:09:48,549 --> 00:09:52,672
+Interests and behaviours.
+Problems and challenges.
+
+119
+00:09:53,572 --> 00:09:56,564
+Purchasing motivations. Online habits.
+
+120
+00:09:56,564 --> 00:10:00,674
+Search intent. And budget
+and buying preferences.
+
+121
+00:10:02,541 --> 00:10:04,562
+Let's consider an example.
+
+122
+00:10:04,562 --> 00:10:10,485
+Imagine an online training platform
+that sells digital marketing courses.
+
+123
+00:10:11,385 --> 00:10:16,468
+Its target audience might include
+university students, recent graduates,
+
+124
+00:10:16,468 --> 00:10:22,224
+career changers, and professionals who
+want to improve their marketing skills.
+
+125
+00:10:24,091 --> 00:10:27,386
+Each audience group may have different needs.
+
+126
+00:10:28,286 --> 00:10:32,296
+Students may want practical
+skills, and affordable learning.
+
+127
+00:10:32,296 --> 00:10:37,358
+Professionals may prioritise advanced
+knowledge, and career development.
+
+128
+00:10:38,258 --> 00:10:43,652
+A successful marketer understands these
+differences, and adapts the messaging.
+
+129
+00:10:43,652 --> 00:10:48,838
+To a student, we could say: build your
+first portfolio, with real projects.
+
+130
+00:10:48,838 --> 00:10:54,136
+And to a professional: move from
+running campaigns to leading a strategy.
+
+131
+00:10:56,004 --> 00:11:01,084
+To make a group easier to imagine,
+marketers create a customer persona.
+
+132
+00:11:01,084 --> 00:11:05,770
+It's a short profile of a typical
+customer, based on research.
+
+133
+00:11:06,670 --> 00:11:11,551
+This is Maya. She's twenty-four, and
+she has just finished university.
+
+134
+00:11:11,551 --> 00:11:14,131
+Her goal is a first job in marketing.
+
+135
+00:11:14,131 --> 00:11:18,217
+Her problem is that every
+employer asks for experience.
+
+136
+00:11:19,117 --> 00:11:21,770
+She studies in the evening, on her phone,
+
+137
+00:11:21,770 --> 00:11:26,161
+and she compares courses for two
+or three weeks before she pays.
+
+138
+00:11:27,061 --> 00:11:30,542
+Now you know what to say,
+where to say it, and when.
+
+139
+00:11:32,409 --> 00:11:37,107
+Where do you find this information?
+One good place is the search page.
+
+140
+00:11:37,107 --> 00:11:41,134
+Let's look at it together. I
+type: digital marketing course.
+
+141
+00:11:41,134 --> 00:11:43,397
+And I look at the suggestions.
+
+142
+00:11:44,297 --> 00:11:48,406
+For beginners. That tells me about
+their level. With certificate.
+
+143
+00:11:48,406 --> 00:11:53,523
+They want proof for an employer. In the
+evening. They're busy during the day.
+
+144
+00:11:54,423 --> 00:11:59,019
+Every suggestion is a need,
+in the customer's own words.
+
+145
+00:12:00,886 --> 00:12:05,088
+Search is only one source. You
+should combine it with others.
+
+146
+00:12:05,988 --> 00:12:11,352
+Talk to real customers, and to the
+sales team. Read reviews and comments.
+
+147
+00:12:11,352 --> 00:12:15,423
+Study the website analytics.
+And run a short survey.
+
+148
+00:12:16,323 --> 00:12:19,681
+Collect only the information
+that you really need,
+
+149
+00:12:19,681 --> 00:12:24,968
+tell people how you'll use it, and
+respect the privacy laws in your market.
+
+150
+00:12:26,836 --> 00:12:29,982
+Let's connect everything in one line.
+
+151
+00:12:30,882 --> 00:12:36,146
+Start with the target audience. Find
+their problems. Understand their needs.
+
+152
+00:12:36,146 --> 00:12:41,244
+Discover their motivation. And only
+then, write the marketing message.
+
+153
+00:12:46,712 --> 00:12:51,347
+Look at these two shops. They sell
+similar products, on the same street.
+
+154
+00:12:51,347 --> 00:12:55,524
+Why should a customer choose
+one business instead of another?
+
+155
+00:12:56,424 --> 00:13:02,296
+This is where the Unique Value
+Proposition, or UVP, becomes important.
+
+156
+00:13:03,196 --> 00:13:08,241
+A UVP clearly communicates the
+specific value that a business offers,
+
+157
+00:13:08,241 --> 00:13:13,391
+and why it is different, or more
+relevant, to its target customers.
+
+158
+00:13:15,258 --> 00:13:19,419
+A strong value proposition
+should explain four things.
+
+159
+00:13:20,319 --> 00:13:23,531
+Who the business serves.
+What problem it solves.
+
+160
+00:13:23,531 --> 00:13:27,996
+What value it provides. And why
+its offer is worth considering.
+
+161
+00:13:29,863 --> 00:13:34,059
+For example, imagine two
+online learning platforms.
+
+162
+00:13:34,959 --> 00:13:39,768
+Platform A simply says: we
+offer digital marketing courses.
+
+163
+00:13:40,668 --> 00:13:44,691
+Platform B says: learn practical
+digital marketing skills,
+
+164
+00:13:44,691 --> 00:13:50,213
+through real-world projects, guided
+training and career-focused assignments.
+
+165
+00:13:51,113 --> 00:13:55,636
+The second message communicates a
+more specific value proposition.
+
+166
+00:13:55,636 --> 00:14:00,271
+After one sentence, you know what
+you'll do, and why it matters.
+
+167
+00:14:02,138 --> 00:14:06,323
+Now let's build one together,
+for a small online clothing shop.
+
+168
+00:14:06,323 --> 00:14:09,762
+It's a fictional business,
+called Second Sprout.
+
+169
+00:14:10,662 --> 00:14:14,154
+The customer: parents of
+young children. The problem:
+
+170
+00:14:14,154 --> 00:14:17,515
+children grow out of their
+clothes in a few months.
+
+171
+00:14:17,515 --> 00:14:21,404
+The solution: good second-hand
+clothes, checked and washed.
+
+172
+00:14:21,404 --> 00:14:26,399
+And the differentiation: the shop
+buys them back when they're too small.
+
+173
+00:14:27,299 --> 00:14:29,151
+Put the four parts together.
+
+174
+00:14:29,151 --> 00:14:34,694
+Checked, second-hand children's clothes,
+that we buy back when your child grows.
+
+175
+00:14:36,562 --> 00:14:39,327
+Remember, a UVP should be believable,
+
+176
+00:14:39,327 --> 00:14:43,090
+and supported by the
+actual product or service.
+
+177
+00:14:43,990 --> 00:14:47,553
+The best shop in the world!
+Nobody can check that.
+
+178
+00:14:47,553 --> 00:14:52,505
+Free returns, within thirty days.
+A customer can check that today.
+
+179
+00:14:53,405 --> 00:14:57,939
+So before you publish it, ask
+one question. Can we prove this?
+
+180
+00:15:03,406 --> 00:15:05,222
+Next, the business model.
+
+181
+00:15:05,222 --> 00:15:11,063
+A business model explains how a company
+creates, delivers and captures value.
+
+182
+00:15:11,963 --> 00:15:16,769
+As a digital marketer, you need to
+understand how the business makes money,
+
+183
+00:15:16,769 --> 00:15:21,697
+because different business models
+require different marketing strategies.
+
+184
+00:15:23,564 --> 00:15:26,087
+Let's look at five common models.
+
+185
+00:15:26,987 --> 00:15:33,165
+B2C, business to consumer. A company
+sells directly to individual customers.
+
+186
+00:15:33,165 --> 00:15:40,243
+B2B, business to business. A company sells
+products or services to other businesses.
+
+187
+00:15:41,143 --> 00:15:46,623
+The subscription model. Customers pay
+regularly to access a product or service.
+
+188
+00:15:46,623 --> 00:15:51,590
+The ecommerce model. Businesses
+sell products through online stores.
+
+189
+00:15:52,490 --> 00:15:58,255
+And the service-based model. Businesses
+generate revenue by providing services,
+
+190
+00:15:58,255 --> 00:16:02,373
+such as consulting, design,
+marketing or development.
+
+191
+00:16:04,241 --> 00:16:08,130
+One business can combine
+several of these models.
+
+192
+00:16:09,030 --> 00:16:13,736
+Second Sprout sells clothes to
+parents through an online store.
+
+193
+00:16:13,736 --> 00:16:18,816
+So it's B2C, and ecommerce. A company
+that sells accounting software
+
+194
+00:16:18,816 --> 00:16:23,922
+to small businesses, for a monthly
+fee, is B2B, and subscription.
+
+195
+00:16:25,790 --> 00:16:28,710
+The model changes the marketing.
+
+196
+00:16:29,610 --> 00:16:33,803
+A subscription software company
+may focus on free trials,
+
+197
+00:16:33,803 --> 00:16:36,892
+product demonstrations and lead nurturing,
+
+198
+00:16:36,892 --> 00:16:41,776
+which means staying in helpful
+contact until a person is ready.
+
+199
+00:16:42,676 --> 00:16:46,172
+An ecommerce store may focus on product pages,
+
+200
+00:16:46,172 --> 00:16:49,842
+shopping campaigns and checkout optimisation.
+
+201
+00:16:51,709 --> 00:16:54,857
+Here's one more difference,
+with sample prices.
+
+202
+00:16:54,857 --> 00:16:58,340
+A customer pays fifteen
+pounds a month for software.
+
+203
+00:16:58,340 --> 00:17:02,877
+If they stay for one year, that's
+one hundred and eighty pounds.
+
+204
+00:17:03,777 --> 00:17:07,559
+Another customer buys one
+coat, for forty-five pounds.
+
+205
+00:17:07,559 --> 00:17:11,311
+If they never return,
+that's the end of the story.
+
+206
+00:17:12,211 --> 00:17:16,228
+So a subscription business works
+hard to keep its customers,
+
+207
+00:17:16,228 --> 00:17:19,040
+and a store works hard to bring them back.
+
+208
+00:17:19,040 --> 00:17:24,177
+Understanding the revenue model helps
+you to select the right activities.
+
+209
+00:17:29,644 --> 00:17:35,134
+Before developing a marketing strategy,
+it is useful to analyse the current
+
+210
+00:17:35,134 --> 00:17:40,434
+position of the business. One widely
+used framework is SWOT analysis.
+
+211
+00:17:41,334 --> 00:17:46,061
+SWOT stands for strengths,
+weaknesses, opportunities and threats.
+
+212
+00:17:47,929 --> 00:17:51,530
+Strengths are internal
+advantages of the business.
+
+213
+00:17:51,530 --> 00:17:56,390
+Weaknesses are internal limitations
+that may affect performance.
+
+214
+00:17:57,290 --> 00:18:02,951
+Opportunities are external conditions
+that the business could take advantage of.
+
+215
+00:18:02,951 --> 00:18:07,446
+And threats are external factors
+that may create challenges.
+
+216
+00:18:08,346 --> 00:18:13,643
+If you're not sure where something
+belongs, ask: can the business change this
+
+217
+00:18:13,643 --> 00:18:19,533
+directly? If the answer is yes, it's
+internal. If the answer is no, it's external.
+
+218
+00:18:21,401 --> 00:18:24,884
+Let's consider a fictional local restaurant.
+
+219
+00:18:25,784 --> 00:18:30,340
+Strength: a popular menu, and
+positive customer feedback.
+
+220
+00:18:30,340 --> 00:18:33,468
+Weakness: limited online visibility.
+
+221
+00:18:34,368 --> 00:18:38,359
+Opportunity: growing demand
+for online food ordering.
+
+222
+00:18:38,359 --> 00:18:42,450
+Threat: strong competition
+from nearby restaurants.
+
+223
+00:18:44,317 --> 00:18:50,279
+A SWOT table is only useful when it leads
+to action. So let's connect the boxes.
+
+224
+00:18:51,179 --> 00:18:56,713
+The restaurant is loved by its
+customers, but it's hard to find online.
+
+225
+00:18:56,713 --> 00:19:01,155
+So the first priority is local
+SEO, with genuine reviews.
+
+226
+00:19:01,155 --> 00:19:03,338
+People want to order online.
+
+227
+00:19:03,338 --> 00:19:07,952
+So the second priority is a
+simple online ordering page.
+
+228
+00:19:08,852 --> 00:19:13,379
+This analysis helps the marketer
+to understand where to focus.
+
+229
+00:19:13,379 --> 00:19:17,425
+And sometimes, it also shows
+what to ignore for now.
+
+230
+00:19:22,893 --> 00:19:25,528
+Now let's connect all these concepts.
+
+231
+00:19:25,528 --> 00:19:29,517
+Imagine a fictional business
+called Online Learning Hub.
+
+232
+00:19:29,517 --> 00:19:32,829
+It sells professional short courses online.
+
+233
+00:19:33,729 --> 00:19:37,594
+Its business objective is to
+increase course enrolments.
+
+234
+00:19:37,594 --> 00:19:43,019
+Its target audience includes students,
+graduates and working professionals.
+
+235
+00:19:43,919 --> 00:19:48,941
+Its value proposition is practical,
+career-focused online learning.
+
+236
+00:19:48,941 --> 00:19:53,838
+And its business model is based
+on selling individual courses.
+
+237
+00:19:55,706 --> 00:20:00,173
+With these answers, the channels
+become much easier to choose.
+
+238
+00:20:01,073 --> 00:20:06,816
+SEO, to attract people searching for
+professional courses. Content marketing,
+
+239
+00:20:06,816 --> 00:20:12,288
+to educate potential learners. Social
+media, to build brand awareness.
+
+240
+00:20:13,188 --> 00:20:17,906
+Google Ads, to capture relevant
+search demand. Email marketing,
+
+241
+00:20:17,906 --> 00:20:20,228
+to nurture interested learners.
+
+242
+00:20:20,228 --> 00:20:24,672
+And conversion optimisation,
+to improve enrolment rates.
+
+243
+00:20:26,540 --> 00:20:30,404
+Does a small team need to
+start all six on the same day?
+
+244
+00:20:30,404 --> 00:20:33,828
+No. Choose two or three, with three questions.
+
+245
+00:20:34,728 --> 00:20:37,949
+Is our audience really
+there? Do we have the time,
+
+246
+00:20:37,949 --> 00:20:41,870
+the skills and the budget?
+And can we measure the result?
+
+247
+00:20:43,738 --> 00:20:49,361
+Finally, the business needs to measure
+performance. Possible KPIs include:
+
+248
+00:20:50,261 --> 00:20:54,131
+Qualified website traffic.
+Course enquiry volume.
+
+249
+00:20:54,131 --> 00:20:59,594
+Enrolment conversion rate. Customer
+acquisition cost. And revenue.
+
+250
+00:21:01,462 --> 00:21:05,770
+Let's follow one complete line,
+from the goal to the number.
+
+251
+00:21:06,670 --> 00:21:10,362
+The goal: more course
+enrolments. The channel: SEO.
+
+252
+00:21:10,362 --> 00:21:15,429
+The campaign: a free guide, called
+how to start a career in marketing.
+
+253
+00:21:15,429 --> 00:21:19,806
+And the KPI: course enquiries
+from readers of that guide.
+
+254
+00:21:20,706 --> 00:21:25,462
+If you can draw this line for every
+activity, you have a strategy.
+
+255
+00:21:25,462 --> 00:21:30,612
+This is how business fundamentals
+guide digital marketing decisions.
+
+256
+00:21:36,079 --> 00:21:41,439
+Now it's time to work. Let's build a
+simple strategy document, in a spreadsheet.
+
+257
+00:21:41,439 --> 00:21:45,307
+We'll use Second Sprout, our
+children's clothing shop.
+
+258
+00:21:46,207 --> 00:21:50,860
+One. The business name and
+industry. Two. The product: checked,
+
+259
+00:21:50,860 --> 00:21:56,723
+second-hand clothes for children. Three.
+The business model: B2C, ecommerce.
+
+260
+00:21:57,623 --> 00:22:02,321
+Four. The business objective: increase
+monthly orders from two hundred
+
+261
+00:22:02,321 --> 00:22:07,288
+to two hundred and thirty, in three
+months. And five. The target audience:
+
+262
+00:22:07,288 --> 00:22:12,303
+parents of children under six, who
+shop on their phones in the evening.
+
+263
+00:22:14,171 --> 00:22:17,913
+Six. The customer's problems.
+Clothes are expensive,
+
+264
+00:22:17,913 --> 00:22:22,122
+children grow quickly, and
+parents worry about quality.
+
+265
+00:22:23,022 --> 00:22:27,484
+Seven. The unique value
+proposition, which we wrote earlier.
+
+266
+00:22:28,384 --> 00:22:32,824
+Eight. The SWOT analysis. A
+strength: the buy-back service.
+
+267
+00:22:32,824 --> 00:22:35,985
+A weakness: a small brand. An opportunity:
+
+268
+00:22:35,985 --> 00:22:41,203
+interest in second-hand shopping.
+And a threat: large resale apps.
+
+269
+00:22:43,070 --> 00:22:47,219
+Nine. Only now do we choose
+the marketing channels: SEO,
+
+270
+00:22:47,219 --> 00:22:52,433
+short videos, and email reminders
+when a child needs the next size.
+
+271
+00:22:53,333 --> 00:22:57,333
+And ten. The KPIs: monthly
+orders, conversion rate,
+
+272
+00:22:57,333 --> 00:23:01,347
+repeat purchases and the
+cost of a new customer.
+
+273
+00:23:02,247 --> 00:23:05,713
+Look at the order. The
+channels are almost at the end.
+
+274
+00:23:05,713 --> 00:23:08,659
+Every line above them helped us to choose.
+
+275
+00:23:10,527 --> 00:23:14,584
+Now it's your turn. Select a
+real or fictional business,
+
+276
+00:23:14,584 --> 00:23:18,239
+and create a basic business
+marketing strategy.
+
+277
+00:23:19,139 --> 00:23:23,400
+You can choose an online
+education platform, a restaurant,
+
+278
+00:23:23,400 --> 00:23:29,453
+an ecommerce clothing store, a digital
+marketing agency, or a software company.
+
+279
+00:23:31,320 --> 00:23:34,686
+Your document should contain ten things.
+
+280
+00:23:35,586 --> 00:23:40,121
+The business name and industry.
+A product or service description.
+
+281
+00:23:40,121 --> 00:23:45,743
+The business model. Three business
+objectives. And a target audience profile.
+
+282
+00:23:46,643 --> 00:23:52,673
+Three customer pain points. The unique
+value proposition. A SWOT analysis.
+
+283
+00:23:52,673 --> 00:23:57,976
+Five recommended marketing
+activities. And five relevant KPIs.
+
+284
+00:23:58,876 --> 00:24:03,815
+Submit your work in Google
+Docs, as a PDF or in PowerPoint.
+
+285
+00:24:05,682 --> 00:24:09,081
+We'll look at six things
+when we assess your work.
+
+286
+00:24:09,981 --> 00:24:15,731
+Your understanding of the business. Clear
+objectives. A relevant target audience.
+
+287
+00:24:15,731 --> 00:24:19,351
+A strong value proposition.
+A useful SWOT analysis.
+
+288
+00:24:19,351 --> 00:24:22,403
+And a clear connection between the business
+
+289
+00:24:22,403 --> 00:24:25,563
+goals and your marketing recommendations.
+
+290
+00:24:26,463 --> 00:24:29,883
+Don't begin by selecting
+advertising platforms.
+
+291
+00:24:29,883 --> 00:24:35,227
+Start by understanding the business,
+its customers and its objectives.
+
+292
+00:24:37,094 --> 00:24:40,645
+Today, we've learned that
+effective digital marketing
+
+293
+00:24:40,645 --> 00:24:44,781
+starts with business understanding
+and strategic planning.
+
+294
+00:24:45,681 --> 00:24:51,365
+You now know how to identify business
+objectives, understand target audiences,
+
+295
+00:24:51,365 --> 00:24:53,405
+develop a value proposition,
+
+296
+00:24:53,405 --> 00:24:57,882
+recognise different business
+models and use SWOT analysis.
+
+297
+00:24:58,782 --> 00:25:02,868
+In the next lesson, we'll explore
+how to understand markets,
+
+298
+00:25:02,868 --> 00:25:08,021
+competitors and customers, before
+developing a practical marketing plan.
+
+299
+00:25:09,888 --> 00:25:13,394
+Thank you for watching. I'll
+see you in the next lesson.
