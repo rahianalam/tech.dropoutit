@@ -97,6 +97,28 @@ const masterclassLessons = <MasterclassLesson>[
       ('A seven-stage roadmap from learner to professional', 'শিক্ষার্থী থেকে পেশাদার হওয়ার সাত ধাপের রোডম্যাপ'),
     ],
   ),
+  (
+    title: 'Lesson 1.8: Understanding the Marketing Funnel',
+    url: '$_repo/36fa849ea2a0b7b2a9984b7029d19a74d3aa6bec/content/dm-masterclass/lesson-1-8/dm-masterclass-lesson-1-8.mp4',
+    minutes: 25,
+    points: [
+      ('What TOFU, MOFU and BOFU mean', 'TOFU, MOFU ও BOFU কী'),
+      ('Which content fits each stage', 'কোন ধাপে কোন কনটেন্ট মানায়'),
+      ('A complete customer journey, step by step', 'একজন ক্রেতার পুরো যাত্রা, ধাপে ধাপে'),
+      ('How to build a funnel plan with KPIs', 'KPI-সহ ফানেল প্ল্যান কীভাবে বানাবেন'),
+    ],
+  ),
+  (
+    title: 'Lesson 1.8 (বাংলা): Marketing Funnel সহজ ভাষায়',
+    url: '$_repo/36fa849ea2a0b7b2a9984b7029d19a74d3aa6bec/content/dm-masterclass/lesson-1-8-bn/dm-masterclass-lesson-1-8-bn.mp4',
+    minutes: 27,
+    points: [
+      ('What TOFU, MOFU and BOFU mean', 'TOFU, MOFU ও BOFU কী'),
+      ('Which content fits each stage', 'কোন ধাপে কোন কনটেন্ট মানায়'),
+      ('A complete customer journey, step by step', 'একজন ক্রেতার পুরো যাত্রা, ধাপে ধাপে'),
+      ('How to build a funnel plan with KPIs', 'KPI-সহ ফানেল প্ল্যান কীভাবে বানাবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

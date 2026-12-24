@@ -11,8 +11,12 @@ def init():
     K=Kokoro.from_session(ort.InferenceSession('tts/kokoro-v1.0.onnx',o),'tts/voices-v1.0.bin')
 from lesson import spoken as fix
 OV={'tɹˌatəɹˈiːə ɛsˈɛmpɪˌQ':'tɹˌatəɹˈiːə ɛzˈɛmpiːˌQ'}
+# words the pronunciation dictionary does not know
+SAY={'TOFU':'[TOFU](/tˈQfˌuː/)','MOFU':'[MOFU](/mˈQfˌuː/)','BOFU':'[BOFU](/bˈQfˌuː/)','TechZone':'Tech Zone','Retargeting':'[Retargeting](/ɹˌiːtˈɑːɡɪtɪŋ/)','KPIs':'[KPIs](/kˌApˌiːˈIz/)','KPI':'[KPI](/kˌApˌiːˈI/)'}
 def ph(t):
-    p=G(fix(t))[0]
+    t=fix(t)
+    for a,b in SAY.items(): t=re.sub(r'\b'+a+r'\b',b,t)
+    p=G(t)[0]
     for a,b in OV.items(): p=p.replace(a,b)
     return p
 def job(a):

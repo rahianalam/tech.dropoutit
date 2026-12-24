@@ -6,8 +6,11 @@ const ph=(n,x='',cls='')=>`<div class="ph ${cls}" style="background-image:url(${
 const V={}; // shot builders: V[id]=()=>({html,cls,upd})
 const live=[];
 const PHO=/data-kb/;
+// a translated lesson swaps the text on screen by its bn.txt; anything not listed there is reported and stays as it is
+const MISS=new Set();
+function trans(d,id){const w=document.createTreeWalker(d,4);while(w.nextNode()){const n=w.currentNode,k=n.data.replace(/\s+/g,' ').trim();if(!/[A-Za-z]/.test(k)||n.parentElement.closest('style'))continue;const v=BN[id+'|'+k]??BN[k];if(v===undefined)MISS.add(k);else n.data=n.data.replace(n.data.trim(),()=>v)}}
 function mk(s,i){
-  const v=V[s.id](s), d=document.createElement('div'); d.className='shot '+(v.cls||'dark grid'); d.innerHTML=v.html; document.getElementById('stage').append(d);
+  const v=V[s.id](s), d=document.createElement('div'); d.className='shot '+(v.cls||'dark grid'); d.innerHTML=v.html; if(BN)trans(d,s.id); document.getElementById('stage').append(d);
   const C=x=>{if(x==null)return null;if(x<0)return s.a;const n=s.c.length,f=Math.floor(x);const a=f<n?s.c[f]:s.b,b=f+1<n?s.c[f+1]:s.b;return a+(b-a)*(x-f)};
   const an=[...d.querySelectorAll('[data-c],[data-o]')].map(e=>{const D=e.dataset;return{e,t:D.c!=null?C(+D.c)+(+(D.d||0)):-1e9,o:D.o!=null?C(+D.o)+(+(D.od||0)):1e9,a:D.a||'up',L:D.a=='draw'?(e.getTotalLength?e.getTotalLength():0):0,du:+(D.u||.65)}});
   an.forEach(a=>{if(a.L){a.e.style.strokeDasharray=a.L}});
@@ -44,7 +47,7 @@ function seek(t){
   top.style.opacity=(t<TL.shots[3].a||cd||t>TL.T-13.4)?0:1;
   document.getElementById('t2').textContent=NAMES[sc.sc];
   const K=document.getElementById('card');
-  if(cd){K.style.display='block';if(cardKey!=cd[2]){cardKey=cd[2];K.innerHTML=`<div class="fill dark grid"><div class="abs num" id="kn" style="right:90px;top:250px;font-size:760px;color:rgba(143,188,255,.09)">${cd[2]}</div><div class="abs" style="left:170px;top:400px"><div class="k" id="kk">Part ${cd[2]} of ${LES.names.length}</div><div id="kl" style="width:150px;height:8px;border-radius:4px;background:var(--blue);margin:28px 0 36px"></div><h1 id="kt" style="font-size:104px;max-width:1350px">${NAMES[cd[2]]}</h1></div></div>`}
+  if(cd){K.style.display='block';if(cardKey!=cd[2]){cardKey=cd[2];K.innerHTML=`<div class="fill dark grid"><div class="abs num" id="kn" style="right:90px;top:250px;font-size:760px;color:rgba(143,188,255,.09)">${cd[2]}</div><div class="abs" style="left:170px;top:400px"><div class="k" id="kk">${LES.part?LES.part.replace('{}',cd[2]).replace('{}',LES.names.length):`Part ${cd[2]} of ${LES.names.length}`}</div><div id="kl" style="width:150px;height:8px;border-radius:4px;background:var(--blue);margin:28px 0 36px"></div><h1 id="kt" style="font-size:104px;max-width:1350px">${NAMES[cd[2]]}</h1></div></div>`}
     const u=t-cd[0],o=cd[1]-t;const g=id=>document.getElementById(id).style;
     K.style.clipPath=u<.7?`inset(0 ${(100*(1-eio(u/.7))).toFixed(2)}% 0 0)`:o<.7?`inset(0 0 0 ${(100*(1-eio(o/.7))).toFixed(2)}%)`:'none';
     g('kk').opacity=cl((u-.5)/.4);g('kl').transform=`scaleX(${eo((u-.6)/.8)})`;g('kl').transformOrigin='0 0';g('kt').opacity=cl((u-.7)/.5);g('kt').transform=`translateY(${40*(1-eo((u-.7)/.7))}px)`;g('kn').transform=`translateX(${-30*u}px)`;

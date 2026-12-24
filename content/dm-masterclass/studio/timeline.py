@@ -41,7 +41,7 @@ def chunks(t,m=84):
     tgt=len(t)/n; pos=0; opt=[]
     for k,w in enumerate(words[:-1]):
         pos+=len(w)+1
-        opt.append((abs(pos-tgt)-(34 if w[-1] in '.?!' else 24 if w[-1] in ',:' else 0)+(22 if w.lower() in('a','the','of','to','and','or','is','in','who','that','has','one','its','their','with','for') else 0),k,pos))
+        opt.append((abs(pos-tgt)-(34 if w[-1] in '.?!।' else 24 if w[-1] in ',:' else 0)+(22 if w.lower() in('a','the','of','to','and','or','is','in','who','that','has','one','its','their','with','for') else 0),k,pos))
     opt=[o for o in opt if o[2]<=m+2] or opt
     _,k,_=min(opt); return [' '.join(words[:k+1])]+chunks(' '.join(words[k+1:]),m)
 cs=[]

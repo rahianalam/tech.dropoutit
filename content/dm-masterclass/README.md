@@ -9,6 +9,8 @@
 | 1.5 B2B vs B2C Marketing (23:27, 1080p) | [dm-masterclass-lesson-1-5.mp4](lesson-1-5/dm-masterclass-lesson-1-5.mp4) | [lesson-1-5.srt](lesson-1-5/lesson-1-5.srt) (also burned in) | [CREDITS.md](lesson-1-5/CREDITS.md) |
 | 1.6 Digital Marketing Channels Explained (22:04, 1080p) | [dm-masterclass-lesson-1-6.mp4](lesson-1-6/dm-masterclass-lesson-1-6.mp4) | [lesson-1-6.srt](lesson-1-6/lesson-1-6.srt) (also burned in) | [CREDITS.md](lesson-1-6/CREDITS.md) |
 | 1.7 Digital Marketing Career Opportunities (22:30, 1080p) | [dm-masterclass-lesson-1-7.mp4](lesson-1-7/dm-masterclass-lesson-1-7.mp4) | [lesson-1-7.srt](lesson-1-7/lesson-1-7.srt) (also burned in) | [CREDITS.md](lesson-1-7/CREDITS.md) |
+| 1.8 Understanding the Marketing Funnel (25:13, 1080p) | [dm-masterclass-lesson-1-8.mp4](lesson-1-8/dm-masterclass-lesson-1-8.mp4) | [lesson-1-8.srt](lesson-1-8/lesson-1-8.srt) (also burned in) | [CREDITS.md](lesson-1-8/CREDITS.md) |
+| 1.8 Understanding the Marketing Funnel, in Bangla (27:31, 1080p) | [dm-masterclass-lesson-1-8-bn.mp4](lesson-1-8-bn/dm-masterclass-lesson-1-8-bn.mp4) | [lesson-1-8-bn.srt](lesson-1-8-bn/lesson-1-8-bn.srt) (also burned in) | [CREDITS.md](lesson-1-8-bn/CREDITS.md) |
 
 The videos are in git only so that they have a public link while the server is offline. GitHub refuses files over 100 MB and every video stays in the history, so once the server is running, upload lessons through the admin panel (server storage) instead.
 
@@ -25,5 +27,7 @@ Each lesson has a folder in `studio/lessons/`; everything else is shared, so the
 4. `film/build.py` builds `film.html` from the lesson's `shots.js` and `film.json` (photos, scene names, credits). `film/stills.cjs` saves one picture per visual cue and reports text that is cut off or behind the subtitles.
 5. `film/render.cjs <first frame> <last frame> <out.mp4>` films it into `build/<id>/seg/`, and `mix.sh` adds the sound and subtitles.
 6. `web.sh <master.mp4> <out.mp4>` makes the small copy that goes into this folder and the app (about 1.6 MB a minute, still 1080p). Keep the master outside git.
+
+A Bangla version (`lessons/1-8-bn/`) reuses the original's `shots.js` through `"shots"` in its `film.json`. Its `script.py` has the same shots and the same number of `{}` marks, `bn.txt` translates the text on screen, and `tts_bn.py` speaks it (Coqui VITS `bn/custom/vits-male`, exported to ONNX). Key marketing terms stay in English on screen and in the subtitles.
 
 The scripts expect the Kokoro model files in `studio/tts/`, the Lucide icons in `studio/icons/`, the photos in `studio/photos/` and the Open Images lists in `studio/oi/`. These are downloads and are not in git.
