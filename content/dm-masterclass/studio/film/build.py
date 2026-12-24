@@ -16,7 +16,7 @@ for k,i in P.items():
     grade(c,k in F['warm']).save(f'{W}img/{k}.jpg',quality=90); IMG[k]=f'img/{k}.jpg'
 t=Image.open(W+'img/team.jpg'); t.resize((480,270)).filter(ImageFilter.GaussianBlur(7)).resize((1920,1080),Image.BICUBIC).save(W+'img/studio.jpg',quality=90); IMG['studio']='img/studio.jpg'
 t=Image.open(W+'img/phone.jpg').crop((0,100,1920,1180)); t.resize((480,270)).filter(ImageFilter.GaussianBlur(3)).resize((1920,1080),Image.BICUBIC).save(W+'img/phoneblur.jpg',quality=90); IMG['phoneblur']='img/phoneblur.jpg'
-Image.open('../../../../app/assets/brand/logo.png').save(W+'img/logo.png'); IMG['logo']='img/logo.png'
+Image.open(os.environ.get('LOGO','../../../../app/assets/brand/logo.png')).save(W+'img/logo.png'); IMG['logo']='img/logo.png'
 M={}
 for s in('validation','test'):
     for r in csv.DictReader(open(f'../oi/{s}-images-with-rotation.csv')):
@@ -31,5 +31,6 @@ ICONS={n:re.sub(r'\s+',' ',re.sub(r'<!--.*?-->|class="[^"]*"','',open(I+n+'.svg'
 used=set(re.findall(r"(?:sv|ic)\('([a-z0-9-]+)'",src))|set(re.findall(r"\['([a-z][a-z0-9-]+)','",src)); print('missing icons',[u for u in used if u not in ICONS])
 esc=lambda s:s.replace('&','&amp;').replace('<','&lt;')
 tl=open(W+'timeline.json').read()
+REC={d:len(os.listdir(W+'rec/'+d)) for d in sorted(os.listdir(W+'rec')) if os.path.isdir(W+'rec/'+d)} if os.path.isdir(W+'rec') else {}  # screen recordings: name -> number of frames
 open(W+'film.html','w').write(f"""<!doctype html><meta charset=utf-8><link rel=stylesheet href=../../film/base.css><body{' class=bn' if BN else ''}><div id=stage></div><div id=top><span>PROFESSIONAL DIGITAL MARKETING MASTERCLASS &nbsp;·&nbsp; {F.get('label','Lesson '+F['id'])}</span><span id=t2></span></div><div id=card></div><div id=subs></div><div id=prog></div>
-<script>const LES={json.dumps({k:F[k] for k in('id','names','notice','part') if k in F})},BN={json.dumps(BN,ensure_ascii=False)},ICONS={json.dumps(ICONS)},IMG={json.dumps(IMG)},CRED={json.dumps([esc(c) for c in CRED],ensure_ascii=False)},TL={tl};</script><script src=../../film/engine.js></script><script src=../../film/instructor.js></script><script src=../../film/parts.js></script><script src=../../lessons/{SH}/shots.js></script><script>init();</script>""")
+<script>const LES={json.dumps({k:F[k] for k in('id','names','notice','part') if k in F})},BN={json.dumps(BN,ensure_ascii=False)},ICONS={json.dumps(ICONS)},IMG={json.dumps(IMG)},CRED={json.dumps([esc(c) for c in CRED],ensure_ascii=False)},RECN={json.dumps(REC)},TL={tl};</script><script src=../../film/engine.js></script><script src=../../film/instructor.js></script><script src=../../film/parts.js></script><script src=../../lessons/{SH}/shots.js></script><script>init();</script>""")

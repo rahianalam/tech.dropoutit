@@ -5,6 +5,7 @@ const sv=(n,s,w=2)=>ICONS[n].replace('<svg',`<svg ${s?`style="width:${s}px;heigh
 const ph=(n,x='',cls='')=>`<div class="ph ${cls}" style="background-image:url(${IMG[n]});${x}"></div>`;
 const V={}; // shot builders: V[id]=()=>({html,cls,upd})
 const live=[];
+let PEND=[]; // pictures of a screen recording that must be decoded before the frame is taken
 const PHO=/data-kb/;
 // a translated lesson swaps the text on screen by its bn.txt; anything not listed there is reported and stays as it is
 const MISS=new Set();
@@ -37,6 +38,7 @@ const NAMES=['',...LES.names];
 let cardKey=null,subKey=null;
 const X=.55;
 function seek(t){
+  PEND=[];
   let light=false;
   shots.forEach((o,i)=>{const cd=TL.cards.find(c=>Math.abs(c[1]-o.s.a)<.05);const a=o.s.a-(cd?1.2:0),nx=shots[i+1],b=o.s.b+((nx&&!TL.cards.find(c=>Math.abs(c[0]-o.s.b)<.05))?X:.9);
     const on=t>=a&&t<b+.02;if(on!=o.on){o.d.style.display=on?'block':'none';o.on=on}
@@ -44,7 +46,7 @@ function seek(t){
   const top=document.getElementById('top');top.className=light?'l':'';
   const sc=(TL.shots.filter(s=>s.a<=t).pop()||TL.shots[0]);
   const cd=TL.cards.find(c=>t>=c[0]&&t<c[1]);
-  top.style.opacity=(t<TL.shots[3].a||cd||t>TL.T-13.4)?0:1;
+  top.style.opacity=(t<TL.shots[3].a||cd||t>TL.T-13.4||sc.id.startsWith('r_'))?0:1;
   document.getElementById('t2').textContent=NAMES[sc.sc];
   const K=document.getElementById('card');
   if(cd){K.style.display='block';if(cardKey!=cd[2]){cardKey=cd[2];K.innerHTML=`<div class="fill dark grid"><div class="abs num" id="kn" style="right:90px;top:250px;font-size:760px;color:rgba(143,188,255,.09)">${cd[2]}</div><div class="abs" style="left:170px;top:400px"><div class="k" id="kk">${LES.part?LES.part.replace('{}',cd[2]).replace('{}',LES.names.length):`Part ${cd[2]} of ${LES.names.length}`}</div><div id="kl" style="width:150px;height:8px;border-radius:4px;background:var(--blue);margin:28px 0 36px"></div><h1 id="kt" style="font-size:104px;max-width:1350px">${NAMES[cd[2]]}</h1></div></div>`}
@@ -54,4 +56,5 @@ function seek(t){
   }else K.style.display='none';
   const sb=TL.subs.find(s=>t>=s[0]-.05&&t<s[1]);const kx=sb?sb[2]:'';if(kx!==subKey){subKey=kx;document.getElementById('subs').innerHTML=kx?`<div></div>`:'';if(kx)document.querySelector('#subs div').textContent=kx}
   document.getElementById('prog').style.transform=`scaleX(${(t/TL.T).toFixed(5)})`;
+  return Promise.all(PEND).then(()=>{});
 }
