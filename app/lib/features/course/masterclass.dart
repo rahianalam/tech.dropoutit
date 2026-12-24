@@ -130,6 +130,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to write a complete strategy document', 'পুরো একটি কৌশলের ডকুমেন্ট কীভাবে লিখবেন'),
     ],
   ),
+  (
+    title: 'Lesson 2.2: Market Research, Competitor Analysis and Customer Insights',
+    url: '$_repo/fd6a5553cb3971f5e200e92dc047d5ce7291e439/content/dm-masterclass/lesson-2-2/dm-masterclass-lesson-2-2.mp4',
+    minutes: 30,
+    points: [
+      ('Primary and secondary research, and the four ways to segment a market', 'Primary ও Secondary Research, আর বাজারকে ভাগ করার চারটি উপায়'),
+      ('How to find and compare direct and indirect competitors', 'সরাসরি ও পরোক্ষ প্রতিযোগী কীভাবে খুঁজবেন ও তুলনা করবেন'),
+      ('What free and paid research tools can and cannot tell you', 'ফ্রি ও পেইড গবেষণার টুল কী জানাতে পারে, আর কী পারে না'),
+      ('How to turn customer pain points into a persona and market gaps', 'ক্রেতার সমস্যা থেকে Persona ও Market Gap কীভাবে বের করবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
