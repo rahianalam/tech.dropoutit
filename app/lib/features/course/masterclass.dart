@@ -141,6 +141,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to turn customer pain points into a persona and market gaps', 'ক্রেতার সমস্যা থেকে Persona ও Market Gap কীভাবে বের করবেন'),
     ],
   ),
+  (
+    title: 'Lesson 2.3: Marketing Goals, KPIs and SMART Objectives',
+    url: '$_repo/2a21c41a5bab759848b03190482d9825718dae28/content/dm-masterclass/lesson-2-3/dm-masterclass-lesson-2-3.mp4',
+    minutes: 32,
+    points: [
+      ('How marketing goals support business goals', 'মার্কেটিংয়ের লক্ষ্য কীভাবে ব্যবসার লক্ষ্যকে সাহায্য করে'),
+      ('How to write SMART objectives with a baseline, a target and a deadline', 'Baseline, Target ও সময়সীমা দিয়ে SMART Objective কীভাবে লিখবেন'),
+      ('Ten important KPIs with formulas, and why ROAS is not profit', 'সূত্রসহ দশটি জরুরি KPI, আর ROAS মানে কেন লাভ নয়'),
+      ('How to build a KPI dashboard that ends with an action', 'কাজের সিদ্ধান্ত দেয় এমন KPI ড্যাশবোর্ড কীভাবে বানাবেন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
@@ -172,7 +183,7 @@ class MasterclassCard extends ConsumerWidget {
                   Text(masterclassTitle, style: text.titleMedium),
                   const SizedBox(height: 4),
                   Text(
-                    t('Module 01 · ${masterclassLessons.length} video lessons', 'মডিউল ০১ · ${_bn(masterclassLessons.length)}টি ভিডিও লেসন'),
+                    t('Modules 01–02 · ${masterclassLessons.length} video lessons', 'মডিউল ০১–০২ · ${_bn(masterclassLessons.length)}টি ভিডিও লেসন'),
                     style: text.bodySmall,
                   ),
                 ]),
@@ -215,7 +226,7 @@ class _MasterclassScreenState extends State<MasterclassScreen> {
         ),
         Expanded(
           child: ListView(padding: const EdgeInsets.all(16), children: [
-            Text('Module 01: Introduction to Digital Marketing', style: text.labelMedium?.copyWith(color: scheme.primary)),
+            Text(_module(lesson), style: text.labelMedium?.copyWith(color: scheme.primary)),
             const SizedBox(height: 4),
             Text(lesson.title, style: text.titleLarge),
             const SizedBox(height: 4),
@@ -251,6 +262,10 @@ class _MasterclassScreenState extends State<MasterclassScreen> {
       ]),
     );
   }
+
+  String _module(MasterclassLesson l) => l.title.startsWith('Lesson 2.')
+      ? 'Module 02: Marketing Strategy and Business Fundamentals'
+      : 'Module 01: Introduction to Digital Marketing';
 
   String _length(MasterclassLesson l, {bool subtitles = false}) {
     final bangla = l.title.contains('(বাংলা)');

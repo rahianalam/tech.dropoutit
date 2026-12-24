@@ -22,6 +22,7 @@ const LESSON_1_7 = '466ace0ffe19607bc27cd4395966e5affcd2dd51';
 const LESSON_1_8 = '36fa849ea2a0b7b2a9984b7029d19a74d3aa6bec';
 const LESSON_2_1 = 'cf61c5fda4a3559fb704882e6eac69b828a1d21a';
 const LESSON_2_2 = 'fd6a5553cb3971f5e200e92dc047d5ce7291e439';
+const LESSON_2_3 = '2a21c41a5bab759848b03190482d9825718dae28';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -109,6 +110,13 @@ const modules = [
         durationSec: 1816,
         content:
           'Primary and secondary research, target market segmentation, direct and indirect competitors, practical research tools and their limits, customer insights and pain points, personas, market gaps, and a full research case study. Assignment: conduct a market and competitor analysis.',
+      },
+      {
+        title: 'Lesson 2.3: Marketing Goals, KPIs and SMART Objectives',
+        mediaKey: file(LESSON_2_3, 'lesson-2-3/dm-masterclass-lesson-2-3.mp4'),
+        durationSec: 1947,
+        content:
+          'Business goals and marketing goals, SMART objectives, ten important KPIs with formulas, vanity and meaningful metrics, KPIs by channel, a KPI dashboard in a spreadsheet, and the fictional TechZone case study. Assignment: build a marketing goals and KPI framework.',
       },
     ],
   },
