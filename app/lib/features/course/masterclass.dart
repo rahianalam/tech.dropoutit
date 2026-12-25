@@ -185,6 +185,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('A framework to recommend the right platform to a client', 'ক্লায়েন্টকে সঠিক প্ল্যাটফর্ম সুপারিশ করার একটি কাঠামো'),
     ],
   ),
+  (
+    title: 'Lesson 2.7: Website Planning, Wireframes and Landing Page Structure',
+    url: '$_repo/SHA27/content/dm-masterclass/lesson-2-7/dm-masterclass-lesson-2-7.mp4',
+    minutes: 35,
+    points: [
+      ('How to turn business requirements into goals, user actions and conversions', 'ব্যবসার চাহিদা থেকে লক্ষ্য, ইউজার অ্যাকশন ও কনভার্সন ঠিক করার উপায়'),
+      ('How to draw a sitemap, step by step in the real diagrams.net', 'আসল diagrams.net টুলে ধাপে ধাপে সাইটম্যাপ আঁকা'),
+      ('How to build a homepage wireframe with ten sections', 'দশটি সেকশন দিয়ে হোমপেজের ওয়্যারফ্রেম তৈরি'),
+      ('How to structure a landing page for computers and phones', 'কম্পিউটার ও মোবাইলের জন্য ল্যান্ডিং পেজের গঠন'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
