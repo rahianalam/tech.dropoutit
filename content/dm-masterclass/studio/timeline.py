@@ -19,8 +19,8 @@ for sc in range(1,len(TARGET)+1):
         for j,t in enumerate(s[2]):
             l,c=R[i,j]; clips.append((T,W+f'wav/{i:02d}_{j}.wav')); cu+=[T+x*l for x in c]
             subs.append((T,l,written(t)))
-            T+=l+(g if j<len(s[2])-1 else g*1.45)
-        T+=post.get(s[1],0); shots.append(dict(id=s[1],sc=sc,a=round(a,3),b=round(T,3),c=[round(x,3) for x in cu],say=[round(clips[-len(s[2])][0],3)]))
+            T+=l+(g if j<len(s[2])-1 else g*1.45)*(1.3 if s[1].startswith('r_') else 1)
+        T+=post.get(s[1],1.1 if s[1].startswith('r_') else 0); shots.append(dict(id=s[1],sc=sc,a=round(a,3),b=round(T,3),c=[round(x,3) for x in cu],say=[round(clips[-len(s[2])][0],3)]))
     print(sc,round(start,1),round(T,1))
 print(info,T,T/60)
 sr=24000; N=int(T*sr)+sr; v=np.zeros(N,'float32')

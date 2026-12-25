@@ -163,6 +163,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to build a 90-day action plan, with a full example strategy', 'পুরো একটি উদাহরণসহ ৯০ দিনের কাজের পরিকল্পনা কীভাবে বানাবেন'),
     ],
   ),
+  (
+    title: 'Lesson 2.5: Website Fundamentals – Building a High-Converting Website',
+    url: '$_repo/4f00b7e6445375b26a486fcedf6d95bfd97f36db/content/dm-masterclass/lesson-2-5/dm-masterclass-lesson-2-5.mp4',
+    minutes: 36,
+    points: [
+      ('How websites, domain names, DNS and hosting work', 'ওয়েবসাইট, ডোমেইন, DNS ও হোস্টিং কীভাবে কাজ করে'),
+      ('The difference between UX and UI, and how responsive design works', 'UX ও UI-এর পার্থক্য, আর রেসপন্সিভ ডিজাইন কীভাবে কাজ করে'),
+      ('How to test speed and Core Web Vitals with Lighthouse in Chrome', 'Chrome-এর Lighthouse দিয়ে গতি ও Core Web Vitals পরীক্ষার উপায়'),
+      ('How to build a landing page and do a 12-step website audit', 'ল্যান্ডিং পেজের গঠন আর ১২ ধাপে ওয়েবসাইট অডিট করার উপায়'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

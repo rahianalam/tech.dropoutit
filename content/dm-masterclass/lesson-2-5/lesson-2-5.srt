@@ -1,0 +1,2035 @@
+1
+00:00:01,600 --> 00:00:06,039
+Imagine you're searching online,
+for a digital marketing agency.
+
+2
+00:00:06,039 --> 00:00:07,953
+You find two businesses.
+
+3
+00:00:09,821 --> 00:00:13,283
+The first business only
+has a social media page.
+
+4
+00:00:13,283 --> 00:00:17,500
+It has some posts, a few
+pictures and a contact number.
+
+5
+00:00:18,400 --> 00:00:24,196
+The second business has a professional
+website, with clearly explained services,
+
+6
+00:00:24,196 --> 00:00:28,068
+case studies, contact
+details and an enquiry form.
+
+7
+00:00:28,968 --> 00:00:31,865
+Which business would give you more confidence?
+
+8
+00:00:34,883 --> 00:00:39,470
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+9
+00:00:45,687 --> 00:00:48,143
+This is Module 2, Lesson 2.5.
+
+10
+00:00:48,143 --> 00:00:53,218
+Website fundamentals: building
+a high-converting website.
+
+11
+00:00:57,686 --> 00:01:03,593
+Let's follow a customer. She opens the
+website of an agency. She reads the headline,
+
+12
+00:01:03,593 --> 00:01:09,118
+looks at the services, checks the case
+studies, and finds the enquiry form.
+
+13
+00:01:10,363 --> 00:01:14,798
+She types her name, her email and
+a short message, and sends it.
+
+14
+00:01:14,798 --> 00:01:18,860
+In less than two minutes, a
+stranger has become a lead.
+
+15
+00:01:22,328 --> 00:01:26,982
+Now compare that with a business
+that relies only on social media.
+
+16
+00:01:26,982 --> 00:01:29,803
+The platform decides who sees the posts.
+
+17
+00:01:29,803 --> 00:01:35,412
+The services are spread over many old
+posts. And there's no clear next step.
+
+18
+00:01:36,312 --> 00:01:37,876
+Social media is useful.
+
+19
+00:01:37,876 --> 00:01:42,682
+But the business doesn't own the
+place where its customers meet it.
+
+20
+00:01:44,550 --> 00:01:50,269
+A website is one of the most important
+digital assets that a business can own.
+
+21
+00:01:50,269 --> 00:01:54,301
+It communicates value,
+showcases products and services,
+
+22
+00:01:54,301 --> 00:02:00,344
+attracts organic traffic, generates leads
+and converts visitors into customers.
+
+23
+00:02:02,211 --> 00:02:05,707
+For digital marketers, this
+knowledge is essential,
+
+24
+00:02:05,707 --> 00:02:10,985
+because almost every major channel
+connects with a website or a landing page.
+
+25
+00:02:10,985 --> 00:02:16,125
+Search, adverts, social media and email.
+They all send people to one place.
+
+26
+00:02:16,125 --> 00:02:20,488
+If that place is weak, every
+channel becomes more expensive.
+
+27
+00:02:22,355 --> 00:02:27,224
+In this lesson, we'll explore how
+websites work, how they're structured,
+
+28
+00:02:27,224 --> 00:02:32,837
+what makes them fast and easy to use, and
+how a page turns visitors into customers.
+
+29
+00:02:32,837 --> 00:02:37,077
+At the end, we'll audit a
+website together, in the browser.
+
+30
+00:02:37,977 --> 00:02:42,706
+The websites that you'll see are
+fictional. We built them for this lesson,
+
+31
+00:02:42,706 --> 00:02:46,599
+so that we can open them, test
+them, and even break them.
+
+32
+00:02:52,066 --> 00:02:56,692
+What is a website? A website is
+a collection of related web pages
+
+33
+00:02:56,692 --> 00:03:01,782
+and digital resources, that people
+can access through a web browser.
+
+34
+00:03:03,649 --> 00:03:06,944
+What happens when you enter a website address?
+
+35
+00:03:06,944 --> 00:03:11,814
+Your browser takes the domain name,
+and asks the domain name system,
+
+36
+00:03:11,814 --> 00:03:17,507
+or DNS, for the right server. The DNS
+answers with a number, the IP address.
+
+37
+00:03:18,407 --> 00:03:21,880
+Then the browser requests
+the page from that server.
+
+38
+00:03:21,880 --> 00:03:24,419
+And the server sends the content back.
+
+39
+00:03:24,419 --> 00:03:28,009
+Often, all of this happens
+within a second or two.
+
+40
+00:03:29,876 --> 00:03:33,086
+Let's break down the five basic components.
+
+41
+00:03:33,986 --> 00:03:37,754
+The domain name is the
+address that people can read.
+
+42
+00:03:37,754 --> 00:03:42,391
+The hosting is the service that
+stores and delivers the website.
+
+43
+00:03:42,391 --> 00:03:47,423
+The DNS connects the domain name
+with the right internet services.
+
+44
+00:03:48,323 --> 00:03:52,788
+The website files and the database
+hold the content, the code,
+
+45
+00:03:52,788 --> 00:03:58,944
+the images and the data. And the web browser
+is the application that visitors use.
+
+46
+00:04:00,812 --> 00:04:06,307
+A simple comparison can help. The domain
+name is like the street address of a shop.
+
+47
+00:04:06,307 --> 00:04:10,875
+The hosting is like the building.
+The website files are the furniture
+
+48
+00:04:10,875 --> 00:04:14,450
+and the products. And the
+DNS works like a phone book:
+
+49
+00:04:14,450 --> 00:04:17,547
+you know the name, and it finds the number.
+
+50
+00:04:19,414 --> 00:04:23,190
+Let's look at this in a real
+browser. I type the address.
+
+51
+00:04:23,190 --> 00:04:28,939
+Then I open the developer tools, with the
+network panel. And I load the page again.
+
+52
+00:04:30,184 --> 00:04:34,414
+Each line is one resource.
+First comes the HTML document.
+
+53
+00:04:34,414 --> 00:04:39,906
+Then the style sheet, which controls
+the design. A script. And the images.
+
+54
+00:04:39,906 --> 00:04:45,796
+At the bottom, you can see the number
+of requests, and the size of the page.
+
+55
+00:04:49,263 --> 00:04:52,467
+Behind the scenes, there
+are two kinds of pages.
+
+56
+00:04:52,467 --> 00:04:57,272
+A static page is ready before you
+visit it. Everyone gets the same file,
+
+57
+00:04:57,272 --> 00:05:02,144
+so it's usually fast. A dynamic page
+is put together when you ask for it.
+
+58
+00:05:02,144 --> 00:05:05,815
+That's why an online shop
+can show you your own basket,
+
+59
+00:05:05,815 --> 00:05:08,935
+and why it needs more work from the server.
+
+60
+00:05:10,802 --> 00:05:13,901
+Why does a marketer need
+this? Because one day,
+
+61
+00:05:13,901 --> 00:05:17,844
+your campaign will be ready,
+and the website won't open.
+
+62
+00:05:18,744 --> 00:05:23,819
+Has the domain expired? Is the DNS
+entry wrong? Or is the server down?
+
+63
+00:05:23,819 --> 00:05:25,994
+If you ask the right question,
+
+64
+00:05:25,994 --> 00:05:30,811
+the developer or the hosting
+provider can help you much faster.
+
+65
+00:05:36,278 --> 00:05:42,844
+Let's look at domain names in more detail.
+This is the name, which you can choose.
+
+66
+00:05:42,844 --> 00:05:47,408
+And this is the extension.
+.com is used around the world.
+
+67
+00:05:47,408 --> 00:05:52,623
+.co.uk points to the United
+Kingdom, and .com.au to Australia.
+
+68
+00:05:54,490 --> 00:05:58,707
+A good domain name has three
+qualities. It's easy to remember.
+
+69
+00:05:58,707 --> 00:06:03,105
+It's relevant to the brand. And
+it's suitable for the market.
+
+70
+00:06:04,005 --> 00:06:08,876
+Say it on the phone. If you have to
+spell it twice, look for a shorter one.
+
+71
+00:06:08,876 --> 00:06:12,764
+And check that the name doesn't
+belong to another brand.
+
+72
+00:06:14,631 --> 00:06:19,496
+Here is a demonstration registrar.
+We built it for this lesson,
+
+73
+00:06:19,496 --> 00:06:25,441
+but real ones work in a similar way. I
+search for the name, example business.
+
+74
+00:06:25,441 --> 00:06:30,865
+The .com version is already taken.
+The .co.uk version is available.
+
+75
+00:06:32,110 --> 00:06:35,717
+Look at two prices: the
+first year, and the renewal.
+
+76
+00:06:35,717 --> 00:06:40,087
+The second one is often higher.
+I add the domain to the basket,
+
+77
+00:06:40,087 --> 00:06:42,307
+and switch on automatic renewal.
+
+78
+00:06:42,307 --> 00:06:46,373
+A forgotten renewal can take
+the whole website offline.
+
+79
+00:06:49,840 --> 00:06:55,340
+One important rule. The domain should be
+registered in the name of the business,
+
+80
+00:06:55,340 --> 00:06:59,190
+and not in the name of the
+agency, or a former employee.
+
+81
+00:06:59,190 --> 00:07:03,221
+So ask every new client: who
+has access to your domain?
+
+82
+00:07:05,089 --> 00:07:09,564
+Now, the hosting. This is where
+the website's resources are stored,
+
+83
+00:07:09,564 --> 00:07:13,620
+and delivered to visitors.
+There are five common options.
+
+84
+00:07:14,520 --> 00:07:20,483
+Shared hosting: many websites share one
+server. It's cheap, but the power is limited.
+
+85
+00:07:20,483 --> 00:07:25,113
+VPS hosting: your own virtual part
+of a server, with more control.
+
+86
+00:07:25,113 --> 00:07:29,322
+Cloud hosting: the resources
+come from a network of servers,
+
+87
+00:07:29,322 --> 00:07:31,677
+and can grow with the traffic.
+
+88
+00:07:32,577 --> 00:07:36,433
+Dedicated hosting: one
+complete server, only for you.
+
+89
+00:07:36,433 --> 00:07:38,616
+And managed WordPress hosting:
+
+90
+00:07:38,616 --> 00:07:43,450
+the provider usually looks after
+updates, backups and security.
+
+91
+00:07:45,318 --> 00:07:49,946
+How do you choose? Compare four
+things. The costs. The performance.
+
+92
+00:07:49,946 --> 00:07:53,788
+The management that's
+required. And the scalability.
+
+93
+00:07:54,688 --> 00:07:58,502
+A small local business
+rarely needs its own server.
+
+94
+00:07:58,502 --> 00:08:01,867
+But a shop that expects thousands of visitors
+
+95
+00:08:01,867 --> 00:08:05,333
+on one weekend needs hosting that can grow.
+
+96
+00:08:07,201 --> 00:08:12,084
+And this is a hosting control
+panel, again as a demonstration.
+
+97
+00:08:12,084 --> 00:08:15,078
+Here you see the storage, the backups,
+
+98
+00:08:15,078 --> 00:08:19,424
+and the SSL certificate,
+which makes HTTPS possible.
+
+99
+00:08:20,669 --> 00:08:25,652
+Now the DNS settings. The A record
+connects the domain with the IP
+
+100
+00:08:25,652 --> 00:08:30,885
+address of the server. And the MX
+record is responsible for email.
+
+101
+00:08:32,130 --> 00:08:35,552
+Before anyone changes
+these lines, take a copy.
+
+102
+00:08:35,552 --> 00:08:41,044
+One wrong entry can stop the website,
+or the email of the whole company.
+
+103
+00:08:44,511 --> 00:08:47,213
+The domain is useful for your email, too.
+
+104
+00:08:47,213 --> 00:08:52,221
+A business that writes from a free email
+address can look less professional.
+
+105
+00:08:52,221 --> 00:08:55,846
+An address with your own
+domain is easier to recognise.
+
+106
+00:08:55,846 --> 00:09:00,393
+And if you change the hosting provider
+one day, you keep the address.
+
+107
+00:09:00,393 --> 00:09:03,410
+Only the entries in the background change.
+
+108
+00:09:05,278 --> 00:09:09,333
+You don't need to become a server
+engineer. But remember this.
+
+109
+00:09:09,333 --> 00:09:14,370
+The domain is the website address. The
+hosting is the website infrastructure.
+
+110
+00:09:14,370 --> 00:09:19,657
+They're two separate services, even when
+you buy both from the same provider.
+
+111
+00:09:25,124 --> 00:09:30,864
+Not every website serves the same purpose.
+Let's visit six demonstration websites.
+
+112
+00:09:30,864 --> 00:09:35,874
+And each time, we ask one question:
+what should the visitor do here?
+
+113
+00:09:37,742 --> 00:09:43,326
+Number one, a business website. It
+introduces the company, its services,
+
+114
+00:09:43,326 --> 00:09:49,083
+its expertise and its contact
+information. The main goal is an enquiry.
+
+115
+00:09:50,328 --> 00:09:55,150
+Number two, an ecommerce website.
+Customers can browse the products,
+
+116
+00:09:55,150 --> 00:09:59,017
+and put them in the basket.
+The goal is a purchase.
+
+117
+00:10:00,262 --> 00:10:03,459
+Number three, a blog, or publishing website.
+
+118
+00:10:03,459 --> 00:10:09,231
+It publishes articles, news and guides.
+The goal is a reader who comes back.
+
+119
+00:10:12,699 --> 00:10:17,759
+Number four, a portfolio website. It
+showcases work, skills and projects.
+
+120
+00:10:17,759 --> 00:10:23,831
+If you want to freelance, this may be the
+first website that you build for yourself.
+
+121
+00:10:25,076 --> 00:10:28,659
+Number five, an education
+or membership website.
+
+122
+00:10:28,659 --> 00:10:33,090
+It offers courses, and a
+protected area for its members.
+
+123
+00:10:34,335 --> 00:10:40,265
+And number six, a landing page. It's one
+focused page, with one marketing objective.
+
+124
+00:10:40,265 --> 00:10:44,257
+There isn't even a menu.
+We'll come back to it later.
+
+125
+00:10:47,725 --> 00:10:53,625
+The website must fit the business. An
+online education business may need course
+
+126
+00:10:53,625 --> 00:10:58,853
+pages, registration forms, payments,
+and a learning management system.
+
+127
+00:10:58,853 --> 00:11:05,003
+An SEO agency may need service pages,
+case studies, lead forms and a portfolio.
+
+128
+00:11:05,903 --> 00:11:07,897
+So don't start with the design.
+
+129
+00:11:07,897 --> 00:11:11,749
+Start with the business model,
+and the customer journey.
+
+130
+00:11:13,617 --> 00:11:18,466
+Give every website one main goal, and
+a few smaller ones. For the agency,
+
+131
+00:11:18,466 --> 00:11:22,849
+the main goal is an enquiry. Smaller
+goals are a downloaded guide,
+
+132
+00:11:22,849 --> 00:11:28,362
+or a visitor who signs up for the newsletter.
+These people aren't ready to buy yet.
+
+133
+00:11:28,362 --> 00:11:33,395
+But they've taken a first step, and
+you can help them with the next one.
+
+134
+00:11:35,262 --> 00:11:40,747
+Many websites also combine several
+types. An online shop can have a blog,
+
+135
+00:11:40,747 --> 00:11:43,752
+and use landing pages for its campaigns.
+
+136
+00:11:43,752 --> 00:11:47,383
+What matters is that each page knows its job.
+
+137
+00:11:52,850 --> 00:11:58,182
+A professional website has a logical
+structure. At the top is the homepage.
+
+138
+00:11:58,182 --> 00:12:02,804
+Below it are the main categories.
+Then come the individual pages.
+
+139
+00:12:02,804 --> 00:12:07,354
+And finally the supporting content,
+such as articles and guides.
+
+140
+00:12:07,354 --> 00:12:10,234
+A plan like this is called a sitemap.
+
+141
+00:12:12,102 --> 00:12:17,548
+Let's walk through our agency website.
+The homepage introduces the business,
+
+142
+00:12:17,548 --> 00:12:21,525
+its main value proposition
+and its primary services.
+
+143
+00:12:22,770 --> 00:12:26,403
+The about page explains
+who's behind the business:
+
+144
+00:12:26,403 --> 00:12:30,359
+its background, its experience
+and its credibility.
+
+145
+00:12:31,604 --> 00:12:36,658
+The services page gives an overview.
+And each service has its own page,
+
+146
+00:12:36,658 --> 00:12:41,925
+with detailed information. Someone who
+searches for local SEO doesn't want
+
+147
+00:12:41,925 --> 00:12:48,011
+to read about everything. So individual
+pages can answer different search intents.
+
+148
+00:12:51,479 --> 00:12:56,007
+The resources section provides
+useful, educational content,
+
+149
+00:12:56,007 --> 00:13:00,709
+and supports organic visibility.
+Here is a list of guides.
+
+150
+00:13:01,954 --> 00:13:05,294
+The contact page makes
+it easy to get in touch.
+
+151
+00:13:05,294 --> 00:13:08,813
+There's a form, a phone number and an address.
+
+152
+00:13:10,058 --> 00:13:14,910
+And in the footer, you'll find the
+privacy policy, and the legal pages.
+
+153
+00:13:14,910 --> 00:13:18,463
+They explain how the business
+handles personal data.
+
+154
+00:13:18,463 --> 00:13:21,743
+What exactly is required
+depends on the country.
+
+155
+00:13:21,743 --> 00:13:25,000
+So let a qualified person check these texts.
+
+156
+00:13:28,467 --> 00:13:33,079
+An ecommerce website needs
+additional pages. Category pages.
+
+157
+00:13:33,079 --> 00:13:37,845
+Product pages. The basket. The
+checkout. Delivery information.
+
+158
+00:13:37,845 --> 00:13:43,706
+And a returns policy. Many people read
+it before they buy, and not after.
+
+159
+00:13:45,574 --> 00:13:50,329
+How can you test a structure? Open
+any page, and ask three questions.
+
+160
+00:13:50,329 --> 00:13:54,119
+Where am I? What can I do
+here? And where do I go next?
+
+161
+00:13:54,119 --> 00:13:57,953
+If a page can't answer all
+three, visitors get lost.
+
+162
+00:13:59,820 --> 00:14:04,771
+The web address of a page is part of
+the structure, too. Compare these two.
+
+163
+00:14:04,771 --> 00:14:09,854
+The first one is a row of numbers and
+symbols. Nobody knows what's behind it.
+
+164
+00:14:09,854 --> 00:14:14,342
+The second one tells you exactly
+where you are: services, local SEO.
+
+165
+00:14:14,342 --> 00:14:17,577
+Use short, clear words,
+and hyphens between them.
+
+166
+00:14:17,577 --> 00:14:21,589
+And if you change an address
+later, redirect the old one.
+
+167
+00:14:23,457 --> 00:14:27,175
+Internal links are the
+paths between your pages.
+
+168
+00:14:27,175 --> 00:14:31,822
+An article about Google Maps
+can lead to the local SEO page.
+
+169
+00:14:31,822 --> 00:14:35,171
+And that page leads to the contact form.
+
+170
+00:14:36,071 --> 00:14:38,672
+A clear structure helps your visitors.
+
+171
+00:14:38,672 --> 00:14:43,852
+And it helps search engines to
+understand how your content is organised.
+
+172
+00:14:49,320 --> 00:14:53,403
+Two important concepts are
+often confused: UX and UI.
+
+173
+00:14:53,403 --> 00:14:58,487
+UX stands for user experience. It
+describes the overall experience
+
+174
+00:14:58,487 --> 00:15:03,341
+that a person has with a website.
+UI stands for user interface.
+
+175
+00:15:03,341 --> 00:15:09,060
+These are the visual and interactive
+elements, that people see and use.
+
+176
+00:15:10,928 --> 00:15:14,785
+Think of a door. The colour and
+the handle are the interface.
+
+177
+00:15:14,785 --> 00:15:17,504
+But do you know whether to push or to pull?
+
+178
+00:15:17,504 --> 00:15:21,106
+And does the door open
+easily? That's the experience.
+
+179
+00:15:22,973 --> 00:15:28,711
+A good user experience makes it easy
+for visitors to complete their tasks.
+
+180
+00:15:29,611 --> 00:15:33,500
+To understand the offer.
+To navigate between pages.
+
+181
+00:15:33,500 --> 00:15:37,639
+To find important information.
+To read the content.
+
+182
+00:15:38,539 --> 00:15:43,760
+To use the forms. To complete a
+purchase. And to contact the business.
+
+183
+00:15:45,627 --> 00:15:51,329
+Let's test it. This is the old website of
+a small repair company. My task is simple:
+
+184
+00:15:51,329 --> 00:15:54,520
+I want to book a plumber.
+I see a welcome text.
+
+185
+00:15:54,520 --> 00:15:57,575
+But it doesn't tell me what the company does.
+
+186
+00:15:57,575 --> 00:16:02,373
+There are eleven menu items, and
+some of them mean almost the same.
+
+187
+00:16:03,618 --> 00:16:07,981
+I open services. The text is
+small and grey. I try solutions.
+
+188
+00:16:07,981 --> 00:16:13,881
+And I still can't find a phone number.
+Most visitors wouldn't search this long.
+
+189
+00:16:17,348 --> 00:16:22,514
+And this is the improved version. The
+headline says what the company does,
+
+190
+00:16:22,514 --> 00:16:27,889
+and where. The menu has four clear items.
+The phone number is always visible.
+
+191
+00:16:27,889 --> 00:16:31,211
+And there's one strong button: book a visit.
+
+192
+00:16:32,456 --> 00:16:38,871
+I click on it, and the form asks for only
+three things. Done. The task is complete.
+
+193
+00:16:42,338 --> 00:16:46,736
+What made the interface better?
+Five things. Clear navigation.
+
+194
+00:16:46,736 --> 00:16:49,574
+Readable typography. Consistent colours.
+
+195
+00:16:49,574 --> 00:16:54,789
+Enough space between the elements.
+And buttons that look like buttons.
+
+196
+00:16:56,657 --> 00:17:01,269
+Try the five-second test. Show
+somebody the homepage for five seconds,
+
+197
+00:17:01,269 --> 00:17:04,827
+and then close it. Now ask:
+what does this company do?
+
+198
+00:17:04,827 --> 00:17:08,121
+Who is it for? And what
+could you do on this page?
+
+199
+00:17:08,121 --> 00:17:13,577
+If the answers are wrong, don't change
+the colours. Rewrite the headline first.
+
+200
+00:17:15,444 --> 00:17:20,664
+Good design also includes everyone.
+Use strong contrast between the text
+
+201
+00:17:20,664 --> 00:17:25,595
+and the background. Describe important
+images with alternative text.
+
+202
+00:17:25,595 --> 00:17:27,770
+Give every form field a label.
+
+203
+00:17:27,770 --> 00:17:31,935
+And check that the page works
+with the keyboard alone.
+
+204
+00:17:32,835 --> 00:17:38,046
+Free tools, such as WAVE, can show
+you common accessibility problems.
+
+205
+00:17:39,913 --> 00:17:43,607
+You can run a small user
+test, almost without a budget.
+
+206
+00:17:43,607 --> 00:17:48,375
+Ask five people who don't know the
+website. Give each of them one task.
+
+207
+00:17:48,375 --> 00:17:52,941
+For example: find the price of a
+repair. Then stay quiet, and watch.
+
+208
+00:17:52,941 --> 00:17:56,952
+Where they hesitate, you've
+found your next improvement.
+
+209
+00:17:58,820 --> 00:18:04,586
+Remember, a visually attractive website
+is not necessarily a useful website.
+
+210
+00:18:04,586 --> 00:18:09,388
+Good UX, plus clear UI, creates
+a better website experience.
+
+211
+00:18:14,856 --> 00:18:19,755
+People use websites on many
+different devices. Desktops, laptops,
+
+212
+00:18:19,755 --> 00:18:21,564
+tablets and smartphones.
+
+213
+00:18:21,564 --> 00:18:27,466
+Responsive web design allows the layout
+to adapt to the size of the screen.
+
+214
+00:18:29,334 --> 00:18:33,957
+Let's see it in the browser. This
+is the website of Maria's Kitchen,
+
+215
+00:18:33,957 --> 00:18:37,560
+our fictional restaurant.
+I open the developer tools,
+
+216
+00:18:37,560 --> 00:18:42,025
+in the device mode. Now I can
+change the size of the viewport.
+
+217
+00:18:43,270 --> 00:18:47,721
+First, a tablet. The three columns
+become two. And now a phone.
+
+218
+00:18:47,721 --> 00:18:51,396
+There's only one column,
+the menu is behind an icon,
+
+219
+00:18:51,396 --> 00:18:53,869
+and the button stays at the bottom.
+
+220
+00:18:53,869 --> 00:18:58,782
+It's the same page, and the same
+content. Only the layout changes.
+
+221
+00:19:02,250 --> 00:19:06,161
+A mobile-friendly website
+should provide six things.
+
+222
+00:19:07,061 --> 00:19:12,457
+Readable text. Buttons that are large
+enough for a thumb. Easy navigation.
+
+223
+00:19:13,357 --> 00:19:17,782
+Images that fit the screen.
+Forms that are easy to complete.
+
+224
+00:19:17,782 --> 00:19:20,981
+And no unnecessary horizontal scrolling.
+
+225
+00:19:22,849 --> 00:19:25,620
+What happens without responsive design?
+
+226
+00:19:25,620 --> 00:19:30,879
+This is the old version of the same
+website, on a phone. The text is tiny.
+
+227
+00:19:30,879 --> 00:19:36,601
+I want to read one sentence, so I have
+to scroll to the side. And back again.
+
+228
+00:19:37,846 --> 00:19:43,220
+And where is the order button? It's far
+away on the right, outside the screen.
+
+229
+00:19:43,220 --> 00:19:49,257
+A hungry customer won't wait. So mobile
+usability is not simply a design preference.
+
+230
+00:19:52,725 --> 00:19:57,678
+Many designers begin with the smallest
+screen. This is called mobile first.
+
+231
+00:19:57,678 --> 00:20:01,442
+There's only room for the
+essential things: one headline,
+
+232
+00:20:01,442 --> 00:20:06,329
+one picture and one button. So you
+have to decide what's really important.
+
+233
+00:20:06,329 --> 00:20:09,882
+And when the screen gets
+larger, you can add more.
+
+234
+00:20:11,749 --> 00:20:15,341
+One warning. The device
+mode is only a simulation.
+
+235
+00:20:15,341 --> 00:20:19,077
+It doesn't show you a weak
+connection, an old phone,
+
+236
+00:20:19,077 --> 00:20:22,345
+or a thumb that covers half of the screen.
+
+237
+00:20:23,245 --> 00:20:27,122
+So always test important
+pages on a real phone, too.
+
+238
+00:20:27,122 --> 00:20:31,995
+Open the page, find the offer,
+and complete the form yourself.
+
+239
+00:20:37,463 --> 00:20:42,370
+Website performance is another
+important part of digital marketing.
+
+240
+00:20:42,370 --> 00:20:46,544
+Visitors expect a page to
+load, and to respond, smoothly.
+
+241
+00:20:46,544 --> 00:20:52,580
+A slow website creates frustration, and
+makes important actions more difficult.
+
+242
+00:20:54,447 --> 00:20:58,866
+Here are two versions of the same
+shop page. The first one is slow.
+
+243
+00:20:58,866 --> 00:21:02,626
+I click, and I wait. The images
+appear one after another.
+
+244
+00:21:02,626 --> 00:21:06,372
+And the text jumps down,
+while I'm trying to read it.
+
+245
+00:21:07,617 --> 00:21:12,779
+Now the optimised version, on the same
+connection. I click. And it's there.
+
+246
+00:21:12,779 --> 00:21:17,709
+The content is the same. The
+difference is the technology behind it.
+
+247
+00:21:21,177 --> 00:21:25,265
+What makes a website slow?
+Here are seven common reasons.
+
+248
+00:21:26,165 --> 00:21:30,222
+Large image files. Unoptimised
+JavaScript and CSS.
+
+249
+00:21:30,222 --> 00:21:35,096
+Poor hosting configuration.
+Too many third-party scripts.
+
+250
+00:21:35,996 --> 00:21:40,363
+Unnecessary plugins. Slow server
+responses. And poor caching,
+
+251
+00:21:40,363 --> 00:21:46,053
+which means that the browser has to
+download the same files again and again.
+
+252
+00:21:47,921 --> 00:21:52,723
+Let's do a quick calculation. A photo
+straight from the camera can have six
+
+253
+00:21:52,723 --> 00:21:58,101
+megabytes. On a connection with ten megabits
+per second, that's almost five seconds,
+
+254
+00:21:58,101 --> 00:22:03,095
+for one single picture. The same photo,
+in the right size and a modern format,
+
+255
+00:22:03,095 --> 00:22:08,147
+may have a tenth of a megabyte. Now it
+takes less than a tenth of a second.
+
+256
+00:22:10,015 --> 00:22:15,592
+Google describes important parts of
+the page experience with three metrics:
+
+257
+00:22:15,592 --> 00:22:19,608
+the Core Web Vitals. Largest
+Contentful Paint, or LCP.
+
+258
+00:22:19,608 --> 00:22:24,888
+Interaction to Next Paint, or INP.
+And Cumulative Layout Shift, or CLS.
+
+259
+00:22:24,888 --> 00:22:28,335
+Let's translate them into simple questions.
+
+260
+00:22:30,203 --> 00:22:33,351
+LCP asks: when can I see the main content?
+
+261
+00:22:33,351 --> 00:22:39,347
+It measures how long it takes, until the
+largest image or text block is visible.
+
+262
+00:22:39,347 --> 00:22:43,195
+A good value is two point
+five seconds, or less.
+
+263
+00:22:45,062 --> 00:22:48,428
+INP asks: does the page
+react, when I touch it?
+
+264
+00:22:48,428 --> 00:22:53,727
+It measures how quickly the page
+responds to clicks, taps and key presses.
+
+265
+00:22:53,727 --> 00:22:57,558
+A good value is two hundred
+milliseconds, or less.
+
+266
+00:22:59,425 --> 00:23:05,039
+And CLS asks: does the page stay still?
+It measures how much the content moves
+
+267
+00:23:05,039 --> 00:23:09,430
+unexpectedly. You know the
+situation: you want to tap a link,
+
+268
+00:23:09,430 --> 00:23:13,820
+an image loads above it, and
+suddenly you tap something else.
+
+269
+00:23:13,820 --> 00:23:16,950
+A good value is zero point one, or less.
+
+270
+00:23:18,817 --> 00:23:22,881
+Now let's measure. Google's
+free tool, PageSpeed Insights,
+
+271
+00:23:22,881 --> 00:23:28,136
+uses a test engine called Lighthouse.
+The same engine is built into Chrome.
+
+272
+00:23:28,136 --> 00:23:32,340
+I open the developer tools, and
+choose the Lighthouse panel.
+
+273
+00:23:32,340 --> 00:23:36,724
+I select mobile, and performance.
+And I start the analysis.
+
+274
+00:23:37,969 --> 00:23:41,729
+Here is the report for the
+slow page. The score is low.
+
+275
+00:23:41,729 --> 00:23:47,037
+These are the metrics, and below, the
+tool explains what we could improve.
+
+276
+00:23:48,282 --> 00:23:51,482
+And this is the report for the optimised page.
+
+277
+00:23:51,482 --> 00:23:55,835
+The score is much better,
+although the content is the same.
+
+278
+00:23:59,303 --> 00:24:03,033
+PageSpeed Insights can
+show you two kinds of data.
+
+279
+00:24:03,033 --> 00:24:08,778
+Field data comes from real Chrome users,
+over the previous twenty-eight days.
+
+280
+00:24:08,778 --> 00:24:13,355
+Lab data comes from one test,
+under controlled conditions.
+
+281
+00:24:14,255 --> 00:24:18,874
+INP needs real interactions, so
+you'll find it in the field data.
+
+282
+00:24:18,874 --> 00:24:23,421
+And a small website may not have
+enough visitors for field data.
+
+283
+00:24:23,421 --> 00:24:25,944
+Then you work with the lab data.
+
+284
+00:24:27,812 --> 00:24:32,885
+So what is different on the optimised
+page? The images have the right size,
+
+285
+00:24:32,885 --> 00:24:37,755
+and a modern format. Every image has
+a reserved space, so nothing jumps.
+
+286
+00:24:37,755 --> 00:24:43,166
+Scripts that nobody needs are gone. And
+the browser may keep files in its cache.
+
+287
+00:24:43,166 --> 00:24:46,933
+These four steps are a good
+start for many websites.
+
+288
+00:24:48,800 --> 00:24:53,849
+But be careful with promises. Scores
+vary with the device, the network,
+
+289
+00:24:53,849 --> 00:24:59,467
+the page and the test conditions. So test
+several times, and compare the trend.
+
+290
+00:24:59,467 --> 00:25:04,979
+And never tell a client that a certain
+score guarantees rankings or sales.
+
+291
+00:25:10,446 --> 00:25:15,536
+A landing page is a web page,
+designed around a specific campaign,
+
+292
+00:25:15,536 --> 00:25:19,778
+or one conversion objective.
+A homepage has many doors.
+
+293
+00:25:19,778 --> 00:25:24,193
+A landing page has one. It
+focuses on one main action.
+
+294
+00:25:26,061 --> 00:25:28,767
+That action might be one of these.
+
+295
+00:25:29,667 --> 00:25:34,816
+Requesting a consultation. Downloading
+a guide. Registering for a course.
+
+296
+00:25:34,816 --> 00:25:40,074
+Purchasing a product. Booking an
+appointment. Or submitting an enquiry.
+
+297
+00:25:41,941 --> 00:25:47,037
+Let's look at a complete example. Our
+agency offers a free website check.
+
+298
+00:25:47,037 --> 00:25:51,295
+Number one: a clear headline.
+It communicates the main offer.
+
+299
+00:25:51,295 --> 00:25:56,111
+Number two: the value proposition.
+It explains why the offer matters.
+
+300
+00:25:56,111 --> 00:26:00,409
+Number three: the benefits.
+How does it help the customer?
+
+301
+00:26:01,654 --> 00:26:06,333
+Number four: trust elements. For
+example testimonials, reviews,
+
+302
+00:26:06,333 --> 00:26:11,607
+credentials or case studies. This
+one is only a sample. On a real page,
+
+303
+00:26:11,607 --> 00:26:15,469
+it must be genuine. Number
+five: the call to action.
+
+304
+00:26:15,469 --> 00:26:18,244
+It clearly says what happens next.
+
+305
+00:26:19,489 --> 00:26:24,089
+Number six: the form. It only has
+the fields that we really need.
+
+306
+00:26:24,089 --> 00:26:29,930
+And number seven: supporting information.
+These answers remove the last doubts.
+
+307
+00:26:33,398 --> 00:26:38,367
+Let's improve two calls to action.
+Submit says nothing about the result.
+
+308
+00:26:38,367 --> 00:26:42,716
+Get my free website check is much
+clearer. Click here is vague.
+
+309
+00:26:42,716 --> 00:26:46,029
+See prices and packages
+tells me what I'll find.
+
+310
+00:26:46,029 --> 00:26:49,592
+A good button completes
+the sentence: I want to.
+
+311
+00:26:51,459 --> 00:26:54,430
+The landing page must also match the advert.
+
+312
+00:26:54,430 --> 00:26:57,400
+If the advert promises a free website check,
+
+313
+00:26:57,400 --> 00:27:00,438
+then the headline should repeat that promise.
+
+314
+00:27:00,438 --> 00:27:03,476
+If people land on a general homepage instead,
+
+315
+00:27:03,476 --> 00:27:07,101
+they have to search again.
+And many of them won't.
+
+316
+00:27:08,968 --> 00:27:13,091
+What about the form? Every
+additional field is a small obstacle.
+
+317
+00:27:13,091 --> 00:27:16,891
+Do you really need the company
+size, and the date of birth?
+
+318
+00:27:16,891 --> 00:27:22,044
+Ask for what you need for the next step.
+The rest can wait for the conversation.
+
+319
+00:27:22,044 --> 00:27:25,385
+And tell people what
+happens after they send it.
+
+320
+00:27:27,253 --> 00:27:30,701
+And after the form? Don't
+waste the thank you page.
+
+321
+00:27:30,701 --> 00:27:35,433
+Confirm that the message has arrived.
+Say what happens next, and when.
+
+322
+00:27:35,433 --> 00:27:38,408
+Offer one useful thing, for example a guide.
+
+323
+00:27:38,408 --> 00:27:44,336
+And use this page to measure the conversion.
+If somebody sees it, the form was sent.
+
+324
+00:27:46,204 --> 00:27:50,976
+To see whether a landing page works,
+calculate the conversion rate.
+
+325
+00:27:50,976 --> 00:27:56,246
+Suppose that four hundred people visit
+the page, and twenty send the form.
+
+326
+00:27:56,246 --> 00:27:59,843
+Twenty divided by four
+hundred is five percent.
+
+327
+00:28:00,743 --> 00:28:04,985
+Now change one thing, for example
+the headline, and compare.
+
+328
+00:28:04,985 --> 00:28:11,174
+But with small numbers, be patient. A few
+enquiries more or less can be pure chance.
+
+329
+00:28:13,041 --> 00:28:18,331
+A landing page should focus on
+customer needs, clarity and usability.
+
+330
+00:28:18,331 --> 00:28:23,412
+More design elements don't
+automatically create more customers.
+
+331
+00:28:28,879 --> 00:28:32,213
+Website content should
+give the right information,
+
+332
+00:28:32,213 --> 00:28:37,215
+at each stage of the customer journey.
+First: do you understand my problem?
+
+333
+00:28:37,215 --> 00:28:42,466
+Then: can you solve it? Can I trust
+you? And finally: what do I have to do?
+
+334
+00:28:44,333 --> 00:28:49,370
+Let's build a service page, block
+by block. One, the service headline.
+
+335
+00:28:49,370 --> 00:28:51,385
+Two, the customer's problem.
+
+336
+00:28:51,385 --> 00:28:56,097
+Three, the explanation of the
+service. Four, the key benefits.
+
+337
+00:28:57,342 --> 00:29:01,421
+Five, the process. People
+want to know what will happen.
+
+338
+00:29:01,421 --> 00:29:04,772
+Six, relevant proof, or examples of your work.
+
+339
+00:29:04,772 --> 00:29:10,048
+Seven, frequently asked questions.
+And eight, a clear call to action.
+
+340
+00:29:11,293 --> 00:29:14,038
+Now we scroll through the page once more.
+
+341
+00:29:14,038 --> 00:29:18,305
+Each block answers the next
+question in the customer's mind.
+
+342
+00:29:21,772 --> 00:29:27,308
+A product page has a different structure.
+This is our demonstration plant shop.
+
+343
+00:29:27,308 --> 00:29:32,283
+The product name. High-quality images.
+The price, and the availability.
+
+344
+00:29:32,283 --> 00:29:35,616
+The add to basket button. And a description.
+
+345
+00:29:36,861 --> 00:29:41,876
+Then the specifications, such as
+the size. The delivery information.
+
+346
+00:29:41,876 --> 00:29:46,522
+And customer reviews. These are
+samples, for the demonstration.
+
+347
+00:29:46,522 --> 00:29:49,943
+A real shop must only show genuine reviews.
+
+348
+00:29:53,410 --> 00:29:58,576
+The headline is the most important line
+on the page. Here's a simple formula.
+
+349
+00:29:58,576 --> 00:30:04,010
+What do you offer? For whom, or where?
+And what's special about it? Home repairs,
+
+350
+00:30:04,010 --> 00:30:09,896
+in Bristol, within forty-eight hours. It
+isn't poetry. But everybody understands it.
+
+351
+00:30:11,763 --> 00:30:15,712
+And how should you write? Use
+the words of your customers.
+
+352
+00:30:15,712 --> 00:30:18,504
+Put the most important information first.
+
+353
+00:30:18,504 --> 00:30:22,635
+Keep paragraphs short. And
+replace big claims with facts.
+
+354
+00:30:23,535 --> 00:30:25,336
+We're the best is a claim.
+
+355
+00:30:25,336 --> 00:30:30,021
+We answer within one working day
+is a fact, if you really do it.
+
+356
+00:30:31,889 --> 00:30:37,103
+A good page answers questions, and helps
+people to make an informed decision.
+
+357
+00:30:37,103 --> 00:30:41,958
+If it isn't useful for the reader,
+it isn't useful for the business.
+
+358
+00:30:47,426 --> 00:30:49,449
+Let's apply what we've learned.
+
+359
+00:30:49,449 --> 00:30:53,495
+Imagine that you're auditing a
+website for a potential client:
+
+360
+00:30:53,495 --> 00:30:56,301
+the fictional company Harbour Home Repairs.
+
+361
+00:30:56,301 --> 00:30:59,488
+Here is our checklist, with twelve questions.
+
+362
+00:31:01,355 --> 00:31:06,578
+Two things before we start. Ask the
+client for the main goal of the website.
+
+363
+00:31:06,578 --> 00:31:12,281
+Otherwise, you can't judge what's important.
+And ask for permission before you send
+
+364
+00:31:12,281 --> 00:31:18,235
+test forms, or use special tools. For the
+public pages, a normal browser is enough.
+
+365
+00:31:20,102 --> 00:31:25,429
+One. Is the website secure, with
+HTTPS? The browser says, not secure.
+
+366
+00:31:25,429 --> 00:31:31,701
+That's our first finding. Two. Is the
+domain working correctly? Yes, it opens.
+
+367
+00:31:32,946 --> 00:31:38,678
+Three. Is the homepage clear? The headline
+only says welcome. That's not enough.
+
+368
+00:31:38,678 --> 00:31:43,622
+Four. Is the navigation easy to use?
+Eleven items are too many. Five.
+
+369
+00:31:43,622 --> 00:31:49,389
+Are the services easy to find? I find
+a long text, but no list and no prices.
+
+370
+00:31:50,634 --> 00:31:56,239
+Six. Is the website mobile-friendly?
+No. The page is wider than the phone.
+
+371
+00:31:59,707 --> 00:32:03,656
+Seven. Do important pages load
+smoothly? We run the test,
+
+372
+00:32:03,656 --> 00:32:08,505
+and the report shows problems. Eight.
+Are the calls to action visible?
+
+373
+00:32:08,505 --> 00:32:13,701
+There's only a small link, at the very
+bottom. Nine. Are the forms working?
+
+374
+00:32:13,701 --> 00:32:19,217
+We send a test. An error. So this company
+may be losing enquiries right now.
+
+375
+00:32:20,462 --> 00:32:25,623
+Ten. Is the contact information easy
+to find? No, only in small letters,
+
+376
+00:32:25,623 --> 00:32:29,852
+below the form. Eleven. Are
+essential SEO elements present?
+
+377
+00:32:29,852 --> 00:32:36,123
+We look at the source code. The title is
+just home, and there's no meta description.
+
+378
+00:32:37,368 --> 00:32:42,623
+And twelve. Is the tracking configured?
+We can't see any analytics code here.
+
+379
+00:32:42,623 --> 00:32:46,968
+But ask the client for access,
+before you draw a conclusion.
+
+380
+00:32:50,436 --> 00:32:56,086
+Now we have our findings. But an audit
+is not simply a list of technical errors.
+
+381
+00:32:56,086 --> 00:32:58,770
+We set priorities, with two questions.
+
+382
+00:32:58,770 --> 00:33:04,601
+How strong is the impact on visitors and
+the business? And how much work is it?
+
+383
+00:33:05,501 --> 00:33:10,298
+The broken form comes first: high
+impact, and probably little work.
+
+384
+00:33:10,298 --> 00:33:15,239
+Then HTTPS, and the headline. The
+mobile layout is just as important,
+
+385
+00:33:15,239 --> 00:33:20,143
+but it needs more time. And a new
+colour for the footer can wait.
+
+386
+00:33:22,010 --> 00:33:27,309
+Write each recommendation so that the
+client understands it. The finding:
+
+387
+00:33:27,309 --> 00:33:33,189
+the enquiry form shows an error. The
+effect: interested people can't contact you.
+
+388
+00:33:33,189 --> 00:33:35,802
+The recommendation: repair the form,
+
+389
+00:33:35,802 --> 00:33:40,334
+and send a test enquiry every
+week. And the priority: high.
+
+390
+00:33:42,202 --> 00:33:47,416
+Your report should explain how each
+improvement supports the marketing objectives.
+
+391
+00:33:47,416 --> 00:33:52,244
+That's the difference between a list
+of errors, and professional advice.
+
+392
+00:33:57,711 --> 00:34:02,166
+Let's summarise today's lesson.
+We learned what websites are,
+
+393
+00:34:02,166 --> 00:34:08,008
+and how domains, DNS and hosting work.
+We explored website types and structures,
+
+394
+00:34:08,008 --> 00:34:12,493
+user experience and user
+interface, and responsive design.
+
+395
+00:34:13,053 --> 00:34:16,802
+We also discussed performance
+and Core Web Vitals,
+
+396
+00:34:16,802 --> 00:34:19,901
+landing pages and conversion elements.
+
+397
+00:34:21,275 --> 00:34:25,440
+Most importantly: a website
+should support the wider business,
+
+398
+00:34:25,440 --> 00:34:27,503
+and the marketing strategy.
+
+399
+00:34:28,878 --> 00:34:33,379
+In your assignment, you'll conduct
+a professional website audit.
+
+400
+00:34:33,379 --> 00:34:38,653
+Choose one real business website, or
+use a fictional demonstration website.
+
+401
+00:34:38,653 --> 00:34:42,099
+Then find opportunities
+to improve its structure,
+
+402
+00:34:42,099 --> 00:34:45,796
+usability, performance
+and conversion experience.
+
+403
+00:34:47,170 --> 00:34:51,340
+Your report needs thirteen
+sections. Start with the basics:
+
+404
+00:34:51,340 --> 00:34:55,792
+the web address and the business,
+the purpose and the audience,
+
+405
+00:34:55,792 --> 00:35:00,598
+and your first technical observations.
+Then evaluate the experience:
+
+406
+00:35:00,598 --> 00:35:05,018
+the homepage, the navigation,
+UX and UI, mobile, and speed.
+
+407
+00:35:05,578 --> 00:35:09,875
+Next, the conversion: the landing
+page, the calls to action,
+
+408
+00:35:09,875 --> 00:35:12,668
+and the content structure. And finally,
+
+409
+00:35:12,668 --> 00:35:16,356
+write ten recommendations,
+each with a priority.
+
+410
+00:35:17,730 --> 00:35:23,067
+These tools will help you. PageSpeed
+Insights. Chrome's developer tools.
+
+411
+00:35:23,067 --> 00:35:28,256
+Lighthouse. Browser-based mobile
+testing. And WAVE, for accessibility.
+
+412
+00:35:28,256 --> 00:35:31,739
+Submit your report as a
+PDF, or in Google Docs,
+
+413
+00:35:31,739 --> 00:35:34,732
+with screenshots and recommendations.
+
+414
+00:35:36,106 --> 00:35:38,059
+We'll look at six things.
+
+415
+00:35:38,619 --> 00:35:42,004
+Your understanding of website fundamentals.
+
+416
+00:35:42,004 --> 00:35:48,080
+The quality of your UX and UI evaluation.
+The mobile usability assessment.
+
+417
+00:35:48,640 --> 00:35:50,858
+Your performance observations.
+
+418
+00:35:50,858 --> 00:35:55,768
+Your conversion recommendations.
+And the clarity of the report.
+
+419
+00:35:57,142 --> 00:36:02,598
+In the next lesson, we'll explore website
+platforms and content management systems,
+
+420
+00:36:02,598 --> 00:36:06,857
+including WordPress, and other
+website-building technologies.
+
+421
+00:36:08,232 --> 00:36:11,737
+Thank you for watching. I'll
+see you in the next lesson.

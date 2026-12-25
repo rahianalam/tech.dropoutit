@@ -15,6 +15,7 @@
 | 2.2 Market Research, Competitor Analysis and Customer Insights (30:16, 1080p) | [dm-masterclass-lesson-2-2.mp4](lesson-2-2/dm-masterclass-lesson-2-2.mp4) | [lesson-2-2.srt](lesson-2-2/lesson-2-2.srt) (also burned in) | [CREDITS.md](lesson-2-2/CREDITS.md) |
 | 2.3 Marketing Goals, KPIs and SMART Objectives (32:27, 1080p) | [dm-masterclass-lesson-2-3.mp4](lesson-2-3/dm-masterclass-lesson-2-3.mp4) | [lesson-2-3.srt](lesson-2-3/lesson-2-3.srt) (also burned in) | [CREDITS.md](lesson-2-3/CREDITS.md) |
 | 2.4 Developing a Complete Digital Marketing Strategy (37:23, 1080p) | [dm-masterclass-lesson-2-4.mp4](lesson-2-4/dm-masterclass-lesson-2-4.mp4) | [lesson-2-4.srt](lesson-2-4/lesson-2-4.srt) (also burned in) | [CREDITS.md](lesson-2-4/CREDITS.md) |
+| 2.5 Website Fundamentals – Building a High-Converting Website (36:28, 1080p) | [dm-masterclass-lesson-2-5.mp4](lesson-2-5/dm-masterclass-lesson-2-5.mp4) | [lesson-2-5.srt](lesson-2-5/lesson-2-5.srt) (also burned in) | [CREDITS.md](lesson-2-5/CREDITS.md) |
 
 The videos are in git only so that they have a public link while the server is offline. GitHub refuses files over 100 MB and every video stays in the history, so once the server is running, upload lessons through the admin panel (server storage) instead.
 
@@ -33,5 +34,7 @@ Each lesson has a folder in `studio/lessons/`; everything else is shared, so the
 6. `web.sh <master.mp4> <out.mp4>` makes the small copy that goes into this folder and the app (about 1.6 MB a minute, still 1080p). Keep the master outside git.
 
 A Bangla version (`lessons/1-8-bn/`) reuses the original's `shots.js` through `"shots"` in its `film.json`. Its `script.py` has the same shots and the same number of `{}` marks, `bn.txt` translates the text on screen, and `tts_bn.py` speaks it (Coqui VITS `bn/custom/vits-male`, exported to ONNX). Key marketing terms stay in English on screen and in the subtitles.
+
+Screen recordings (lesson 2.5): `demo-sites/` serves nine fictional websites on this computer (`certs.sh`, `prep.py`, then `server.cjs`), and `recorder/run.cjs <screen number> <recording>...` films them in a real Chrome window with a real pointer, at the cue times of the lesson. `recorder/tools.cjs` holds the recordings with developer tools and Lighthouse. The frames go to `build/<id>/rec/`; `REC(...)` in `shots.js` places them.
 
 The scripts expect the Kokoro model files in `studio/tts/`, the Lucide icons in `studio/icons/`, the photos in `studio/photos/` and the Open Images lists in `studio/oi/`. These are downloads and are not in git.
