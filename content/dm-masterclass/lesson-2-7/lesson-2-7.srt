@@ -1,0 +1,1982 @@
+1
+00:00:01,600 --> 00:00:03,989
+Imagine two website developers.
+
+2
+00:00:03,989 --> 00:00:10,096
+The first developer starts to design
+immediately. No questions, and no plan.
+
+3
+00:00:11,963 --> 00:00:15,265
+The client sees the result,
+and asks for changes.
+
+4
+00:00:15,265 --> 00:00:20,521
+Where is the page for our main service?
+Why is the contact form at the bottom?
+
+5
+00:00:20,521 --> 00:00:26,027
+Can we add a shop? Every answer means
+that finished work has to be done again.
+
+6
+00:00:27,895 --> 00:00:30,660
+The second developer starts differently.
+
+7
+00:00:30,660 --> 00:00:35,777
+First, they discuss the business
+requirements. Then they create a sitemap,
+
+8
+00:00:35,777 --> 00:00:40,728
+and then a wireframe. The design
+comes later, when everybody agrees.
+
+9
+00:00:42,596 --> 00:00:45,757
+Which project is more
+likely to stay organised,
+
+10
+00:00:45,757 --> 00:00:49,389
+and to meet the needs of the
+business? The second one.
+
+11
+00:00:49,389 --> 00:00:55,155
+Changing a box in a plan takes seconds.
+Changing a finished website can take days.
+
+12
+00:00:58,172 --> 00:01:02,759
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+13
+00:01:08,977 --> 00:01:11,398
+This is Module 2, Lesson 2.7.
+
+14
+00:01:11,398 --> 00:01:16,324
+Website planning, wireframes
+and landing page structure.
+
+15
+00:01:20,791 --> 00:01:25,808
+In this lesson, we'll plan a website,
+from the first question to the finished
+
+16
+00:01:25,808 --> 00:01:30,369
+structure. You'll define goals and
+user actions. We'll draw a sitemap,
+
+17
+00:01:30,369 --> 00:01:35,711
+starting with an empty page. We'll build
+a homepage wireframe, section by section.
+
+18
+00:01:35,711 --> 00:01:40,001
+And we'll look at landing pages,
+on a computer and on a phone.
+
+19
+00:01:40,901 --> 00:01:42,822
+One note about the screens.
+
+20
+00:01:42,822 --> 00:01:46,950
+The drawing tool that you'll
+see is the real diagrams.net.
+
+21
+00:01:46,950 --> 00:01:50,617
+The businesses and their
+websites are fictional.
+
+22
+00:01:56,084 --> 00:02:00,653
+Website planning means that you
+decide what a website should do,
+
+23
+00:02:00,653 --> 00:02:06,328
+before anybody designs or programs it.
+And every plan starts with questions.
+
+24
+00:02:08,196 --> 00:02:12,623
+Let's go through eight questions,
+that you should ask every client.
+
+25
+00:02:12,623 --> 00:02:15,597
+One: what is the main purpose of the website?
+
+26
+00:02:15,597 --> 00:02:21,214
+Two: who is the target audience? Three:
+which products or services will be presented?
+
+27
+00:02:21,214 --> 00:02:24,437
+Four: what should visitors do on the website?
+
+28
+00:02:26,305 --> 00:02:31,785
+Five: which pages are required? Six: which
+integrations and functions are needed?
+
+29
+00:02:31,785 --> 00:02:35,370
+For example, a booking
+calendar, or a payment system.
+
+30
+00:02:35,370 --> 00:02:38,482
+Seven: who will manage and update the content?
+
+31
+00:02:38,482 --> 00:02:41,980
+And eight: what is the
+budget, and the timeline?
+
+32
+00:02:43,847 --> 00:02:48,983
+Listen carefully to the answers. We need
+a modern website. That's not a purpose.
+
+33
+00:02:48,983 --> 00:02:53,348
+So ask again: what should be
+different, six months after the launch?
+
+34
+00:02:53,348 --> 00:02:56,172
+We want more enquiries from local companies.
+
+35
+00:02:56,172 --> 00:02:59,375
+Now you have something that you can plan with.
+
+36
+00:03:01,243 --> 00:03:05,439
+Your questions are only the
+beginning. Collect some evidence, too.
+
+37
+00:03:05,439 --> 00:03:08,745
+Which pages of the old
+website do people really use?
+
+38
+00:03:08,745 --> 00:03:12,051
+Which questions does the
+sales team hear every week?
+
+39
+00:03:12,051 --> 00:03:15,103
+Which words do people
+type into a search engine?
+
+40
+00:03:15,103 --> 00:03:18,473
+And how do three competitors
+organise their websites?
+
+41
+00:03:18,473 --> 00:03:22,537
+You don't copy them. You learn
+what visitors already expect.
+
+42
+00:03:24,405 --> 00:03:29,778
+The answers take you through six stages.
+Requirements: what does the business need?
+
+43
+00:03:29,778 --> 00:03:33,338
+Objectives: what should the
+website achieve? Structure:
+
+44
+00:03:33,338 --> 00:03:37,805
+which pages, in which order? Wireframe:
+what goes where on each page?
+
+45
+00:03:37,805 --> 00:03:41,809
+Design: how does it look? And
+development: now it's built.
+
+46
+00:03:43,677 --> 00:03:48,390
+The order matters. If you change the
+structure during the first stages,
+
+47
+00:03:48,390 --> 00:03:52,439
+you move a few boxes. If you
+change it after the development,
+
+48
+00:03:52,439 --> 00:03:57,203
+you may have to change the menu,
+the texts, the design and the code.
+
+49
+00:03:59,070 --> 00:04:03,196
+And here's a common mistake. I
+like blue. I like big sliders.
+
+50
+00:04:03,196 --> 00:04:07,052
+Put my favourite photo at the
+top. That's personal taste.
+
+51
+00:04:07,052 --> 00:04:11,922
+A plan is based on business requirements,
+and on the needs of the users.
+
+52
+00:04:11,922 --> 00:04:17,651
+Ask one question about every idea: does
+it help our visitors to reach their goal?
+
+53
+00:04:19,519 --> 00:04:24,671
+Write everything down in a short planning
+document. One page is often enough.
+
+54
+00:04:24,671 --> 00:04:28,820
+The purpose, the audience, the
+main action, the list of pages,
+
+55
+00:04:28,820 --> 00:04:32,969
+the functions, the responsibilities,
+the budget and the dates.
+
+56
+00:04:32,969 --> 00:04:37,971
+When the client has approved it, you
+can always come back to this page.
+
+57
+00:04:43,438 --> 00:04:48,747
+Different websites have different goals.
+A local business may want enquiries.
+
+58
+00:04:48,747 --> 00:04:53,711
+An ecommerce store wants purchases.
+A portfolio should lead to a request
+
+59
+00:04:53,711 --> 00:04:59,683
+for a quotation. And an education platform
+wants students to register for a course.
+
+60
+00:05:01,551 --> 00:05:05,696
+So we connect three things. The
+website goal, the user action,
+
+61
+00:05:05,696 --> 00:05:09,440
+and the conversion. The goal
+is what the business wants.
+
+62
+00:05:09,440 --> 00:05:15,306
+The action is what the visitor does. And
+the conversion is the action that we count.
+
+63
+00:05:17,173 --> 00:05:22,018
+Here's an example. The goal of an
+agency: more qualified enquiries.
+
+64
+00:05:22,018 --> 00:05:27,080
+The user action: a visitor fills in
+the form for a free website audit.
+
+65
+00:05:27,080 --> 00:05:31,235
+The conversion: every form
+that was sent successfully.
+
+66
+00:05:33,103 --> 00:05:37,292
+And make the goal measurable,
+as we learned in Lesson 2.3.
+
+67
+00:05:37,292 --> 00:05:43,359
+More enquiries is only a direction. From
+ten to fifteen qualified enquiries a month,
+
+68
+00:05:43,359 --> 00:05:48,271
+within six months: that's a goal.
+These numbers are only an example.
+
+69
+00:05:48,271 --> 00:05:52,132
+Always start with the real
+figures of your client.
+
+70
+00:05:54,000 --> 00:05:57,428
+Now we separate primary and secondary actions.
+
+71
+00:05:57,428 --> 00:06:01,751
+A primary action is directly
+connected with the main goal.
+
+72
+00:06:01,751 --> 00:06:06,696
+Purchase a product. Book a
+consultation. Or submit a lead form.
+
+73
+00:06:08,563 --> 00:06:12,640
+A secondary action is a smaller
+step. Read a blog article.
+
+74
+00:06:12,640 --> 00:06:16,013
+View a case study. Or
+subscribe to a newsletter.
+
+75
+00:06:16,013 --> 00:06:21,605
+These visitors aren't ready yet. But
+they stay in contact with the business.
+
+76
+00:06:23,472 --> 00:06:28,466
+Every important page needs one primary
+action. Look at these two drawings.
+
+77
+00:06:28,466 --> 00:06:32,852
+On the left, five buttons have
+the same size and the same colour.
+
+78
+00:06:32,852 --> 00:06:37,373
+The visitor has to choose. On the
+right, there's one strong button,
+
+79
+00:06:37,373 --> 00:06:41,875
+and one quiet link. The page
+tells the visitor what comes next.
+
+80
+00:06:43,742 --> 00:06:48,136
+Decide now how each conversion
+will be recorded. A thank you page,
+
+81
+00:06:48,136 --> 00:06:51,665
+after the form was sent. A
+click on the phone number.
+
+82
+00:06:51,665 --> 00:06:55,726
+A completed payment. If you plan
+this before the development,
+
+83
+00:06:55,726 --> 00:06:59,971
+the developer can set up the
+measurement from the first day.
+
+84
+00:07:01,838 --> 00:07:05,867
+Write this down as a small
+table. For each important page,
+
+85
+00:07:05,867 --> 00:07:11,008
+note the visitor's question, the primary
+action, and the secondary action.
+
+86
+00:07:11,008 --> 00:07:13,092
+This table will help us later,
+
+87
+00:07:13,092 --> 00:07:17,648
+when we decide which sections
+and buttons the wireframe needs.
+
+88
+00:07:23,116 --> 00:07:27,219
+What is a sitemap? A sitemap is
+a visual plan of the website.
+
+89
+00:07:27,219 --> 00:07:31,371
+It shows which pages there
+are, and how they're connected.
+
+90
+00:07:33,239 --> 00:07:37,304
+Let's look at the sitemap of
+a digital marketing agency.
+
+91
+00:07:37,304 --> 00:07:42,893
+At the top is the homepage. On the second
+level, we have the main navigation.
+
+92
+00:07:42,893 --> 00:07:47,280
+About us, services, portfolio,
+resources, and contact us.
+
+93
+00:07:49,148 --> 00:07:54,842
+On the third level are the individual
+pages. Under services: SEO services,
+
+94
+00:07:54,842 --> 00:07:59,228
+website design, Google Ads
+and Meta Ads. Under portfolio:
+
+95
+00:07:59,228 --> 00:08:01,921
+case studies and previous projects.
+
+96
+00:08:01,921 --> 00:08:06,864
+And under resources: the blog,
+guides and marketing insights.
+
+97
+00:08:08,732 --> 00:08:12,139
+Why do we draw it? First,
+you see missing content.
+
+98
+00:08:12,139 --> 00:08:15,479
+Is there really no page
+for one of your services?
+
+99
+00:08:15,479 --> 00:08:21,271
+Second, you see pages that do the same job
+twice. Third, you can plan internal links,
+
+100
+00:08:21,271 --> 00:08:26,905
+that connect related pages. And fourth,
+the whole team gets one common picture.
+
+101
+00:08:28,773 --> 00:08:33,403
+How do you find the right pages?
+Start with a list of all the questions
+
+102
+00:08:33,403 --> 00:08:36,859
+that customers ask. Write
+each topic on a small card.
+
+103
+00:08:36,859 --> 00:08:42,271
+Then ask a few people to sort the cards
+into groups, and to give each group a name.
+
+104
+00:08:42,271 --> 00:08:44,554
+This method is called card sorting.
+
+105
+00:08:44,554 --> 00:08:49,760
+It shows you how your visitors think,
+and not how your company is organised.
+
+106
+00:08:51,627 --> 00:08:54,481
+Think about the depth of the structure, too.
+
+107
+00:08:54,481 --> 00:08:58,242
+Important pages should be easy
+to reach from the homepage.
+
+108
+00:08:58,242 --> 00:09:01,355
+If a service is hidden
+four or five levels deep,
+
+109
+00:09:01,355 --> 00:09:04,013
+visitors may give up before they find it.
+
+110
+00:09:04,013 --> 00:09:06,672
+So keep the structure as flat as you can,
+
+111
+00:09:06,672 --> 00:09:09,711
+without filling the menu with twenty items.
+
+112
+00:09:11,578 --> 00:09:15,714
+Not every page belongs in the
+main menu. The privacy policy,
+
+113
+00:09:15,714 --> 00:09:20,125
+the legal information and the job
+offers can go into the footer.
+
+114
+00:09:20,125 --> 00:09:23,364
+Use the main menu for
+the five to seven topics,
+
+115
+00:09:23,364 --> 00:09:29,222
+that matter most to your visitors. And write
+the footer links into your sitemap, too.
+
+116
+00:09:29,222 --> 00:09:32,505
+Otherwise, somebody will forget these pages.
+
+117
+00:09:34,372 --> 00:09:39,348
+And don't confuse two terms. A visual
+sitemap is a planning document,
+
+118
+00:09:39,348 --> 00:09:42,953
+for people. You draw it
+before the website exists.
+
+119
+00:09:42,953 --> 00:09:46,126
+An XML sitemap is a file for search engines.
+
+120
+00:09:46,126 --> 00:09:49,803
+It lists the web addresses
+of the finished website.
+
+121
+00:09:49,803 --> 00:09:53,226
+In the last lesson, we saw one in WordPress.
+
+122
+00:09:55,093 --> 00:09:58,940
+One more tip: use clear
+names. Solutions, discover,
+
+123
+00:09:58,940 --> 00:10:02,937
+or our world: nobody knows
+what's behind these words.
+
+124
+00:10:02,937 --> 00:10:08,165
+Services, prices, contact: everybody
+understands them immediately.
+
+125
+00:10:13,632 --> 00:10:19,844
+Now let's do it together. For a sitemap,
+you can use Figma, FigJam or diagrams.net.
+
+126
+00:10:19,844 --> 00:10:23,660
+Even pen and paper is fine.
+We'll use diagrams.net.
+
+127
+00:10:23,660 --> 00:10:29,298
+It's free, it runs in the browser,
+and you can start without an account.
+
+128
+00:10:31,166 --> 00:10:35,037
+Here is our empty workspace.
+On the left are the shapes,
+
+129
+00:10:35,037 --> 00:10:40,773
+and in the middle is the drawing area. I
+drag a rounded rectangle into the drawing.
+
+130
+00:10:40,773 --> 00:10:44,134
+I type its name: Home. That's our first page.
+
+131
+00:10:45,379 --> 00:10:48,589
+I close the list of shapes, to get more space.
+
+132
+00:10:48,589 --> 00:10:52,568
+Next comes the main navigation.
+With a keyboard shortcut,
+
+133
+00:10:52,568 --> 00:10:58,054
+I make a connected copy, type the name,
+About us, and drag it to its place.
+
+134
+00:11:03,421 --> 00:11:06,040
+Now the same again, for the services,
+
+135
+00:11:06,040 --> 00:11:09,900
+the portfolio, the resources,
+and the contact page.
+
+136
+00:11:11,145 --> 00:11:14,024
+That's our main navigation. Five items,
+
+137
+00:11:14,024 --> 00:11:17,818
+and every name tells the
+visitor what to expect.
+
+138
+00:11:23,686 --> 00:11:27,235
+Next, the service pages. I select services,
+
+139
+00:11:27,235 --> 00:11:32,686
+and add SEO services, website
+design, Google Ads, and Meta Ads.
+
+140
+00:11:33,931 --> 00:11:36,178
+Each service gets its own page.
+
+141
+00:11:36,178 --> 00:11:40,093
+So each page can answer the
+questions about one topic,
+
+142
+00:11:40,093 --> 00:11:43,895
+and it can be found on
+its own in search engines.
+
+143
+00:11:47,363 --> 00:11:50,180
+Now the supporting pages. Case studies,
+
+144
+00:11:50,180 --> 00:11:53,753
+and previous projects belong to the portfolio.
+
+145
+00:11:54,998 --> 00:11:59,825
+The blog, the guides, and marketing
+insights belong to the resources.
+
+146
+00:11:59,825 --> 00:12:05,393
+Now every page has its place, and you
+can see the whole website at a glance.
+
+147
+00:12:11,260 --> 00:12:14,614
+The structure is complete.
+Let's colour the levels,
+
+148
+00:12:14,614 --> 00:12:17,507
+so that everybody can read the plan quickly.
+
+149
+00:12:17,507 --> 00:12:21,386
+I draw a frame around the main
+navigation, and choose blue.
+
+150
+00:12:21,386 --> 00:12:25,726
+The home page gets a stronger
+colour. Now we can save the drawing,
+
+151
+00:12:25,726 --> 00:12:30,053
+or export it as a picture or a
+PDF, and send it to the client.
+
+152
+00:12:34,421 --> 00:12:37,904
+Finally, we review the
+structure with four questions.
+
+153
+00:12:37,904 --> 00:12:41,059
+Can visitors easily find
+the main services? Yes.
+
+154
+00:12:41,059 --> 00:12:45,659
+They're two clicks away, at most.
+Are related pages grouped logically?
+
+155
+00:12:45,659 --> 00:12:49,603
+Yes, each group has one topic.
+Are there unnecessary levels?
+
+156
+00:12:49,603 --> 00:12:55,045
+No, we have only three. And does the
+structure reflect the business objectives?
+
+157
+00:12:58,512 --> 00:13:04,336
+Let's think about this last question. The
+main goal of this agency is more enquiries.
+
+158
+00:13:04,336 --> 00:13:09,543
+So the contact page should be in the
+main navigation. But that's not enough.
+
+159
+00:13:09,543 --> 00:13:13,174
+Every service page needs
+its own way to get in touch.
+
+160
+00:13:13,174 --> 00:13:15,685
+We'll plan that in the wireframe.
+
+161
+00:13:17,552 --> 00:13:23,016
+Next to the drawing, keep a simple page
+list. The name of the page, its purpose,
+
+162
+00:13:23,016 --> 00:13:27,797
+the primary action, the person who
+writes the content, and the status.
+
+163
+00:13:27,797 --> 00:13:30,461
+In many projects, the website is ready,
+
+164
+00:13:30,461 --> 00:13:34,194
+but the texts are missing.
+This list prevents that.
+
+165
+00:13:39,662 --> 00:13:45,612
+What is a wireframe? A wireframe is a
+simplified representation of a web page.
+
+166
+00:13:45,612 --> 00:13:49,904
+It shows the layout, before
+the visual design begins.
+
+167
+00:13:51,772 --> 00:13:54,913
+You can compare it with
+the blueprint of a house.
+
+168
+00:13:54,913 --> 00:13:59,657
+An architect first decides where the
+walls, the doors and the windows are.
+
+169
+00:13:59,657 --> 00:14:04,908
+The colour of the curtains comes much
+later. Wireframe means layout blueprint.
+
+170
+00:14:06,775 --> 00:14:12,270
+With a wireframe, you decide six things.
+Where is the logo? What's in the navigation?
+
+171
+00:14:12,270 --> 00:14:16,472
+What does the headline say? Where
+are the images and the content?
+
+172
+00:14:16,472 --> 00:14:21,442
+Where are the calls to action? And in
+which order do the sections appear?
+
+173
+00:14:23,309 --> 00:14:28,077
+You don't need to be an artist.
+There are only a few common symbols.
+
+174
+00:14:28,077 --> 00:14:33,615
+A box with a cross is an image. Thick
+lines are headlines, thin lines are text.
+
+175
+00:14:33,615 --> 00:14:38,313
+A filled rectangle is a button. An
+empty rectangle is a form field.
+
+176
+00:14:38,313 --> 00:14:42,769
+With these four symbols, you
+can draw almost every web page.
+
+177
+00:14:44,637 --> 00:14:48,920
+Add short notes to your wireframe.
+This button opens the form.
+
+178
+00:14:48,920 --> 00:14:52,512
+These three cards come from
+the blog, automatically.
+
+179
+00:14:52,512 --> 00:14:58,177
+On a phone, this image moves below the
+text. A developer can't read your thoughts.
+
+180
+00:14:58,177 --> 00:15:02,296
+A few words next to the drawing
+can save a long meeting.
+
+181
+00:15:04,163 --> 00:15:08,958
+Look at this simple example. Here's
+a wireframe: grey boxes, lines,
+
+182
+00:15:08,958 --> 00:15:14,253
+and one button. Now we add the real
+text. Then the colours and the images.
+
+183
+00:15:14,253 --> 00:15:18,869
+The layout is still the same.
+The design has given it a face.
+
+184
+00:15:20,736 --> 00:15:24,995
+A wireframe helps you to find
+problems early. In this layout,
+
+185
+00:15:24,995 --> 00:15:29,184
+the most important button is
+far down the page. In this one,
+
+186
+00:15:29,184 --> 00:15:33,792
+the text has no clear order. And
+here, the form asks for too much.
+
+187
+00:15:33,792 --> 00:15:38,022
+In a wireframe, you can fix
+all of this in a few minutes.
+
+188
+00:15:39,890 --> 00:15:44,667
+But don't forget the content. Boxes
+are patient. Real sentences are not.
+
+189
+00:15:44,667 --> 00:15:48,847
+Write a first version of the
+headline and the main texts early,
+
+190
+00:15:48,847 --> 00:15:52,747
+and you'll see whether they
+really fit into the layout.
+
+191
+00:15:58,214 --> 00:16:01,789
+Wireframes can have
+different levels of detail.
+
+192
+00:16:01,789 --> 00:16:05,918
+We call this fidelity. Low,
+mid, and high fidelity.
+
+193
+00:16:07,786 --> 00:16:12,777
+Let's start with low fidelity.
+Simple boxes, lines and placeholders.
+
+194
+00:16:12,777 --> 00:16:15,860
+You can draw it on paper, in five minutes.
+
+195
+00:16:15,860 --> 00:16:21,542
+It's ideal for the first ideas, because
+nobody is afraid to throw it away.
+
+196
+00:16:23,410 --> 00:16:27,693
+Mid fidelity shows more. You see
+the structure of the content,
+
+197
+00:16:27,693 --> 00:16:31,975
+real headlines, and realistic
+spacing. It's still mostly grey.
+
+198
+00:16:31,975 --> 00:16:35,637
+This level is useful for
+discussions with the client,
+
+199
+00:16:35,637 --> 00:16:38,097
+about the content and the order.
+
+200
+00:16:39,965 --> 00:16:45,902
+High fidelity is very detailed. It's close
+to the final interface, with real texts,
+
+201
+00:16:45,902 --> 00:16:51,624
+images, colours and fonts. At this level,
+people often speak of a visual design,
+
+202
+00:16:51,624 --> 00:16:57,812
+or a prototype. A prototype can also be
+clicked, so that you can test how it works.
+
+203
+00:16:59,679 --> 00:17:03,184
+Here's the same page, on
+three levels, side by side.
+
+204
+00:17:03,184 --> 00:17:07,162
+Which one is right? It depends
+on the stage of the project.
+
+205
+00:17:07,162 --> 00:17:12,467
+Low for ideas, mid for agreement on
+the structure, high for the final look.
+
+206
+00:17:14,335 --> 00:17:18,726
+Be careful with one trap. If you
+show a detailed design too early,
+
+207
+00:17:18,726 --> 00:17:21,521
+the client talks about colours and photos.
+
+208
+00:17:21,521 --> 00:17:25,047
+With a simple wireframe,
+they talk about the content.
+
+209
+00:17:25,047 --> 00:17:30,620
+So say at the beginning of the meeting:
+today, we'll only look at the structure.
+
+210
+00:17:32,487 --> 00:17:37,203
+And ask precise questions, when you
+show your wireframe. Do you like it?
+
+211
+00:17:37,203 --> 00:17:40,870
+This question only brings
+opinions. Is anything missing,
+
+212
+00:17:40,870 --> 00:17:44,603
+that your customers always
+ask about? Is the order right?
+
+213
+00:17:44,603 --> 00:17:46,633
+Would you know what to do next?
+
+214
+00:17:46,633 --> 00:17:50,354
+These questions bring answers
+that you can work with.
+
+215
+00:17:55,821 --> 00:17:59,615
+Now we'll create a homepage
+wireframe for our agency.
+
+216
+00:17:59,615 --> 00:18:04,553
+We already know three things. The
+goal: more enquiries. The audience:
+
+217
+00:18:04,553 --> 00:18:09,885
+small businesses. And the primary
+action: request a free website audit.
+
+218
+00:18:11,752 --> 00:18:15,899
+We're in diagrams.net again.
+This is the frame of our page.
+
+219
+00:18:15,899 --> 00:18:21,099
+Section one is the header. On the left,
+a box for the logo. In the middle,
+
+220
+00:18:21,099 --> 00:18:24,473
+the navigation, with the
+names from our sitemap.
+
+221
+00:18:24,473 --> 00:18:27,323
+And on the right, the contact button.
+
+222
+00:18:37,691 --> 00:18:42,734
+Section two is the hero section. That's
+the first area that visitors see.
+
+223
+00:18:42,734 --> 00:18:47,224
+I drag in a text block, for the
+headline and a short description.
+
+224
+00:18:47,224 --> 00:18:51,714
+Below it, the call to action: get
+a free audit. And on the right,
+
+225
+00:18:51,714 --> 00:18:57,146
+a placeholder for an image. A box with
+a cross is a common symbol for that.
+
+226
+00:19:05,513 --> 00:19:08,973
+Sections that you need often
+can be saved as blocks.
+
+227
+00:19:08,973 --> 00:19:13,630
+Here, in the scratchpad, are blocks
+that I've prepared. Section three:
+
+228
+00:19:13,630 --> 00:19:19,019
+the services. Four cards, one for each
+service page. Section four: why choose us.
+
+229
+00:19:19,019 --> 00:19:23,195
+Three short reasons, that are
+true, and that you can prove.
+
+230
+00:19:28,562 --> 00:19:33,734
+Section five: portfolio and case
+studies. Real projects show how you work.
+
+231
+00:19:33,734 --> 00:19:37,578
+Section six: testimonials.
+But only if they're genuine.
+
+232
+00:19:37,578 --> 00:19:43,070
+If you don't have any yet, leave this
+section out. Never invent a customer.
+
+233
+00:19:48,437 --> 00:19:52,964
+Section seven: our process. Visitors
+want to know what happens after
+
+234
+00:19:52,964 --> 00:19:57,290
+they've contacted you. Section
+eight: frequently asked questions.
+
+235
+00:19:57,290 --> 00:20:01,617
+Answer real questions, from emails
+and phone calls. Section nine:
+
+236
+00:20:01,617 --> 00:20:05,678
+the final call to action, with
+the same offer as in the hero.
+
+237
+00:20:05,678 --> 00:20:10,853
+And section ten: the footer, with the
+contact details and the legal links.
+
+238
+00:20:14,321 --> 00:20:17,835
+Now let's look at the complete
+page, from top to bottom.
+
+239
+00:20:17,835 --> 00:20:22,541
+The header, and the promise. What do
+we offer, and why should you trust us?
+
+240
+00:20:22,541 --> 00:20:27,059
+How does it work, and which questions
+are open? And then, the next step.
+
+241
+00:20:27,059 --> 00:20:30,446
+Every section answers one
+question of the visitor.
+
+242
+00:20:33,914 --> 00:20:37,507
+Have you noticed? We haven't
+chosen a single colour.
+
+243
+00:20:37,507 --> 00:20:41,101
+First, we concentrate on
+the content and the layout.
+
+244
+00:20:41,101 --> 00:20:44,876
+We can move a section, or
+delete it, in one second.
+
+245
+00:20:46,743 --> 00:20:49,277
+Before you continue, try a quick test.
+
+246
+00:20:49,277 --> 00:20:53,678
+Show the hero section to somebody
+for five seconds. Then cover it.
+
+247
+00:20:53,678 --> 00:20:58,546
+Ask: what does this company offer?
+Who is it for? What could you do next?
+
+248
+00:20:58,546 --> 00:21:04,197
+If the person can't answer, change the
+headline first. It's still only a drawing.
+
+249
+00:21:06,064 --> 00:21:10,725
+And this is what can grow from it.
+This is a demonstration website,
+
+250
+00:21:10,725 --> 00:21:16,011
+that follows our wireframe. Here is the
+hero section, with one clear button.
+
+251
+00:21:16,011 --> 00:21:19,976
+The services, the reasons,
+the process and the questions,
+
+252
+00:21:19,976 --> 00:21:22,243
+and the final call to action.
+
+253
+00:21:30,710 --> 00:21:36,348
+What is a landing page? A landing page
+is a page that's focused on one campaign,
+
+254
+00:21:36,348 --> 00:21:41,775
+or one action. Visitors land there after
+they've clicked on an advertisement,
+
+255
+00:21:41,775 --> 00:21:44,562
+an email, or a post in social media.
+
+256
+00:21:46,429 --> 00:21:51,271
+How is it different from a homepage?
+A homepage speaks to everybody.
+
+257
+00:21:51,271 --> 00:21:57,037
+It offers many ways, to many pages. A
+landing page speaks to one group of people,
+
+258
+00:21:57,037 --> 00:22:02,128
+about one offer. It often has no
+large menu, and one primary action.
+
+259
+00:22:03,996 --> 00:22:08,507
+Imagine that a business runs
+Google Ads for its SEO services.
+
+260
+00:22:08,507 --> 00:22:13,905
+Somebody searches for SEO for small
+businesses, and clicks on the advert.
+
+261
+00:22:13,905 --> 00:22:18,268
+Where should this person land?
+Not on the general homepage.
+
+262
+00:22:18,268 --> 00:22:24,064
+A dedicated SEO landing page can continue
+exactly where the advert stopped.
+
+263
+00:22:25,932 --> 00:22:30,807
+Let's compare both, on our demonstration
+website. This is the homepage.
+
+264
+00:22:30,807 --> 00:22:36,369
+It's friendly, but the visitor has to look
+for SEO. And this is the landing page.
+
+265
+00:22:36,369 --> 00:22:42,112
+The headline repeats the promise of the
+advert. There's one offer, and one form.
+
+266
+00:22:45,580 --> 00:22:50,944
+So remember this chain. Advertisement.
+Relevant landing page. Conversion.
+
+267
+00:22:50,944 --> 00:22:56,895
+In Google Ads, the landing page experience
+is also one part of the Quality Score.
+
+268
+00:22:56,895 --> 00:23:01,186
+So a relevant page helps the
+visitor, and the campaign.
+
+269
+00:23:03,053 --> 00:23:07,945
+What happens if the promise is broken?
+The advert says: free website audit.
+
+270
+00:23:07,945 --> 00:23:11,532
+But the page says: discover
+our full range of services.
+
+271
+00:23:11,532 --> 00:23:15,837
+The visitor thinks that they're
+in the wrong place, and goes back.
+
+272
+00:23:15,837 --> 00:23:20,000
+The business has paid for the
+click, and got nothing for it.
+
+273
+00:23:21,868 --> 00:23:27,154
+Another example is a landing page for
+a free website audit. The advert says:
+
+274
+00:23:27,154 --> 00:23:31,814
+free website audit. The headline
+says: get your free website audit.
+
+275
+00:23:31,814 --> 00:23:34,457
+And the button says: request my audit.
+
+276
+00:23:34,457 --> 00:23:38,115
+The same offer, from the
+first click to the last.
+
+277
+00:23:39,983 --> 00:23:43,791
+When do you need a landing
+page? When you pay for traffic.
+
+278
+00:23:43,791 --> 00:23:47,403
+When you have a special offer,
+an event, or a download.
+
+279
+00:23:47,403 --> 00:23:50,226
+Or when one audience needs its own message.
+
+280
+00:23:50,226 --> 00:23:54,679
+For general information, a normal
+page of the website is enough.
+
+281
+00:24:00,146 --> 00:24:03,133
+What belongs on an effective landing page?
+
+282
+00:24:03,133 --> 00:24:08,218
+Let's look at ten important elements,
+on a real page in the browser.
+
+283
+00:24:10,086 --> 00:24:13,922
+One: the headline. It says
+clearly what the offer is.
+
+284
+00:24:13,922 --> 00:24:18,916
+Two: the supporting description. It
+explains in one or two sentences,
+
+285
+00:24:18,916 --> 00:24:22,970
+who the offer is for. Three:
+the primary call to action.
+
+286
+00:24:22,970 --> 00:24:26,622
+Four: the benefits. What
+does the visitor gain?
+
+287
+00:24:30,089 --> 00:24:35,105
+Five: relevant visuals. They show
+the offer, or the people behind it.
+
+288
+00:24:35,105 --> 00:24:39,539
+Six: trust elements. For example,
+real reviews, certificates,
+
+289
+00:24:39,539 --> 00:24:45,572
+or a clear guarantee. On this demonstration
+page, the review is marked as a sample.
+
+290
+00:24:45,572 --> 00:24:49,238
+Seven: the process. What
+happens, step by step?
+
+291
+00:24:52,706 --> 00:24:57,231
+Eight: frequently asked questions.
+They remove the last doubts.
+
+292
+00:24:57,231 --> 00:25:01,613
+Nine: the conversion form. And
+ten: the final call to action,
+
+293
+00:25:01,613 --> 00:25:04,880
+for everybody who has read the whole page.
+
+294
+00:25:08,348 --> 00:25:13,566
+Let's look closer at the headline.
+Welcome to our website. That says nothing.
+
+295
+00:25:13,566 --> 00:25:17,157
+We offer innovative solutions.
+That could be anybody.
+
+296
+00:25:17,157 --> 00:25:22,578
+Free website audit for small businesses:
+five clear recommendations in two days.
+
+297
+00:25:22,578 --> 00:25:26,644
+This headline names the offer,
+the audience and the benefit.
+
+298
+00:25:26,644 --> 00:25:28,724
+That's a value proposition.
+
+299
+00:25:30,591 --> 00:25:35,331
+Now the form. Every additional field
+is additional work for the visitor.
+
+300
+00:25:35,331 --> 00:25:40,005
+So ask only for the information that
+you really need for the next step.
+
+301
+00:25:40,005 --> 00:25:45,007
+For a website audit, that's the web
+address, the name and the email address.
+
+302
+00:25:45,007 --> 00:25:49,602
+The company size, the birthday,
+or the fax number? Leave them out.
+
+303
+00:25:51,470 --> 00:25:56,369
+Let's test our form. I type a web
+address, a name, and an email address.
+
+304
+00:25:56,369 --> 00:26:00,995
+Now I send it. And the page confirms
+it, and says what happens next.
+
+305
+00:26:00,995 --> 00:26:05,668
+Never leave your visitors alone
+after they've pressed the button.
+
+306
+00:26:11,036 --> 00:26:16,048
+And the text on the button? Submit
+only describes what the computer does.
+
+307
+00:26:16,048 --> 00:26:19,755
+Request my free audit describes
+what the visitor gets.
+
+308
+00:26:19,755 --> 00:26:24,399
+The best button is clear, easy
+to see, and it keeps its promise.
+
+309
+00:26:26,266 --> 00:26:31,100
+Trust elements need special care.
+Use real reviews, with permission.
+
+310
+00:26:31,100 --> 00:26:36,219
+Show only certificates that you really
+have. Name a real contact person.
+
+311
+00:26:36,219 --> 00:26:39,702
+And explain what happens
+with the visitor's data.
+
+312
+00:26:39,702 --> 00:26:45,497
+Invented reviews are not only unfair.
+In many countries, they're also illegal.
+
+313
+00:26:47,365 --> 00:26:52,551
+But be honest with your clients. There's
+no universal layout that guarantees
+
+314
+00:26:52,551 --> 00:26:57,396
+conversions. These ten elements are
+a starting point. Publish the page,
+
+315
+00:26:57,396 --> 00:27:03,310
+measure it with real visitors, change one
+important thing, and compare the results.
+
+316
+00:27:05,178 --> 00:27:08,872
+Here's a simple way to test.
+Write down one assumption:
+
+317
+00:27:08,872 --> 00:27:11,827
+a clearer headline will bring more requests.
+
+318
+00:27:11,827 --> 00:27:16,328
+Show version A and version B to
+similar visitors, at the same time.
+
+319
+00:27:16,328 --> 00:27:19,619
+Wait until you have enough
+data. And then decide.
+
+320
+00:27:19,619 --> 00:27:24,235
+Change only one thing, so that
+you know what made the difference.
+
+321
+00:27:29,702 --> 00:27:33,146
+Many visitors will see
+your page on a phone first.
+
+322
+00:27:33,146 --> 00:27:37,942
+So plan the mobile version from
+the beginning, and not at the end.
+
+323
+00:27:39,809 --> 00:27:45,462
+In Chrome, I can open the developer tools,
+and show our page at the width of a phone.
+
+324
+00:27:45,462 --> 00:27:49,651
+The two columns become one. The
+headline is still easy to read.
+
+325
+00:27:49,651 --> 00:27:54,822
+The button is wide enough for a thumb.
+And the images fit into the screen.
+
+326
+00:27:58,290 --> 00:28:01,258
+Now I use it like a visitor. I scroll down.
+
+327
+00:28:01,258 --> 00:28:06,572
+The sections have enough space between
+them. The questions open with one tap.
+
+328
+00:28:06,572 --> 00:28:12,067
+And here's the form. The fields are
+large, and each one has a visible label.
+
+329
+00:28:15,535 --> 00:28:20,657
+And this is an example of a bad version.
+The page is wider than the screen,
+
+330
+00:28:20,657 --> 00:28:23,935
+so I have to move it
+sideways. The text is tiny,
+
+331
+00:28:23,935 --> 00:28:29,171
+and the links are so close together,
+that it's easy to hit the wrong one.
+
+332
+00:28:32,639 --> 00:28:36,256
+Check seven things on every mobile page.
+
+333
+00:28:37,156 --> 00:28:42,498
+The headline: can you read it? The
+buttons: are they visible, and big enough?
+
+334
+00:28:42,498 --> 00:28:46,563
+The form: is it easy to use?
+The images: do they scale?
+
+335
+00:28:47,463 --> 00:28:52,639
+The spacing: is there enough space?
+The speed: does the page load quickly?
+
+336
+00:28:52,639 --> 00:28:58,624
+And the navigation: can everybody use it,
+also with a keyboard or a screen reader?
+
+337
+00:29:00,492 --> 00:29:05,849
+How big should a button be? The
+accessibility guidelines, WCAG 2.2,
+
+338
+00:29:05,849 --> 00:29:10,646
+ask for at least 24 by 24 pixels,
+or enough space around it.
+
+339
+00:29:10,646 --> 00:29:16,083
+The design guidelines of Apple and
+Google recommend around 44 to 48.
+
+340
+00:29:16,083 --> 00:29:20,730
+For your most important
+button, choose the larger size.
+
+341
+00:29:22,598 --> 00:29:26,785
+Loading speed can be planned,
+too. Use fewer, smaller images.
+
+342
+00:29:26,785 --> 00:29:31,247
+Choose one or two fonts. Avoid a
+video that starts automatically.
+
+343
+00:29:31,247 --> 00:29:36,257
+And later, test the finished page with
+a tool such as PageSpeed Insights,
+
+344
+00:29:36,257 --> 00:29:42,023
+or Lighthouse in Chrome. Every element in
+the wireframe costs a little loading time.
+
+345
+00:29:42,023 --> 00:29:44,538
+So each one should have a reason.
+
+346
+00:29:46,406 --> 00:29:50,930
+A good page follows the journey of
+the visitor. Where do they come from?
+
+347
+00:29:50,930 --> 00:29:56,209
+From an advert, from a search engine, or
+from an email? What do they expect to find?
+
+348
+00:29:56,209 --> 00:30:00,166
+Which questions do they have?
+And what should they do next?
+
+349
+00:30:02,034 --> 00:30:07,190
+Let's follow one visitor. Lena owns a
+small café. She searches on her phone,
+
+350
+00:30:07,190 --> 00:30:11,735
+between two customers. She sees an
+advert for a free website audit.
+
+351
+00:30:11,735 --> 00:30:15,670
+She wonders: is it really free,
+and how long does it take?
+
+352
+00:30:15,670 --> 00:30:19,605
+The page answers both questions,
+right below the headline.
+
+353
+00:30:19,605 --> 00:30:22,772
+She types three things, and sends the form.
+
+354
+00:30:24,640 --> 00:30:28,219
+Do you see how the structure
+follows from the journey?
+
+355
+00:30:28,219 --> 00:30:32,593
+Her expectation became the headline.
+Her questions became the FAQ.
+
+356
+00:30:32,593 --> 00:30:37,019
+And her next step became the
+button. That's planning for users.
+
+357
+00:30:42,486 --> 00:30:47,336
+Now we put everything together. Our
+case study is a fictional company,
+
+358
+00:30:47,336 --> 00:30:51,702
+the Online Learning Hub. Its
+objective: more course enrolments.
+
+359
+00:30:51,702 --> 00:30:57,106
+The audience: students and working people,
+who want to learn practical skills.
+
+360
+00:30:57,106 --> 00:30:59,989
+The primary action: enrol in a course.
+
+361
+00:31:01,005 --> 00:31:06,214
+Step one is the sitemap. These are
+the required pages. The homepage.
+
+362
+00:31:06,214 --> 00:31:10,580
+About, courses, instructors,
+resources, FAQs and contact.
+
+363
+00:31:10,580 --> 00:31:15,656
+And under courses, there's one
+page for each individual course.
+
+364
+00:31:18,917 --> 00:31:24,304
+Step two is the homepage wireframe.
+The hero leads directly to the courses.
+
+365
+00:31:24,304 --> 00:31:30,516
+Then come the popular courses, the instructors,
+and the frequently asked questions.
+
+366
+00:31:30,997 --> 00:31:34,785
+Step three is the wireframe
+of the course landing page.
+
+367
+00:31:34,785 --> 00:31:39,123
+The value of the course, the
+learning outcomes, the curriculum,
+
+368
+00:31:39,123 --> 00:31:43,229
+the instructor, genuine
+testimonials, and the enrolment.
+
+369
+00:31:45,589 --> 00:31:50,104
+And step four is the test. Here's
+the course page on a computer.
+
+370
+00:31:50,104 --> 00:31:53,983
+The outcomes, the curriculum,
+and the enrolment button.
+
+371
+00:31:53,983 --> 00:31:56,452
+The area for testimonials is empty.
+
+372
+00:31:56,452 --> 00:32:00,935
+The company is new, so it waits
+for its first real students.
+
+373
+00:32:03,295 --> 00:32:07,373
+And here's the same page on a
+phone. The value comes first,
+
+374
+00:32:07,373 --> 00:32:12,806
+and the enrolment button always stays
+visible, at the bottom of the screen.
+
+375
+00:32:16,567 --> 00:32:22,025
+Before you start your own project, here
+are five mistakes that you should avoid.
+
+376
+00:32:22,025 --> 00:32:26,392
+Starting with the design. Copying
+the structure of a competitor.
+
+377
+00:32:26,392 --> 00:32:30,418
+Giving every page five equal
+buttons. Forgetting the phone.
+
+378
+00:32:30,418 --> 00:32:34,489
+And inventing testimonials,
+because the box looks empty.
+
+379
+00:32:35,505 --> 00:32:40,237
+Let's summarise today's lesson.
+Planning starts with requirements,
+
+380
+00:32:40,237 --> 00:32:46,044
+and not with colours. Every website needs
+a goal, a user action and a conversion.
+
+381
+00:32:46,044 --> 00:32:50,776
+The sitemap organises the pages.
+The wireframe organises one page.
+
+382
+00:32:50,776 --> 00:32:54,754
+And a landing page leads
+one audience to one action.
+
+383
+00:32:55,769 --> 00:32:59,919
+The most important point is
+this. Solve the structure first,
+
+384
+00:32:59,919 --> 00:33:05,314
+and the design second. Good planning
+can't guarantee the success of a website.
+
+385
+00:33:05,314 --> 00:33:08,331
+But it prevents many expensive mistakes.
+
+386
+00:33:09,347 --> 00:33:14,981
+Now it's your turn. Your assignment:
+create a website sitemap and a wireframe.
+
+387
+00:33:14,981 --> 00:33:20,616
+Choose one business: a digital marketing
+agency, an online education platform,
+
+388
+00:33:20,616 --> 00:33:26,501
+an electronics store, a restaurant, a
+clothing brand, or a personal portfolio.
+
+389
+00:33:27,516 --> 00:33:30,114
+The assignment has four parts.
+
+390
+00:33:30,426 --> 00:33:35,206
+Part A, the planning: a business
+overview, the purpose, the audience,
+
+391
+00:33:35,206 --> 00:33:40,332
+the primary conversion goal, the
+secondary actions and the required pages.
+
+392
+00:33:40,332 --> 00:33:43,518
+Part B, the sitemap: with the main navigation,
+
+393
+00:33:43,518 --> 00:33:48,063
+the categories, the individual
+pages and the supporting pages.
+
+394
+00:33:48,375 --> 00:33:53,267
+Part C, three wireframes: the
+homepage, one service or product page,
+
+395
+00:33:53,267 --> 00:33:58,086
+and one landing page. And part D,
+the content of your landing page:
+
+396
+00:33:58,086 --> 00:34:01,645
+from the headline to the final call to action.
+
+397
+00:34:02,661 --> 00:34:07,725
+You can use Figma, FigJam, diagrams.net,
+or pen and paper. Submit one PDF,
+
+398
+00:34:07,725 --> 00:34:12,789
+with screenshots of your work. We'll
+look at the quality of your planning,
+
+399
+00:34:12,789 --> 00:34:17,100
+the organisation of the sitemap,
+the clarity of the wireframes,
+
+400
+00:34:17,100 --> 00:34:20,658
+the structure of the landing
+page, the user journey,
+
+401
+00:34:20,658 --> 00:34:23,714
+and the fit with the business objectives.
+
+402
+00:34:24,729 --> 00:34:30,293
+Here's a good way to work. Start on paper,
+and answer the planning questions first.
+
+403
+00:34:30,293 --> 00:34:35,789
+Then draw the sitemap. Then the wireframes,
+in grey only. Show them to one person,
+
+404
+00:34:35,789 --> 00:34:40,999
+who doesn't know your idea. And improve
+them, before you submit your work.
+
+405
+00:34:42,015 --> 00:34:46,658
+In the next lesson, we'll build. We'll
+look at website development basics,
+
+406
+00:34:46,658 --> 00:34:51,364
+and set up WordPress in practice. So
+keep your sitemap and your wireframes.
+
+407
+00:34:51,364 --> 00:34:56,257
+You'll need them. Thank you for watching.
+I'll see you in the next lesson.
+
+408
+00:34:57,272 --> 00:35:00,218
+Lesson 2.7 completed.

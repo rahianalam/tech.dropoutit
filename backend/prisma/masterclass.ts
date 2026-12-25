@@ -26,6 +26,7 @@ const LESSON_2_3 = '2a21c41a5bab759848b03190482d9825718dae28';
 const LESSON_2_4 = '5e76e11c5b2c12d60c12863f903cc72b04d8a402';
 const LESSON_2_5 = '4f00b7e6445375b26a486fcedf6d95bfd97f36db';
 const LESSON_2_6 = '40cd87f41bafd23943394853bb7550f3877a7cc5';
+const LESSON_2_7 = '8a187516c094a0239331d345629ccf712a5fd7b6';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -141,6 +142,13 @@ const modules = [
         durationSec: 2111,
         content:
           'What a CMS is, types of website platforms, WordPress, Shopify, Webflow, Wix, Squarespace and custom development, their typical uses, costs and limitations, planning a website structure, CMS and SEO, and a framework to choose the right platform. With real recordings of WordPress 7.2; other tools are labelled demonstrations. Assignment: write a platform recommendation report.',
+      },
+      {
+        title: 'Lesson 2.7: Website Planning, Wireframes and Landing Page Structure',
+        mediaKey: file(LESSON_2_7, 'lesson-2-7/dm-masterclass-lesson-2-7.mp4'),
+        durationSec: 2117,
+        content:
+          'Website planning and objectives, primary and secondary user actions, sitemaps and navigation, low, mid and high fidelity wireframes, a homepage wireframe section by section, landing page anatomy, mobile structure, the customer journey and a case study. With real recordings of diagrams.net; the websites are fictional demonstrations. Assignment: create a website sitemap and wireframe.',
       },
     ],
   },

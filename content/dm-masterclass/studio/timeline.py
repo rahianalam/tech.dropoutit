@@ -4,6 +4,7 @@ from scipy.signal import resample_poly
 R={(i,j):(l,c) for i,j,l,c,_ in json.load(open(W+'tts.json'))}
 FPS=30; CARD=3.6
 pre={'open':1.6,'title':1.6,'lesson':1.2}; post={'title':3.6,'lesson':2.6,'quote':2.2,'next':16}
+import lesson; post.update(getattr(lesson._m,'POST',{}))
 T=0; shots=[]; cards=[]; clips=[]; subs=[]; info=[]
 for sc in range(1,len(TARGET)+1):
     sh=[(i,s) for i,s in enumerate(S) if s[0]==sc]; start=T
