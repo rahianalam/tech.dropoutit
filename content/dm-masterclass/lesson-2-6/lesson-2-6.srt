@@ -1,0 +1,2020 @@
+1
+00:00:01,600 --> 00:00:04,717
+Imagine a business owner
+comes to you and says:
+
+2
+00:00:04,717 --> 00:00:08,018
+I need a professional website for my business.
+
+3
+00:00:09,885 --> 00:00:13,302
+As a digital marketer,
+what would you recommend?
+
+4
+00:00:13,302 --> 00:00:17,112
+WordPress? Shopify? Webflow?
+Or a website builder?
+
+5
+00:00:20,130 --> 00:00:24,717
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+6
+00:00:30,935 --> 00:00:38,040
+This is Module 2, Lesson 2.6. Website
+platforms and content management systems.
+
+7
+00:00:42,507 --> 00:00:47,332
+The answer depends on the business.
+A company needs a clear website,
+
+8
+00:00:47,332 --> 00:00:51,304
+with its services. A shop
+needs products and a checkout.
+
+9
+00:00:51,304 --> 00:00:54,993
+A designer needs a portfolio.
+A writer needs a blog.
+
+10
+00:00:54,993 --> 00:00:58,791
+And a teacher needs a
+platform for online courses.
+
+11
+00:00:59,691 --> 00:01:03,729
+Five businesses, and perhaps
+five different technologies.
+
+12
+00:01:05,597 --> 00:01:08,763
+Choosing the wrong platform
+can become expensive.
+
+13
+00:01:08,763 --> 00:01:13,998
+The business pays for things that it
+doesn't need. Maintenance becomes difficult.
+
+14
+00:01:13,998 --> 00:01:18,319
+And when the business grows, the
+platform doesn't grow with it.
+
+15
+00:01:19,219 --> 00:01:24,780
+Then the whole website has to move. And
+moving a website takes time, and money.
+
+16
+00:01:26,647 --> 00:01:30,854
+In this lesson, we'll look at what
+a content management system is.
+
+17
+00:01:30,854 --> 00:01:35,761
+We'll open a real WordPress dashboard,
+and work in it. We'll explore Shopify,
+
+18
+00:01:35,761 --> 00:01:40,669
+Webflow, Wix and Squarespace. And at
+the end, you'll have a simple framework,
+
+19
+00:01:40,669 --> 00:01:44,679
+to choose the right platform
+for different business models.
+
+20
+00:01:45,579 --> 00:01:49,933
+One note about the screens. The
+WordPress that you'll see is real,
+
+21
+00:01:49,933 --> 00:01:54,023
+and it runs on our own computer.
+The businesses are fictional.
+
+22
+00:01:54,023 --> 00:01:58,560
+Where we use a different tool as
+a demonstration, we'll tell you.
+
+23
+00:02:04,028 --> 00:02:07,174
+CMS stands for content management system.
+
+24
+00:02:07,174 --> 00:02:10,398
+It's software that helps people to create,
+
+25
+00:02:10,398 --> 00:02:14,101
+manage, organise and publish digital content.
+
+26
+00:02:15,969 --> 00:02:19,989
+Without a CMS, you change a
+website by editing its files.
+
+27
+00:02:19,989 --> 00:02:25,421
+You open the code, find the right line,
+change it, and upload the file again.
+
+28
+00:02:25,421 --> 00:02:28,775
+One missing bracket, and the page can break.
+
+29
+00:02:29,675 --> 00:02:33,391
+With a CMS, you work in an
+administrative interface.
+
+30
+00:02:33,391 --> 00:02:36,357
+It feels more like writing a document.
+
+31
+00:02:38,224 --> 00:02:42,966
+Let me show you. This is the
+login page of a WordPress website.
+
+32
+00:02:42,966 --> 00:02:46,805
+The administrator signs
+in, and sees the dashboard.
+
+33
+00:02:46,805 --> 00:02:51,797
+She opens the list of pages, and
+chooses the SEO services page.
+
+34
+00:02:53,042 --> 00:02:56,627
+Now she clicks into the
+text, and adds one sentence.
+
+35
+00:02:56,627 --> 00:03:00,487
+She clicks on save. And here
+is the page on the website,
+
+36
+00:03:00,487 --> 00:03:05,149
+with the new sentence. She hasn't
+touched a single line of code.
+
+37
+00:03:08,617 --> 00:03:13,664
+So there are two sides. The front end
+is what your visitors see: the pages,
+
+38
+00:03:13,664 --> 00:03:19,182
+the images and the menu. The back end is
+the area behind it, where the team works.
+
+39
+00:03:19,182 --> 00:03:23,623
+Visitors never see the back end.
+And that's why a strong password,
+
+40
+00:03:23,623 --> 00:03:26,583
+and two-step verification, are so important.
+
+41
+00:03:26,583 --> 00:03:29,660
+Whoever can log in can change the website.
+
+42
+00:03:31,527 --> 00:03:36,460
+Depending on the platform, a CMS
+may allow you to do eight things.
+
+43
+00:03:37,360 --> 00:03:40,887
+Create and edit pages. Publish blog posts.
+
+44
+00:03:40,887 --> 00:03:44,664
+Upload images and documents. Manage menus.
+
+45
+00:03:45,564 --> 00:03:49,297
+Organise categories. Manage
+users and permissions.
+
+46
+00:03:49,297 --> 00:03:54,848
+Install extensions, or plugins. And
+update the settings of the website.
+
+47
+00:03:56,716 --> 00:04:01,564
+How does it work? Your text and your
+images are stored in a database,
+
+48
+00:04:01,564 --> 00:04:06,482
+and in a media folder. The design
+is stored separately, in a template,
+
+49
+00:04:06,482 --> 00:04:11,720
+or theme. When a visitor opens the
+page, the CMS puts the two together.
+
+50
+00:04:12,620 --> 00:04:16,360
+That's why you can change the
+design of a hundred pages,
+
+51
+00:04:16,360 --> 00:04:18,680
+without writing the text again.
+
+52
+00:04:20,548 --> 00:04:26,323
+Think of a digital marketing agency. On
+Monday, you publish a new SEO service page.
+
+53
+00:04:26,323 --> 00:04:31,542
+On Wednesday, you add a blog article.
+On Friday, you change a phone number.
+
+54
+00:04:31,542 --> 00:04:37,289
+You can often do all of this in the
+dashboard, without waiting for a developer.
+
+55
+00:04:39,156 --> 00:04:43,108
+But a CMS doesn't replace
+technical knowledge completely.
+
+56
+00:04:43,108 --> 00:04:49,180
+You may still need it for advanced
+customisation, for performance, and for security.
+
+57
+00:04:51,048 --> 00:04:54,595
+So remember these four words. Create. Manage.
+
+58
+00:04:54,595 --> 00:04:58,707
+Publish. Update. That's
+the daily work with a CMS
+
+59
+00:05:04,174 --> 00:05:08,489
+Website platforms can be
+grouped into four categories.
+
+60
+00:05:09,389 --> 00:05:12,097
+Open-source CMS. Hosted platforms.
+
+61
+00:05:12,097 --> 00:05:16,728
+Visual website builders. And
+custom-developed websites.
+
+62
+00:05:18,596 --> 00:05:23,470
+Let's start with open-source. You
+can install the software on a hosting
+
+63
+00:05:23,470 --> 00:05:26,902
+service that you choose,
+and you can customise it.
+
+64
+00:05:26,902 --> 00:05:30,815
+There's often a large ecosystem
+of themes and extensions.
+
+65
+00:05:30,815 --> 00:05:35,277
+WordPress is the best-known example.
+The software itself is free.
+
+66
+00:05:35,277 --> 00:05:38,204
+But the hosting, and the work, are not.
+
+67
+00:05:40,071 --> 00:05:44,257
+A hosted platform is different.
+The provider runs the servers,
+
+68
+00:05:44,257 --> 00:05:48,915
+and looks after the software. You
+pay a subscription, and you log in.
+
+69
+00:05:48,915 --> 00:05:52,561
+Shopify works like this. You
+have less technical work,
+
+70
+00:05:52,561 --> 00:05:56,051
+but also less control
+over the system behind it.
+
+71
+00:05:57,919 --> 00:06:03,574
+Visual website builders let you design
+pages on the screen. You place a heading,
+
+72
+00:06:03,574 --> 00:06:07,462
+an image, a button, and you
+see the result immediately.
+
+73
+00:06:07,462 --> 00:06:10,431
+Webflow, Wix and Squarespace are examples.
+
+74
+00:06:10,431 --> 00:06:14,003
+They're hosted, too. So
+the categories overlap.
+
+75
+00:06:15,871 --> 00:06:18,003
+And finally, custom development.
+
+76
+00:06:18,003 --> 00:06:22,735
+Developers build the website with
+programming languages and frameworks,
+
+77
+00:06:22,735 --> 00:06:27,800
+for specific requirements. Think of a
+booking system for a chain of clinics.
+
+78
+00:06:27,800 --> 00:06:30,599
+It can do exactly what the business needs.
+
+79
+00:06:30,599 --> 00:06:34,781
+But every function has to be
+planned, built and maintained.
+
+80
+00:06:36,648 --> 00:06:40,605
+A comparison can help. Open-source
+is like owning a house.
+
+81
+00:06:40,605 --> 00:06:44,426
+You can change every room,
+but you also repair the roof.
+
+82
+00:06:44,426 --> 00:06:47,223
+A hosted platform is like renting a flat.
+
+83
+00:06:47,223 --> 00:06:51,179
+Somebody else repairs the roof,
+but there are house rules.
+
+84
+00:06:51,179 --> 00:06:56,137
+And custom development is like
+building a house, from your own plans.
+
+85
+00:07:01,604 --> 00:07:07,380
+Let's look at WordPress. In December
+2026, the research company W3Techs found
+
+86
+00:07:07,380 --> 00:07:13,080
+it on more than a third of all websites.
+It's particularly useful for blogs,
+
+87
+00:07:13,080 --> 00:07:19,105
+corporate websites, portfolios, and
+businesses that publish a lot of content.
+
+88
+00:07:20,973 --> 00:07:26,392
+Be careful with the name. WordPress.org
+is the home of the free software,
+
+89
+00:07:26,392 --> 00:07:32,033
+that you install on your own hosting.
+WordPress.com is a commercial service,
+
+90
+00:07:32,033 --> 00:07:34,335
+that hosts the website for you.
+
+91
+00:07:34,335 --> 00:07:38,816
+In this lesson, we use the
+free software, in version 7.2.
+
+92
+00:07:40,683 --> 00:07:44,173
+This is the dashboard. On
+the left is the main menu.
+
+93
+00:07:44,173 --> 00:07:49,675
+It takes you to every important function.
+In the middle, you see a short overview:
+
+94
+00:07:49,675 --> 00:07:54,489
+how many posts and pages there are,
+and what was published recently.
+
+95
+00:07:57,956 --> 00:08:01,726
+Let's open pages. Pages
+are for permanent content,
+
+96
+00:08:01,726 --> 00:08:05,670
+such as home, about us,
+services, and contact us.
+
+97
+00:08:06,915 --> 00:08:12,821
+Now posts. Posts are for articles, news
+and blog content. Each one has an author,
+
+98
+00:08:12,821 --> 00:08:18,903
+a category, and a date. And this one is
+still a draft, so visitors can't see it.
+
+99
+00:08:22,371 --> 00:08:26,499
+The media library holds the
+images, documents and other files.
+
+100
+00:08:26,499 --> 00:08:30,828
+I click on a picture. Here is the
+field for the alternative text.
+
+101
+00:08:30,828 --> 00:08:35,822
+It describes the image for people who
+can't see it, and for search engines.
+
+102
+00:08:35,822 --> 00:08:39,601
+This picture doesn't have
+one yet. So let's write it.
+
+103
+00:08:43,069 --> 00:08:47,865
+Next, the themes. A theme controls
+the overall design of the website.
+
+104
+00:08:47,865 --> 00:08:53,494
+This is our website, with the current
+theme. I go back, and activate another one.
+
+105
+00:08:53,494 --> 00:08:55,788
+Now we look at the website again.
+
+106
+00:08:55,788 --> 00:08:59,652
+The content is the same.
+But the design has changed.
+
+107
+00:09:00,897 --> 00:09:05,232
+Never try this on a live
+website first. Use a test copy,
+
+108
+00:09:05,232 --> 00:09:09,584
+because menus, layouts and
+functions can change, too.
+
+109
+00:09:13,052 --> 00:09:17,850
+Plugins add functions. There are
+plugins for contact forms, SEO,
+
+110
+00:09:17,850 --> 00:09:23,023
+online shops, security and caching.
+Our contact page has no form yet.
+
+111
+00:09:23,023 --> 00:09:27,896
+So I activate a small form plugin,
+that we wrote for this lesson.
+
+112
+00:09:27,896 --> 00:09:32,044
+I open the contact page
+again, and there's the form.
+
+113
+00:09:35,512 --> 00:09:40,106
+Plugins are powerful. But don't
+collect them. Before you install one,
+
+114
+00:09:40,106 --> 00:09:44,566
+ask three questions. Do we really
+need it? Is it updated regularly?
+
+115
+00:09:44,566 --> 00:09:47,695
+And does it work with
+our version of WordPress?
+
+116
+00:09:47,695 --> 00:09:51,739
+Every plugin is code from
+somebody else, on your website.
+
+117
+00:09:53,607 --> 00:09:57,819
+Now the block editor. I create
+a new page, and give it a title:
+
+118
+00:09:57,819 --> 00:10:03,035
+Google Ads management. Everything on the
+page is a block. This is a paragraph.
+
+119
+00:10:03,035 --> 00:10:08,384
+I add a heading, and another paragraph
+below it. Then I open the list of blocks.
+
+120
+00:10:08,384 --> 00:10:12,379
+There are images, lists,
+buttons, columns and many more.
+
+121
+00:10:13,624 --> 00:10:17,844
+I click on publish, and
+confirm it. The page is live.
+
+122
+00:10:21,312 --> 00:10:26,494
+And what if somebody makes a mistake?
+WordPress keeps older versions of a page.
+
+123
+00:10:26,494 --> 00:10:31,086
+They're called revisions. I open
+them, and I can compare the versions,
+
+124
+00:10:31,086 --> 00:10:34,170
+step by step. The changes
+are marked in colour.
+
+125
+00:10:34,170 --> 00:10:37,647
+If something is wrong, I
+restore the earlier version.
+
+126
+00:10:37,647 --> 00:10:40,008
+But revisions only save the content.
+
+127
+00:10:40,008 --> 00:10:43,670
+They don't replace a backup
+of the complete website.
+
+128
+00:10:47,137 --> 00:10:52,645
+And finally, the settings. Here you find
+the title of the website, and the tagline.
+
+129
+00:10:52,645 --> 00:10:56,759
+Under permalinks, you decide
+what the web addresses look like.
+
+130
+00:10:56,759 --> 00:11:01,603
+Post name is a readable choice. And
+under users, you see who can do what.
+
+131
+00:11:01,603 --> 00:11:07,095
+Tom is an editor. He can publish, but he
+can't change the theme or the plugins.
+
+132
+00:11:10,563 --> 00:11:15,849
+WordPress can also become an online shop,
+with a solution such as WooCommerce.
+
+133
+00:11:15,849 --> 00:11:19,847
+It's a plugin, that adds
+products, a basket and a checkout.
+
+134
+00:11:19,847 --> 00:11:22,489
+So WordPress and Shopify can both sell.
+
+135
+00:11:22,489 --> 00:11:27,008
+But they're not the same thing.
+We'll compare them in a moment.
+
+136
+00:11:28,876 --> 00:11:32,907
+Flexibility also brings
+responsibility. With WordPress,
+
+137
+00:11:32,907 --> 00:11:36,864
+somebody has to take care
+of the hosting, the updates,
+
+138
+00:11:36,864 --> 00:11:41,555
+the backups, the security, and
+the compatibility of the plugins.
+
+139
+00:11:41,555 --> 00:11:46,422
+So ask before the project begins:
+who will do this every month?
+
+140
+00:11:51,890 --> 00:11:55,762
+Next, Shopify. Shopify is a
+hosted ecommerce platform.
+
+141
+00:11:55,762 --> 00:12:00,423
+It's designed to help businesses
+create and manage online stores.
+
+142
+00:12:00,423 --> 00:12:04,295
+You can sell physical products,
+and also digital ones,
+
+143
+00:12:04,295 --> 00:12:10,067
+as long as you follow the rules of the
+platform, and of the payment provider.
+
+144
+00:12:11,934 --> 00:12:15,208
+What will you find in the
+Shopify admin? Orders.
+
+145
+00:12:15,208 --> 00:12:20,254
+Products, with collections and inventory.
+Customers. Marketing, discounts,
+
+146
+00:12:20,254 --> 00:12:23,596
+and analytics. Below that
+are the sales channels,
+
+147
+00:12:23,596 --> 00:12:26,392
+such as the online store with its themes.
+
+148
+00:12:26,392 --> 00:12:29,711
+And there are apps, which add more functions.
+
+149
+00:12:31,579 --> 00:12:36,850
+We don't have a real shop to show you here,
+so we built a small demonstration store.
+
+150
+00:12:36,850 --> 00:12:39,737
+It's not Shopify, and Shopify looks different.
+
+151
+00:12:39,737 --> 00:12:42,373
+But the daily work follows the same logic.
+
+152
+00:12:42,373 --> 00:12:47,268
+Our fictional shop sells phone accessories.
+I add a product: a charging cable.
+
+153
+00:12:47,268 --> 00:12:51,409
+It needs a title, a description,
+a price, and the number in stock.
+
+154
+00:12:51,409 --> 00:12:55,111
+I put it in a collection,
+called cables. And I save it.
+
+155
+00:12:56,356 --> 00:12:59,143
+Now the product appears in the shop.
+
+156
+00:13:02,610 --> 00:13:06,004
+The look of a Shopify store
+comes from a theme, too.
+
+157
+00:13:06,004 --> 00:13:10,116
+You build the pages from sections:
+a banner, a row of products,
+
+158
+00:13:10,116 --> 00:13:14,489
+customer reviews, and a newsletter
+form. You can move the sections,
+
+159
+00:13:14,489 --> 00:13:18,862
+and change the texts and colours,
+without code. For bigger changes,
+
+160
+00:13:18,862 --> 00:13:24,137
+developers work with Shopify's own
+template language, which is called Liquid.
+
+161
+00:13:26,005 --> 00:13:31,009
+And now, a customer buys two of these
+cables. Let's go back to the admin.
+
+162
+00:13:31,009 --> 00:13:36,219
+There's a new order, with the customer,
+the products and the payment status.
+
+163
+00:13:36,219 --> 00:13:40,675
+Look at the stock: it was 40, and
+now it's 38. I pack the parcel,
+
+164
+00:13:40,675 --> 00:13:45,723
+and mark the order as sent. And the
+report shows the sales of the day.
+
+165
+00:13:49,191 --> 00:13:54,650
+That's the strength of an ecommerce platform.
+The products, the stock, the checkout,
+
+166
+00:13:54,650 --> 00:13:59,709
+the orders and the reports all work
+together. And the hosting is included.
+
+167
+00:14:01,576 --> 00:14:05,428
+But look at the costs, too.
+There's a monthly subscription.
+
+168
+00:14:05,428 --> 00:14:10,127
+There are fees for payments. And if
+you use an outside payment provider,
+
+169
+00:14:10,127 --> 00:14:13,326
+Shopify can charge an
+additional transaction fee.
+
+170
+00:14:13,326 --> 00:14:18,809
+Many apps have their own monthly price. And
+special customisation needs a developer.
+
+171
+00:14:18,809 --> 00:14:22,779
+Prices change, so always check
+the official pricing page.
+
+172
+00:14:24,647 --> 00:14:28,368
+There's one more question,
+that beginners often forget.
+
+173
+00:14:28,368 --> 00:14:32,360
+Which payment providers work
+in the country of your client?
+
+174
+00:14:32,360 --> 00:14:36,216
+Shopify's own payment service
+isn't available everywhere.
+
+175
+00:14:36,216 --> 00:14:40,052
+So check this first, before
+you design a single page.
+
+176
+00:14:41,919 --> 00:14:46,154
+So Shopify is a strong option
+for a store. But for a blog,
+
+177
+00:14:46,154 --> 00:14:51,952
+or a simple company website, you'd pay
+for functions that you may never use.
+
+178
+00:14:57,420 --> 00:15:02,070
+Now, Webflow. Webflow is a visual
+website development platform.
+
+179
+00:15:02,070 --> 00:15:07,902
+It gives designers a lot of control over
+layout, styling and responsive design.
+
+180
+00:15:07,902 --> 00:15:14,131
+It's often used for marketing websites,
+portfolios, and the websites of agencies.
+
+181
+00:15:15,999 --> 00:15:19,912
+The work area has four parts.
+On the left are the elements,
+
+182
+00:15:19,912 --> 00:15:23,693
+the pages and the structure.
+In the middle is the canvas.
+
+183
+00:15:23,693 --> 00:15:28,336
+That's the page itself. On the right
+is the style panel, with spacing,
+
+184
+00:15:28,336 --> 00:15:33,163
+size, typography and colour. And at
+the top, you preview and publish.
+
+185
+00:15:35,031 --> 00:15:40,098
+Let's try visual design in the browser.
+This isn't Webflow. It's GrapesJS,
+
+186
+00:15:40,098 --> 00:15:44,275
+a free, open-source page builder.
+The screens look different,
+
+187
+00:15:44,275 --> 00:15:49,137
+but the principles are similar. This
+is our canvas, with a simple page.
+
+188
+00:15:49,137 --> 00:15:50,780
+I click on the headline.
+
+189
+00:15:50,780 --> 00:15:55,275
+Now I can change its size, and
+its colour, in the style panel.
+
+190
+00:15:56,520 --> 00:16:00,682
+Next, I select the button,
+and give it more space inside.
+
+191
+00:16:00,682 --> 00:16:05,428
+And I can drag a new element onto
+the page. I'm not writing code.
+
+192
+00:16:05,428 --> 00:16:09,767
+But I'm using the same ideas:
+boxes, spacing and styles.
+
+193
+00:16:13,235 --> 00:16:16,892
+One idea is especially
+important in Webflow: the class.
+
+194
+00:16:16,892 --> 00:16:20,681
+A class is a style with a
+name. For example, main button.
+
+195
+00:16:20,681 --> 00:16:24,338
+You give the same class to
+every button on the website.
+
+196
+00:16:24,338 --> 00:16:28,925
+Then you change the colour once,
+and all the buttons change together.
+
+197
+00:16:28,925 --> 00:16:32,182
+That saves a lot of time.
+But choose clear names,
+
+198
+00:16:32,182 --> 00:16:36,754
+because after a year, nobody
+remembers what button seventeen was.
+
+199
+00:16:38,621 --> 00:16:43,710
+Now the responsive design. I switch to
+the tablet view, and then to the phone.
+
+200
+00:16:43,710 --> 00:16:47,167
+The headline is too large
+here. So I make it smaller,
+
+201
+00:16:47,167 --> 00:16:51,408
+only for this screen size. Back
+on the desktop, it's still large.
+
+202
+00:16:51,408 --> 00:16:55,050
+These different screen sizes
+are called breakpoints.
+
+203
+00:16:58,518 --> 00:17:03,526
+Webflow also has a CMS, with collections.
+A collection is like a table.
+
+204
+00:17:03,526 --> 00:17:07,969
+Each case study is one row, with
+a title, a picture and a text.
+
+205
+00:17:07,969 --> 00:17:13,047
+You design the page once. And the
+platform creates a page for every row.
+
+206
+00:17:13,047 --> 00:17:18,093
+So the client can add a new case
+study, without touching the design.
+
+207
+00:17:19,961 --> 00:17:24,692
+For each page, you can also edit
+the SEO title and the description.
+
+208
+00:17:24,692 --> 00:17:29,776
+Then you publish. First, to a test
+address, and then to your own domain.
+
+209
+00:17:29,776 --> 00:17:32,568
+The hosting comes from the platform.
+
+210
+00:17:34,435 --> 00:17:39,425
+But Webflow has a learning curve. If
+you don't understand boxes and classes,
+
+211
+00:17:39,425 --> 00:17:44,152
+the design panel can feel overwhelming
+at first. Check the plan as well:
+
+212
+00:17:44,152 --> 00:17:49,273
+how many CMS items are included? And
+which integrations does the project need?
+
+213
+00:17:49,273 --> 00:17:53,804
+And look at the exit. With a paid
+workspace, you can export the code.
+
+214
+00:17:53,804 --> 00:17:58,715
+But the CMS content, and the function
+of the forms, are not part of it.
+
+215
+00:18:00,583 --> 00:18:05,274
+So Webflow can be a good choice,
+when design control really matters,
+
+216
+00:18:05,274 --> 00:18:09,457
+and when somebody in the team
+is ready to learn the tool.
+
+217
+00:18:14,925 --> 00:18:17,963
+Beyond these three, there are other platforms.
+
+218
+00:18:17,963 --> 00:18:20,855
+Let's take a brief look at four options.
+
+219
+00:18:22,723 --> 00:18:26,723
+Wix is a hosted website builder.
+You begin with a template,
+
+220
+00:18:26,723 --> 00:18:31,062
+move the elements on the page,
+and switch on business functions,
+
+221
+00:18:31,062 --> 00:18:33,299
+such as bookings or a small shop.
+
+222
+00:18:33,299 --> 00:18:38,227
+For a local business that needs a
+simple website, this can be enough.
+
+223
+00:18:40,095 --> 00:18:44,984
+Squarespace is a hosted platform,
+too. It's often used for portfolios,
+
+224
+00:18:44,984 --> 00:18:50,432
+creative businesses and small companies.
+Its templates give you a clear design
+
+225
+00:18:50,432 --> 00:18:52,667
+framework. That helps beginners.
+
+226
+00:18:52,667 --> 00:18:56,829
+But it can feel limiting, if
+you want something unusual.
+
+227
+00:18:58,696 --> 00:19:04,320
+Wix Studio comes from the same company
+as Wix. But it's made for professionals,
+
+228
+00:19:04,320 --> 00:19:10,016
+such as agencies and freelancers. It
+offers more control over responsive design,
+
+229
+00:19:10,016 --> 00:19:13,505
+and tools for working on
+several client projects.
+
+230
+00:19:13,505 --> 00:19:18,311
+So don't confuse the two, when a
+client simply says: we use Wix.
+
+231
+00:19:20,179 --> 00:19:25,081
+And then there's custom development.
+It makes sense when a business needs
+
+232
+00:19:25,081 --> 00:19:29,714
+specialised functions, that no
+standard platform offers. For example,
+
+233
+00:19:29,714 --> 00:19:35,086
+a portal that connects customers, warehouses
+and invoices. Plan a larger budget.
+
+234
+00:19:35,086 --> 00:19:40,171
+And plan for the years after the
+launch, not only for the launch itself.
+
+235
+00:19:42,039 --> 00:19:46,731
+Many platforms can now create a first
+draft with artificial intelligence.
+
+236
+00:19:46,731 --> 00:19:51,230
+You describe the business, and you
+receive a layout, texts and images.
+
+237
+00:19:51,230 --> 00:19:55,536
+That's a quick start. But check
+everything. The facts can be wrong,
+
+238
+00:19:55,536 --> 00:20:00,486
+the text can sound like everybody else's,
+and the draft doesn't know the goal
+
+239
+00:20:00,486 --> 00:20:06,006
+of your client. So use it for the first
+version, and never for the final decision.
+
+240
+00:20:07,874 --> 00:20:11,318
+Which option is right? It
+depends on five things.
+
+241
+00:20:11,318 --> 00:20:15,396
+The complexity of the project.
+The technical requirements.
+
+242
+00:20:15,396 --> 00:20:19,864
+The budget. The integrations.
+And the long-term maintenance.
+
+243
+00:20:25,331 --> 00:20:29,073
+Now let's compare all the
+platforms in one table.
+
+244
+00:20:29,973 --> 00:20:34,679
+WordPress. Typical use: blogs,
+business websites and publishing.
+
+245
+00:20:34,679 --> 00:20:38,458
+The main consideration:
+hosting and maintenance.
+
+246
+00:20:39,358 --> 00:20:42,381
+Shopify. Typical use: ecommerce stores.
+
+247
+00:20:42,381 --> 00:20:47,049
+The main consideration:
+subscription, and platform costs.
+
+248
+00:20:47,949 --> 00:20:51,579
+Webflow. Typical use:
+design-led business websites.
+
+249
+00:20:51,579 --> 00:20:56,883
+The main consideration: the learning
+curve, and the limits of the plan.
+
+250
+00:20:57,783 --> 00:21:00,893
+Wix. Typical use: small business websites.
+
+251
+00:21:00,893 --> 00:21:05,883
+The main consideration: flexibility,
+and the limits of the plan.
+
+252
+00:21:06,783 --> 00:21:11,183
+Squarespace. Typical use:
+portfolios and creative websites.
+
+253
+00:21:11,183 --> 00:21:15,609
+The main consideration: the
+constraints of the platform.
+
+254
+00:21:16,509 --> 00:21:21,211
+And custom development. Typical
+use: specialised applications.
+
+255
+00:21:21,211 --> 00:21:26,315
+The main consideration: the cost
+of development and maintenance.
+
+256
+00:21:28,182 --> 00:21:32,956
+WordPress and Shopify are often
+compared. So let's be precise.
+
+257
+00:21:32,956 --> 00:21:37,191
+WordPress is a CMS for content,
+that can learn to sell.
+
+258
+00:21:37,191 --> 00:21:41,829
+Shopify is a store system,
+that can also publish content.
+
+259
+00:21:42,729 --> 00:21:47,900
+With WordPress, you choose the hosting,
+and you're responsible for the updates.
+
+260
+00:21:47,900 --> 00:21:50,388
+With Shopify, the hosting is included,
+
+261
+00:21:50,388 --> 00:21:54,172
+but you accept the rules and
+the fees of the platform.
+
+262
+00:21:56,040 --> 00:22:00,165
+Here's a common mistake. An
+agency only knows one platform,
+
+263
+00:22:00,165 --> 00:22:05,059
+so every client gets that platform.
+That's comfortable for the agency.
+
+264
+00:22:05,059 --> 00:22:11,111
+But it isn't advice. Don't recommend a
+platform, simply because you like to use it.
+
+265
+00:22:12,979 --> 00:22:16,357
+Ask the client seven questions instead.
+
+266
+00:22:17,257 --> 00:22:22,052
+What type of website do you need? How
+many products or pages will it have?
+
+267
+00:22:22,052 --> 00:22:26,255
+Do you need ecommerce functions?
+Who will update the website?
+
+268
+00:22:27,155 --> 00:22:30,635
+What integrations are
+required? What is your budget?
+
+269
+00:22:30,635 --> 00:22:33,963
+And how much custom functionality do you need?
+
+270
+00:22:35,831 --> 00:22:38,088
+Let's practise with four cases.
+
+271
+00:22:38,088 --> 00:22:42,603
+Case one: a law firm wants to
+publish two articles every week.
+
+272
+00:22:42,603 --> 00:22:45,151
+The most important need is content.
+
+273
+00:22:45,151 --> 00:22:50,426
+So WordPress is a strong candidate,
+together with a maintenance plan.
+
+274
+00:22:52,293 --> 00:22:57,910
+Case two: a couple sells handmade bags,
+and wants to start with 60 products.
+
+275
+00:22:57,910 --> 00:23:00,867
+Stock, payment and delivery matter most.
+
+276
+00:23:00,867 --> 00:23:06,734
+So evaluate Shopify first, and check
+the payment providers in their country.
+
+277
+00:23:08,601 --> 00:23:13,137
+Case three: a design studio has
+eight pages, a strong visual brand,
+
+278
+00:23:13,137 --> 00:23:16,590
+and a designer in the team.
+Webflow could fit well.
+
+279
+00:23:16,590 --> 00:23:22,007
+But if the studio has no time to learn
+it, Squarespace may be the better choice.
+
+280
+00:23:22,007 --> 00:23:27,335
+You see: the same website, but a
+different team, and so a different answer.
+
+281
+00:23:29,202 --> 00:23:33,444
+And case four: a language school
+wants to sell online courses.
+
+282
+00:23:33,444 --> 00:23:39,258
+The students need an account, lessons, tests
+and certificates. WordPress can do this,
+
+283
+00:23:39,258 --> 00:23:43,089
+with a learning plugin. There
+are also hosted platforms,
+
+284
+00:23:43,089 --> 00:23:46,373
+that are made only for
+courses. So compare both.
+
+285
+00:23:46,373 --> 00:23:50,317
+And ask how many students
+will learn at the same time.
+
+286
+00:23:52,184 --> 00:23:55,864
+What if the client already
+has a website? Don't move it,
+
+287
+00:23:55,864 --> 00:24:01,384
+only because another platform looks more
+modern. First, ask what doesn't work today.
+
+288
+00:24:01,384 --> 00:24:06,182
+Sometimes a better text, or a faster
+hosting service, solves the problem.
+
+289
+00:24:06,182 --> 00:24:11,032
+Moving makes sense, when the platform
+itself blocks an important goal.
+
+290
+00:24:16,499 --> 00:24:19,188
+Let's work through a practical example.
+
+291
+00:24:19,188 --> 00:24:24,014
+We're planning a website for our
+fictional agency, Northlight Digital.
+
+292
+00:24:24,014 --> 00:24:28,151
+It offers SEO, website development,
+Google Ads and Meta Ads.
+
+293
+00:24:28,151 --> 00:24:32,607
+And we don't begin with a theme.
+We begin with the structure.
+
+294
+00:24:34,475 --> 00:24:40,341
+Here is our sitemap. At the top is the
+homepage. Below it are about us, services,
+
+295
+00:24:40,341 --> 00:24:45,991
+portfolio, blog and contact us. And under
+services, there are four pages: SEO,
+
+296
+00:24:45,991 --> 00:24:51,963
+website design and development, Google
+Ads management, and Meta Ads management.
+
+297
+00:24:53,830 --> 00:24:59,024
+Next, the essential features.
+Responsive navigation. A contact form.
+
+298
+00:24:59,024 --> 00:25:03,856
+A call to action for service
+enquiries. A portfolio section.
+
+299
+00:25:04,756 --> 00:25:10,579
+Blog functions. Analytics. And settings
+for search engine optimisation.
+
+300
+00:25:12,446 --> 00:25:16,414
+Before we build, we collect the
+content. Who writes the texts?
+
+301
+00:25:16,414 --> 00:25:20,766
+Where do the photos come from, and
+do we have the right to use them?
+
+302
+00:25:20,766 --> 00:25:22,558
+And who approves everything?
+
+303
+00:25:22,558 --> 00:25:26,527
+Many website projects are late
+because the content is missing,
+
+304
+00:25:26,527 --> 00:25:31,961
+and not because of the technology. So put
+a name, and a date, next to every page.
+
+305
+00:25:33,828 --> 00:25:38,360
+Now we build it in WordPress.
+Most of the pages already exist.
+
+306
+00:25:38,360 --> 00:25:42,015
+One service is still
+missing. So I add a new page,
+
+307
+00:25:42,015 --> 00:25:46,254
+with the title: Meta Ads
+management. In the page settings,
+
+308
+00:25:46,254 --> 00:25:51,256
+I choose the parent page. It's
+services. Then I publish the page.
+
+309
+00:25:52,501 --> 00:25:55,573
+In the list, you can now see the structure.
+
+310
+00:25:55,573 --> 00:26:01,040
+The service pages are indented, below
+services. It's exactly our sitemap.
+
+311
+00:26:04,508 --> 00:26:08,989
+Next, the navigation. I open
+the editor, and then navigation.
+
+312
+00:26:08,989 --> 00:26:14,939
+These are the items of our main menu. Now
+let's visit the website, as a customer.
+
+313
+00:26:14,939 --> 00:26:20,038
+I open services, then the portfolio,
+and finally the contact page.
+
+314
+00:26:23,506 --> 00:26:28,587
+And how does it look on a phone? The
+menu is now behind an icon. I open it,
+
+315
+00:26:28,587 --> 00:26:30,484
+and all the pages are there.
+
+316
+00:26:30,484 --> 00:26:34,596
+The theme does this for us.
+But we still have to test it.
+
+317
+00:26:38,064 --> 00:26:43,329
+Before the launch, go through a short
+checklist. Send a test message with every form.
+
+318
+00:26:43,329 --> 00:26:47,293
+Click on every link in the menu.
+Read the pages on a real phone.
+
+319
+00:26:47,293 --> 00:26:52,062
+Check that analytics is running, with
+the consent that your country requires.
+
+320
+00:26:52,062 --> 00:26:55,902
+Make a backup. And in WordPress,
+look at the reading settings.
+
+321
+00:26:55,902 --> 00:26:59,742
+One small box there asks search
+engines not to index the site.
+
+322
+00:26:59,742 --> 00:27:03,771
+It's useful during the work,
+and a disaster after the launch.
+
+323
+00:27:05,638 --> 00:27:09,832
+You can use this planning process
+with WordPress, with Webflow,
+
+324
+00:27:09,832 --> 00:27:14,027
+or with any other platform. First
+the goal, then the structure,
+
+325
+00:27:14,027 --> 00:27:18,421
+then the features, and only then
+the tool. The platform is a tool.
+
+326
+00:27:18,421 --> 00:27:22,932
+The business strategy decides
+what the website needs to achieve.
+
+327
+00:27:28,400 --> 00:27:33,604
+The platform also influences your
+SEO work. Depending on the platform,
+
+328
+00:27:33,604 --> 00:27:38,537
+and on its configuration, you
+may be able to manage ten things.
+
+329
+00:27:39,437 --> 00:27:43,367
+Page titles. Meta
+descriptions. URL structures.
+
+330
+00:27:43,367 --> 00:27:46,793
+Alternative text for images. Headings.
+
+331
+00:27:47,693 --> 00:27:54,519
+XML sitemaps. Canonical tags. Redirects.
+Structured data. And internal links.
+
+332
+00:27:56,386 --> 00:28:02,258
+Let's see what WordPress offers, without
+any SEO plugin. I open a page in the editor.
+
+333
+00:28:02,258 --> 00:28:07,301
+In the settings, I can change the last
+part of the web address, the slug.
+
+334
+00:28:07,301 --> 00:28:11,972
+In the document overview, I can
+check the order of the headings.
+
+335
+00:28:13,217 --> 00:28:17,940
+And WordPress creates an XML
+sitemap automatically. Here it is:
+
+336
+00:28:17,940 --> 00:28:22,988
+a list for search engines, with
+all the pages that may be found.
+
+337
+00:28:26,456 --> 00:28:31,807
+But something is missing. There's no
+field for an individual meta description,
+
+338
+00:28:31,807 --> 00:28:37,020
+and no simple tool for redirects. For
+this, many websites use an SEO plugin.
+
+339
+00:28:37,020 --> 00:28:40,107
+Other platforms include some of these fields.
+
+340
+00:28:40,107 --> 00:28:44,885
+So check the functions, and the
+plan, before you promise anything.
+
+341
+00:28:46,752 --> 00:28:51,683
+SEO is especially important, when a
+website moves to another platform.
+
+342
+00:28:51,683 --> 00:28:54,501
+The addresses of the pages often change.
+
+343
+00:28:54,501 --> 00:28:57,319
+So make a list of all the old addresses,
+
+344
+00:28:57,319 --> 00:29:00,700
+and connect each one with
+the matching new page.
+
+345
+00:29:00,700 --> 00:29:05,631
+This is called a redirect. Without
+it, visitors land on an error page,
+
+346
+00:29:05,631 --> 00:29:09,685
+and the website can lose
+visibility in search results.
+
+347
+00:29:11,552 --> 00:29:17,812
+And here's a dangerous myth. I installed
+an SEO plugin, so my website is optimised.
+
+348
+00:29:17,812 --> 00:29:22,790
+No. A plugin only gives you the
+fields. You still need a strategy,
+
+349
+00:29:22,790 --> 00:29:28,094
+useful content, good technical
+quality, and a good user experience.
+
+350
+00:29:29,961 --> 00:29:34,874
+After the launch, connect the website
+with Google Search Console. It's free,
+
+351
+00:29:34,874 --> 00:29:38,882
+and it works with every platform.
+You can submit your sitemap,
+
+352
+00:29:38,882 --> 00:29:41,467
+see which pages are in the Google index,
+
+353
+00:29:41,467 --> 00:29:45,152
+and find out which searches
+bring people to your website.
+
+354
+00:29:45,152 --> 00:29:50,379
+This drawing shows you the idea. You
+need your own website, to see real data.
+
+355
+00:29:52,247 --> 00:29:55,575
+Many technical changes will
+be done by a developer.
+
+356
+00:29:55,575 --> 00:29:58,772
+So write your recommendation
+clearly. Which page?
+
+357
+00:29:58,772 --> 00:30:02,883
+What should change? Why does it
+matter? And how do we check it?
+
+358
+00:30:02,883 --> 00:30:06,721
+That's how marketers and
+developers work well together.
+
+359
+00:30:12,189 --> 00:30:15,194
+Let's put everything into a simple framework.
+
+360
+00:30:15,194 --> 00:30:19,451
+Start with one question: what
+does the business mainly need?
+
+361
+00:30:20,351 --> 00:30:23,868
+Content publishing, and flexible management?
+
+362
+00:30:23,868 --> 00:30:29,223
+Then consider a CMS, such as
+WordPress. An integrated online store?
+
+363
+00:30:29,223 --> 00:30:34,108
+Evaluate Shopify. Visual design
+control? Evaluate Webflow.
+
+364
+00:30:35,008 --> 00:30:39,038
+A simple, hosted website?
+Consider Wix or Squarespace.
+
+365
+00:30:39,038 --> 00:30:43,366
+Or highly specialised workflows,
+and complex integrations?
+
+366
+00:30:43,366 --> 00:30:46,302
+Then investigate custom development.
+
+367
+00:30:48,170 --> 00:30:54,098
+That's your first direction, but not your
+final decision. Now compare ten points.
+
+368
+00:30:54,998 --> 00:31:00,457
+One: business requirements. Two:
+budget. Three: ease of management.
+
+369
+00:31:00,457 --> 00:31:04,699
+Four: design flexibility.
+Five: SEO requirements.
+
+370
+00:31:05,599 --> 00:31:11,415
+Six: integrations. Seven: security
+and maintenance. Eight: scalability.
+
+371
+00:31:11,415 --> 00:31:16,417
+Nine: ownership and portability.
+And ten: long-term costs.
+
+372
+00:31:18,284 --> 00:31:22,739
+Two of these points are often
+forgotten. Ownership and portability:
+
+373
+00:31:22,739 --> 00:31:25,998
+can you take your content
+with you, if you leave?
+
+374
+00:31:25,998 --> 00:31:31,184
+WordPress has an export function, and
+you can move the files and the database.
+
+375
+00:31:31,184 --> 00:31:36,222
+On hosted platforms, usually only a
+part of the website can be exported.
+
+376
+00:31:38,089 --> 00:31:43,571
+And the long-term costs. Don't compare
+only the first month. Add up three years:
+
+377
+00:31:43,571 --> 00:31:47,270
+the platform or the hosting,
+themes, apps and plugins,
+
+378
+00:31:47,270 --> 00:31:50,628
+and the working hours for
+maintenance. Sometimes,
+
+379
+00:31:50,628 --> 00:31:54,303
+the cheapest start is the
+most expensive solution.
+
+380
+00:31:56,171 --> 00:32:00,683
+Here's a practical method. Give each
+point a weight, from one to three.
+
+381
+00:32:00,683 --> 00:32:04,497
+Give each platform a score,
+from one to five. Multiply them,
+
+382
+00:32:04,497 --> 00:32:08,056
+and add everything up. In
+this example, platform A wins.
+
+383
+00:32:08,056 --> 00:32:12,759
+The numbers don't decide for you. But
+they show the client how you reached
+
+384
+00:32:12,759 --> 00:32:17,395
+your recommendation: with evidence,
+and not with personal preference.
+
+385
+00:32:19,262 --> 00:32:23,870
+And how do you say it to the client?
+Use three sentences. One, the need:
+
+386
+00:32:23,870 --> 00:32:28,030
+you want to publish two articles
+every week, without a developer.
+
+387
+00:32:28,030 --> 00:32:32,381
+Two, the recommendation: we suggest
+WordPress, with managed hosting.
+
+388
+00:32:32,381 --> 00:32:36,157
+And three, the honest limitation:
+it needs regular updates,
+
+389
+00:32:36,157 --> 00:32:38,653
+so please plan a few hours every month.
+
+390
+00:32:38,653 --> 00:32:42,998
+A recommendation that names its
+own weakness creates more trust.
+
+391
+00:32:48,466 --> 00:32:52,433
+Let's summarise today's lesson.
+We learned what a CMS is.
+
+392
+00:32:52,433 --> 00:32:57,652
+We worked in a real WordPress dashboard.
+We explored Shopify, Webflow, Wix,
+
+393
+00:32:57,652 --> 00:33:02,315
+Squarespace and custom development.
+We compared their typical uses,
+
+394
+00:33:02,315 --> 00:33:08,272
+their advantages and their limitations.
+And we built a framework for the decision.
+
+395
+00:33:10,139 --> 00:33:12,336
+The most important point is this.
+
+396
+00:33:12,336 --> 00:33:16,330
+There is no single best website
+platform for every business.
+
+397
+00:33:16,330 --> 00:33:19,725
+The right platform meets
+the business requirements,
+
+398
+00:33:19,725 --> 00:33:24,435
+supports the marketing strategy,
+and can be maintained effectively.
+
+399
+00:33:26,302 --> 00:33:31,512
+Now it's your turn. Your assignment is
+to choose the right website platform
+
+400
+00:33:31,512 --> 00:33:36,860
+for a business. Choose one: a digital
+marketing agency, an electronics store,
+
+401
+00:33:36,860 --> 00:33:41,374
+a restaurant, an online education
+platform, a personal portfolio,
+
+402
+00:33:41,374 --> 00:33:46,417
+or a clothing brand. Then write a
+professional recommendation report.
+
+403
+00:33:48,284 --> 00:33:51,129
+Your report needs twelve sections.
+
+404
+00:33:52,029 --> 00:33:57,111
+The business overview. The website
+objectives. The required functions.
+
+405
+00:33:57,111 --> 00:34:02,298
+The target audience. The recommended
+platform. And two alternatives.
+
+406
+00:34:03,198 --> 00:34:09,609
+A comparison. The cost categories. The SEO
+requirements. Maintenance and security.
+
+407
+00:34:09,609 --> 00:34:14,940
+Scalability. And your final
+recommendation, with a justification.
+
+408
+00:34:16,808 --> 00:34:19,343
+Submit it as a PDF, or in Google Docs.
+
+409
+00:34:19,343 --> 00:34:24,815
+We'll look at your understanding of the
+platforms, the quality of your comparison,
+
+410
+00:34:24,815 --> 00:34:29,286
+the fit with the business needs,
+the limitations that you've found,
+
+411
+00:34:29,286 --> 00:34:34,140
+your awareness of the budget, and
+the quality of your recommendation.
+
+412
+00:34:36,008 --> 00:34:39,298
+In the next lesson, we'll
+plan a website in detail.
+
+413
+00:34:39,298 --> 00:34:43,040
+We'll look at website planning,
+wireframes and navigation,
+
+414
+00:34:43,040 --> 00:34:45,363
+and the structure of a landing page.
+
+415
+00:34:45,363 --> 00:34:49,226
+Thank you for watching. I'll
+see you in the next lesson.
+
+416
+00:34:51,093 --> 00:34:53,740
+Lesson 2.6 completed.

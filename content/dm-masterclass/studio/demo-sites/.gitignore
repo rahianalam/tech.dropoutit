@@ -1,2 +1,4 @@
 assets/
 certs/
+platforms/*.js
+platforms/*.css

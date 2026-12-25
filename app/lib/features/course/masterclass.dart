@@ -174,6 +174,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to build a landing page and do a 12-step website audit', 'ল্যান্ডিং পেজের গঠন আর ১২ ধাপে ওয়েবসাইট অডিট করার উপায়'),
     ],
   ),
+  (
+    title: 'Lesson 2.6: Website Platforms and CMS – WordPress, Shopify, Webflow and Website Builders',
+    url: '$_repo/40cd87f41bafd23943394853bb7550f3877a7cc5/content/dm-masterclass/lesson-2-6/dm-masterclass-lesson-2-6.mp4',
+    minutes: 35,
+    points: [
+      ('What a CMS is, and the daily work in a real WordPress dashboard', 'CMS কী, আর আসল WordPress ড্যাশবোর্ডে প্রতিদিনের কাজ'),
+      ('When Shopify, Webflow, Wix or Squarespace fits, and their limitations', 'Shopify, Webflow, Wix বা Squarespace কখন মানায়, আর তাদের সীমাবদ্ধতা'),
+      ('How to plan the structure of a website before choosing a tool', 'টুল বাছার আগে ওয়েবসাইটের কাঠামো পরিকল্পনার উপায়'),
+      ('A framework to recommend the right platform to a client', 'ক্লায়েন্টকে সঠিক প্ল্যাটফর্ম সুপারিশ করার একটি কাঠামো'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
