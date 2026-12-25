@@ -25,6 +25,7 @@ const LESSON_2_2 = 'fd6a5553cb3971f5e200e92dc047d5ce7291e439';
 const LESSON_2_3 = '2a21c41a5bab759848b03190482d9825718dae28';
 const LESSON_2_4 = '5e76e11c5b2c12d60c12863f903cc72b04d8a402';
 const LESSON_2_5 = '4f00b7e6445375b26a486fcedf6d95bfd97f36db';
+const LESSON_2_6 = '40cd87f41bafd23943394853bb7550f3877a7cc5';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -133,6 +134,13 @@ const modules = [
         durationSec: 2189,
         content:
           'What a website is and how it works: domain names, DNS and hosting, website types and structure, UX and UI, responsive and mobile-friendly design, speed and Core Web Vitals, landing pages, calls to action and content structure, with real browser recordings of fictional demonstration websites and a 12-step audit. Assignment: conduct a professional website audit.',
+      },
+      {
+        title: 'Lesson 2.6: Website Platforms and CMS – WordPress, Shopify, Webflow and Website Builders',
+        mediaKey: file(LESSON_2_6, 'lesson-2-6/dm-masterclass-lesson-2-6.mp4'),
+        durationSec: 2111,
+        content:
+          'What a CMS is, types of website platforms, WordPress, Shopify, Webflow, Wix, Squarespace and custom development, their typical uses, costs and limitations, planning a website structure, CMS and SEO, and a framework to choose the right platform. With real recordings of WordPress 7.2; other tools are labelled demonstrations. Assignment: write a platform recommendation report.',
       },
     ],
   },
