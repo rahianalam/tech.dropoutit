@@ -187,7 +187,7 @@ const masterclassLessons = <MasterclassLesson>[
   ),
   (
     title: 'Lesson 2.7: Website Planning, Wireframes and Landing Page Structure',
-    url: '$_repo/SHA27/content/dm-masterclass/lesson-2-7/dm-masterclass-lesson-2-7.mp4',
+    url: '$_repo/8a187516c094a0239331d345629ccf712a5fd7b6/content/dm-masterclass/lesson-2-7/dm-masterclass-lesson-2-7.mp4',
     minutes: 35,
     points: [
       ('How to turn business requirements into goals, user actions and conversions', 'ব্যবসার চাহিদা থেকে লক্ষ্য, ইউজার অ্যাকশন ও কনভার্সন ঠিক করার উপায়'),

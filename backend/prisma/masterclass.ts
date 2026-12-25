@@ -26,7 +26,7 @@ const LESSON_2_3 = '2a21c41a5bab759848b03190482d9825718dae28';
 const LESSON_2_4 = '5e76e11c5b2c12d60c12863f903cc72b04d8a402';
 const LESSON_2_5 = '4f00b7e6445375b26a486fcedf6d95bfd97f36db';
 const LESSON_2_6 = '40cd87f41bafd23943394853bb7550f3877a7cc5';
-const LESSON_2_7 = 'SHA27';
+const LESSON_2_7 = '8a187516c094a0239331d345629ccf712a5fd7b6';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
