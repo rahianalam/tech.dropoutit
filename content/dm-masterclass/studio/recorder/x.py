@@ -4,7 +4,7 @@ from Xlib import X,XK,display
 from Xlib.ext import xtest
 d=display.Display(sys.argv[1]); px,py=[float(v) for v in sys.argv[2:4]]
 def mv(x,y): xtest.fake_input(d,X.MotionNotify,x=int(round(x)),y=int(round(y))); d.sync()
-NAMES={' ':'space','.':'period',',':'comma','-':'minus','/':'slash','?':'question','!':'exclam','@':'at',':':'colon','\n':'Return',"'":'apostrophe'}
+NAMES={' ':'space','.':'period',',':'comma','-':'minus','/':'slash','?':'question','!':'exclam','@':'at',':':'colon','#':'numbersign','\n':'Return',"'":'apostrophe'}
 def key(sym,down): xtest.fake_input(d,X.KeyPress if down else X.KeyRelease,d.keysym_to_keycode(sym)); d.sync()
 def tap(ks):
     s=XK.string_to_keysym(ks); kc=d.keysym_to_keycode(s); sh=d.keycode_to_keysym(kc,0)!=s

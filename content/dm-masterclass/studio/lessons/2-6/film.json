@@ -1,0 +1,50 @@
+{
+"id": "2.6",
+"names": [
+"Introduction: Choosing the Right Website Platform",
+"What Is a CMS?",
+"Understanding Website Platforms",
+"WordPress Explained",
+"Shopify Explained",
+"Webflow Explained",
+"Other Website Builders and Platforms",
+"Platform Comparison: Which One Should You Choose?",
+"Practical Demonstration: Building a Website Structure",
+"CMS, SEO and Digital Marketing",
+"Website Platform Selection Framework",
+"Summary and Student Assignment"
+],
+"notice": "The WordPress screens are real (version 7.2, on a local computer). The store and the page builder (GrapesJS, open source) are demonstrations, not Shopify or Webflow. The businesses, people, prices and figures are fictional, except the W3Techs figures.<br>Platform names are trademarks of their owners. No endorsement implied.",
+"photos": {
+"team": "3f81dc46066404ab",
+"phone": "043f3655deab6e7c",
+"lamp": "00a36f96e31731c4",
+"plan": "e9114065de005073",
+"talk": "4c61bb8eab1b58f0",
+"agency": "9b010d0128f888e7",
+"desk": "69ea275962c314b5",
+"boxes": "159b0499772cbabf",
+"screens": "ad7048596f0e7a5f",
+"citynight": "65b3751f8d953e23",
+"owner": "ef09fc73b1afc5f9",
+"rack": "716e6ebd8803ebe6",
+"writer": "8de12cf5e5636532",
+"students": "0bee6b7507845d34",
+"office": "8108bd05bbfd271a",
+"s_shop": "1f4495cae0b8ba72",
+"group": "3a739b0a9f2c748c",
+"launch": "0e4332e5c234255c",
+"workshop": "37eecbdbbebfef53",
+"s_tools": "b5c672875098d4cc",
+"s_home": "40da7d2ae3dfe2c1",
+"front": "bf84daf0f99a68bd",
+"meet": "3d274a29972b35a3",
+"kitchen_w": "b83eed6a7adfef83"
+},
+"warm": [
+"front"
+],
+"uncropped": [],
+"focus": {},
+"box": {}
+}
