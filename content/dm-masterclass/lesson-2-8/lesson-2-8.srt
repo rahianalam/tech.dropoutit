@@ -1,0 +1,2480 @@
+1
+00:00:01,600 --> 00:00:06,540
+Do you remember the sitemap, and
+the wireframe, from our last lesson?
+
+2
+00:00:06,540 --> 00:00:11,945
+Boxes, lines, and a clear plan. Today,
+this plan becomes a real website.
+
+3
+00:00:13,812 --> 00:00:18,276
+Imagine that a client wants a
+professional website for their business.
+
+4
+00:00:18,276 --> 00:00:23,123
+You've already identified the required
+pages. You've planned the navigation.
+
+5
+00:00:23,123 --> 00:00:28,283
+And you've designed the layout. The next
+step is to build the actual website.
+
+6
+00:00:30,150 --> 00:00:34,653
+But why WordPress? It's free software,
+and one of the most widely used
+
+7
+00:00:34,653 --> 00:00:38,963
+systems for websites. You can move
+your website to another hosting.
+
+8
+00:00:38,963 --> 00:00:42,436
+And there's a large community,
+that answers questions.
+
+9
+00:00:42,436 --> 00:00:45,266
+It isn't the right choice for every project.
+
+10
+00:00:45,266 --> 00:00:48,732
+But as a marketer, you'll
+meet it again and again.
+
+11
+00:00:51,750 --> 00:00:56,337
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+12
+00:01:02,555 --> 00:01:05,029
+This is Module 2, Lesson 2.8.
+
+13
+00:01:05,029 --> 00:01:10,228
+Website development basics,
+and WordPress practical setup.
+
+14
+00:01:14,695 --> 00:01:19,789
+We'll go through the complete workflow,
+step by step. We'll install WordPress,
+
+15
+00:01:19,789 --> 00:01:24,883
+configure the dashboard, choose a theme,
+and install the plugins that we need.
+
+16
+00:01:24,883 --> 00:01:29,128
+Then we'll create the pages, the
+menu and the basic SEO settings.
+
+17
+00:01:29,128 --> 00:01:34,211
+And finally, we'll make a backup, and
+check the website before the launch.
+
+18
+00:01:36,079 --> 00:01:41,105
+Everything that you'll see is a
+real installation of WordPress 7.2.
+
+19
+00:01:41,105 --> 00:01:45,006
+It runs on a test computer,
+and not on the internet.
+
+20
+00:01:45,006 --> 00:01:49,532
+The agency is fictional, and
+no real passwords are shown.
+
+21
+00:01:51,400 --> 00:01:55,765
+You don't have to become a programmer
+today. But after this lesson,
+
+22
+00:01:55,765 --> 00:02:00,977
+you'll understand how a WordPress website
+is set up. You can manage the content,
+
+23
+00:02:00,977 --> 00:02:06,570
+work together with developers, and prepare
+a website for your marketing campaigns.
+
+24
+00:02:12,037 --> 00:02:16,193
+Before we install WordPress,
+let's understand its structure.
+
+25
+00:02:16,193 --> 00:02:21,499
+Every WordPress website that you host
+yourself consists of several parts.
+
+26
+00:02:23,367 --> 00:02:27,579
+The first part is the WordPress
+core. That's the main software.
+
+27
+00:02:27,579 --> 00:02:31,055
+It manages the content, the
+users and the dashboard.
+
+28
+00:02:31,055 --> 00:02:33,662
+You don't change the files of the core.
+
+29
+00:02:33,662 --> 00:02:36,921
+The next update would overwrite your changes.
+
+30
+00:02:38,788 --> 00:02:41,015
+The second part is the database.
+
+31
+00:02:41,015 --> 00:02:46,650
+It stores the texts of your pages and
+posts, the settings, and the user accounts.
+
+32
+00:02:46,650 --> 00:02:51,283
+You can imagine it as a big
+cabinet with many labelled drawers.
+
+33
+00:02:53,150 --> 00:02:56,183
+If you open the database, you'll see tables.
+
+34
+00:02:56,183 --> 00:03:01,561
+One table contains the posts and the
+pages. Another one contains the settings.
+
+35
+00:03:01,561 --> 00:03:05,766
+And another one contains the
+users, with protected passwords.
+
+36
+00:03:05,766 --> 00:03:09,144
+You normally don't change
+anything here directly.
+
+37
+00:03:09,144 --> 00:03:12,427
+A small mistake can break the whole website.
+
+38
+00:03:14,295 --> 00:03:18,820
+The third part is the theme. It
+controls the visual presentation:
+
+39
+00:03:18,820 --> 00:03:23,763
+the layout, the fonts and the colours.
+The fourth part are the plugins.
+
+40
+00:03:23,763 --> 00:03:27,563
+They add new functions,
+for example a contact form.
+
+41
+00:03:29,431 --> 00:03:31,867
+The fifth part are the media files.
+
+42
+00:03:31,867 --> 00:03:35,486
+Images, videos and documents
+are stored in a folder.
+
+43
+00:03:35,486 --> 00:03:38,479
+The database only remembers where they are.
+
+44
+00:03:38,479 --> 00:03:43,004
+And the sixth part is the hosting
+environment. It's the computer,
+
+45
+00:03:43,004 --> 00:03:48,405
+with a web server and the programming
+language PHP, where everything runs.
+
+46
+00:03:50,272 --> 00:03:56,130
+Be careful with two names that sound alike.
+WordPress.org offers the free software,
+
+47
+00:03:56,130 --> 00:04:01,211
+that you install on your own hosting.
+That's what we use in this lesson.
+
+48
+00:04:01,211 --> 00:04:05,445
+WordPress dot com is a service,
+that runs WordPress for you.
+
+49
+00:04:05,445 --> 00:04:10,282
+It's easier to start with, but
+the functions depend on your plan.
+
+50
+00:04:12,150 --> 00:04:15,384
+So what happens when
+somebody opens your website?
+
+51
+00:04:15,384 --> 00:04:20,467
+The domain leads the browser to the
+hosting. There, WordPress starts to work.
+
+52
+00:04:20,467 --> 00:04:24,890
+It gets the content from the
+database, adds the design of the theme
+
+53
+00:04:24,890 --> 00:04:30,554
+and the functions of the plugins, and sends
+the finished page back to the visitor.
+
+54
+00:04:32,421 --> 00:04:36,788
+Why should a marketer know this?
+Because it helps you to find problems.
+
+55
+00:04:36,788 --> 00:04:40,417
+The design looks broken after
+an update? Look at the theme.
+
+56
+00:04:40,417 --> 00:04:44,722
+The form has stopped working? Look
+at the plugin. You see the message,
+
+57
+00:04:44,722 --> 00:04:49,458
+error establishing a database connection?
+Then the database can't be reached.
+
+58
+00:04:49,458 --> 00:04:54,629
+Now you can describe the problem clearly,
+and the developer can help you faster.
+
+59
+00:05:00,096 --> 00:05:06,101
+What do you need before the installation?
+For a live website, usually five things.
+
+60
+00:05:06,101 --> 00:05:11,007
+A registered domain name. A compatible
+hosting service. A database.
+
+61
+00:05:11,007 --> 00:05:16,162
+An SSL certificate. And access to
+the control panel of the hosting.
+
+62
+00:05:18,030 --> 00:05:22,847
+Let's start with the domain. It
+must point to the correct hosting.
+
+63
+00:05:22,847 --> 00:05:28,395
+This is done with DNS records, that we
+know from Lesson 2.5. After a change,
+
+64
+00:05:28,395 --> 00:05:32,920
+it can take some time, until the
+new address works everywhere.
+
+65
+00:05:32,920 --> 00:05:34,922
+So plan this step early.
+
+66
+00:05:36,789 --> 00:05:41,859
+Next, the hosting. Check whether it
+supports a current version of PHP,
+
+67
+00:05:41,859 --> 00:05:46,639
+and of the database. The requirements
+are listed on WordPress.org.
+
+68
+00:05:46,639 --> 00:05:52,071
+Ask about backups, about support, and
+about the costs after the first year.
+
+69
+00:05:52,071 --> 00:05:55,507
+A cheap start isn't always a cheap contract.
+
+70
+00:05:57,375 --> 00:06:02,031
+The control panel of a hosting
+looks different with every provider.
+
+71
+00:06:02,031 --> 00:06:06,131
+But you'll usually find the
+same areas. Domains, databases,
+
+72
+00:06:06,131 --> 00:06:10,301
+SSL certificates, the file
+manager, email accounts, backups,
+
+73
+00:06:10,301 --> 00:06:16,179
+and the installer for WordPress. Take ten
+minutes to find them, before you begin.
+
+74
+00:06:18,047 --> 00:06:20,595
+Why do we need the SSL certificate?
+
+75
+00:06:20,595 --> 00:06:25,180
+It encrypts the connection between
+the visitor and the website.
+
+76
+00:06:25,180 --> 00:06:30,276
+Then nobody on the way can read a
+password, or the text of an enquiry.
+
+77
+00:06:30,276 --> 00:06:34,133
+You recognise it by the
+letters HTTPS in the address.
+
+78
+00:06:34,133 --> 00:06:38,314
+Many providers include a
+certificate at no extra cost.
+
+79
+00:06:40,182 --> 00:06:44,544
+There are three common ways to
+install WordPress. Automatically:
+
+80
+00:06:44,544 --> 00:06:50,065
+many providers offer an installer in their
+control panel. You click on WordPress,
+
+81
+00:06:50,065 --> 00:06:54,019
+and choose your domain. Manually:
+you create the database,
+
+82
+00:06:54,019 --> 00:06:56,881
+and upload the files yourself. Or locally:
+
+83
+00:06:56,881 --> 00:07:00,403
+you use a test environment
+on your own computer.
+
+84
+00:07:02,271 --> 00:07:07,240
+Today, we use a local test environment,
+and install WordPress manually.
+
+85
+00:07:07,240 --> 00:07:12,489
+Why? Because then you'll see every
+step, that an automatic installer hides.
+
+86
+00:07:12,489 --> 00:07:16,409
+And if something goes wrong,
+no real website is damaged.
+
+87
+00:07:16,409 --> 00:07:22,188
+Tools like Local, or WordPress Studio,
+can prepare such an environment for you.
+
+88
+00:07:24,056 --> 00:07:27,863
+The first step is the
+database. This is phpMyAdmin,
+
+89
+00:07:27,863 --> 00:07:33,612
+a tool that many hosting providers offer.
+I type a name for the new database,
+
+90
+00:07:33,612 --> 00:07:38,864
+and click on create. Now the database
+exists, but it's still empty.
+
+91
+00:07:42,731 --> 00:07:48,004
+Next, the database needs its own user.
+I enter a user name, choose local,
+
+92
+00:07:48,004 --> 00:07:53,528
+and type a long password. You only
+see dots, and that's how it should be.
+
+93
+00:07:55,410 --> 00:07:59,930
+This user gets access to this one
+database, and to nothing else.
+
+94
+00:07:59,930 --> 00:08:04,591
+Now I save, and the user is ready.
+Write down these three details:
+
+95
+00:08:04,591 --> 00:08:08,372
+the database name, the
+user name and the password.
+
+96
+00:08:11,489 --> 00:08:15,706
+One important warning. If the
+client already has a website,
+
+97
+00:08:15,706 --> 00:08:20,996
+don't install anything over it. First
+make a backup. Check who has access.
+
+98
+00:08:20,996 --> 00:08:26,822
+And work on a copy, a so-called staging
+website, until everything is approved.
+
+99
+00:08:32,290 --> 00:08:37,382
+The WordPress files come from
+WordPress.org. You download the package,
+
+100
+00:08:37,382 --> 00:08:40,874
+unpack it, and upload the
+files to your hosting.
+
+101
+00:08:40,874 --> 00:08:46,435
+In our test environment, the files
+are already in place. So we can start.
+
+102
+00:08:48,303 --> 00:08:51,686
+I open the address of the
+website in the browser.
+
+103
+00:08:51,686 --> 00:08:57,003
+WordPress notices that it isn't configured
+yet, and greets us with this page.
+
+104
+00:08:57,003 --> 00:09:02,708
+It tells us what we need: the details of
+the database, that we've just created.
+
+105
+00:09:03,091 --> 00:09:06,255
+Before I continue, I look at the address bar.
+
+106
+00:09:06,255 --> 00:09:11,427
+The connection is secure. So the
+certificate works. And now: let's go.
+
+107
+00:09:13,644 --> 00:09:19,641
+Here, WordPress asks for the connection to
+the database. I enter the database name,
+
+108
+00:09:20,624 --> 00:09:22,159
+the user name,
+
+109
+00:09:23,141 --> 00:09:24,769
+and the password.
+
+110
+00:09:26,152 --> 00:09:30,963
+The database host is usually
+localhost. Your provider will tell you,
+
+111
+00:09:30,963 --> 00:09:35,034
+if it's different. The table
+prefix can stay as it is.
+
+112
+00:09:35,416 --> 00:09:41,222
+I submit the form. The connection works.
+WordPress can now talk to the database.
+
+113
+00:09:43,839 --> 00:09:48,872
+What has just happened? WordPress
+has created a file, called wp-config.
+
+114
+00:09:48,872 --> 00:09:54,827
+It contains the connection to the database,
+and secret keys that protect the logins.
+
+115
+00:09:54,827 --> 00:09:58,514
+Never send this file by
+email, and never publish it.
+
+116
+00:09:58,514 --> 00:10:02,308
+Whoever has it, may be
+able to reach your content.
+
+117
+00:10:04,176 --> 00:10:07,668
+Now comes the famous five-minute installation.
+
+118
+00:10:07,668 --> 00:10:11,865
+First, the title of the
+website: Northlight Digital.
+
+119
+00:10:13,447 --> 00:10:16,300
+Then a user name for the administrator.
+
+120
+00:10:16,300 --> 00:10:20,573
+Don't use admin, because
+attackers try this name first.
+
+121
+00:10:21,956 --> 00:10:24,608
+WordPress suggests a strong password.
+
+122
+00:10:24,608 --> 00:10:28,513
+I've hidden it, and saved
+it in a password manager.
+
+123
+00:10:29,496 --> 00:10:33,111
+Next, the email address of the administrator.
+
+124
+00:10:34,493 --> 00:10:40,167
+And here's an important box: discourage
+search engines from indexing this site.
+
+125
+00:10:40,167 --> 00:10:45,013
+For a test website, I tick it.
+Now I click on install WordPress.
+
+126
+00:10:49,130 --> 00:10:52,396
+Success! WordPress has been installed.
+
+127
+00:10:53,178 --> 00:10:57,760
+I click on log in, and enter
+my user name and the password.
+
+128
+00:11:00,643 --> 00:11:03,998
+And here we are. This is
+the WordPress dashboard,
+
+129
+00:11:03,998 --> 00:11:07,467
+the central place where
+you manage the website.
+
+130
+00:11:10,084 --> 00:11:14,405
+Please remember that little box.
+It's useful during the development.
+
+131
+00:11:14,405 --> 00:11:18,789
+But if you forget to remove it,
+search engines are asked to stay away
+
+132
+00:11:18,789 --> 00:11:23,423
+from your finished website. We'll
+come back to it, before the launch.
+
+133
+00:11:25,291 --> 00:11:29,194
+Your administrator account is
+the key to the whole website.
+
+134
+00:11:29,194 --> 00:11:34,421
+So use a long and unique password. Never
+share one account with the whole team.
+
+135
+00:11:34,421 --> 00:11:37,663
+And don't use the password
+of your email account.
+
+136
+00:11:37,663 --> 00:11:41,023
+If one service is hacked,
+the others stay safe.
+
+137
+00:11:42,890 --> 00:11:47,085
+With an automatic installer, you
+don't see the database at all.
+
+138
+00:11:47,085 --> 00:11:50,614
+You choose the domain, type
+the title of the website,
+
+139
+00:11:50,614 --> 00:11:54,476
+create the administrator, and
+the installer does the rest.
+
+140
+00:11:54,476 --> 00:11:56,740
+The questions are almost the same.
+
+141
+00:11:56,740 --> 00:12:00,319
+Only the forms look different
+with every provider.
+
+142
+00:12:02,187 --> 00:12:07,114
+What if the installation doesn't work?
+Don't panic. Check three common causes.
+
+143
+00:12:07,114 --> 00:12:11,851
+The database can't be reached: compare
+the name, the user and the password,
+
+144
+00:12:11,851 --> 00:12:17,094
+letter by letter. You see an empty or a
+wrong page: check whether the domain points
+
+145
+00:12:17,094 --> 00:12:22,650
+to the correct folder. The browser warns
+you: then the certificate isn't active yet.
+
+146
+00:12:24,518 --> 00:12:27,993
+One more question: where
+should the installation be?
+
+147
+00:12:27,993 --> 00:12:32,470
+Directly under your main domain,
+if WordPress is the whole website.
+
+148
+00:12:32,470 --> 00:12:37,080
+In a folder, for example slash blog,
+if only the blog uses WordPress.
+
+149
+00:12:37,080 --> 00:12:41,758
+Or under a subdomain, for example
+staging, while you're still testing.
+
+150
+00:12:41,758 --> 00:12:47,488
+Decide this before the installation, because
+moving a website later is extra work.
+
+151
+00:12:52,955 --> 00:12:57,137
+Let's explore the dashboard. On
+the left, you see the main menu.
+
+152
+00:12:57,137 --> 00:13:00,927
+Posts are for articles and
+news, that appear in your blog.
+
+153
+00:13:00,927 --> 00:13:04,586
+Media is the library, for all
+your images and documents.
+
+154
+00:13:04,586 --> 00:13:09,095
+Pages are for permanent content,
+such as home, about us, and contact.
+
+155
+00:13:09,095 --> 00:13:14,050
+And under comments, you approve or
+delete the comments of your visitors.
+
+156
+00:13:17,518 --> 00:13:21,812
+Beginners often confuse posts
+and pages. A post has a date,
+
+157
+00:13:21,812 --> 00:13:28,000
+an author and a category. It appears in the
+blog, with the newest article at the top.
+
+158
+00:13:28,000 --> 00:13:33,241
+A page has no category, and it doesn't
+get old. You find it in the menu.
+
+159
+00:13:33,241 --> 00:13:37,130
+Our new article is a post.
+Our services are pages.
+
+160
+00:13:38,998 --> 00:13:44,012
+The next group changes the website
+itself. Appearance contains the themes,
+
+161
+00:13:44,012 --> 00:13:48,756
+and the editor for the design. Plugins
+add new functions. Under users,
+
+162
+00:13:48,756 --> 00:13:53,025
+you manage the accounts of your
+team. Tools contain the import,
+
+163
+00:13:53,025 --> 00:13:58,561
+the export and the site health report.
+And settings are for the whole website.
+
+164
+00:14:02,029 --> 00:14:06,770
+Let's look at the user roles. An
+administrator can change everything.
+
+165
+00:14:06,770 --> 00:14:10,411
+An editor can manage and
+publish all posts and pages.
+
+166
+00:14:10,411 --> 00:14:14,739
+An author publishes only their
+own posts. A contributor writes,
+
+167
+00:14:14,739 --> 00:14:19,549
+but can't publish. And a subscriber
+can only manage their own profile.
+
+168
+00:14:19,549 --> 00:14:23,440
+Give everybody only the
+access that they really need.
+
+169
+00:14:25,308 --> 00:14:30,760
+Let's create an account for a colleague.
+I open users, and click on add user.
+
+170
+00:14:30,760 --> 00:14:34,834
+Tom will write our articles,
+so I enter his user name,
+
+171
+00:14:36,216 --> 00:14:38,423
+and his email address.
+
+172
+00:14:39,806 --> 00:14:44,418
+The important field is the
+role. Tom becomes an editor.
+
+173
+00:14:45,800 --> 00:14:49,669
+I add the user. Now everybody
+works with their own account,
+
+174
+00:14:49,669 --> 00:14:52,345
+and you can see who has changed what.
+
+175
+00:14:54,562 --> 00:14:57,991
+Now the first settings.
+I open settings, general.
+
+176
+00:14:57,991 --> 00:15:03,801
+Here's the title of the website. The tagline
+describes the business in a few words.
+
+177
+00:15:03,801 --> 00:15:06,571
+More enquiries for small businesses.
+
+178
+00:15:08,453 --> 00:15:12,247
+Further down, I choose the
+time zone. That's important,
+
+179
+00:15:12,247 --> 00:15:15,946
+if you want to publish
+articles at a certain time.
+
+180
+00:15:16,928 --> 00:15:19,222
+And I save the changes.
+
+181
+00:15:21,839 --> 00:15:26,252
+Next, the permalinks. That's the
+structure of your web addresses.
+
+182
+00:15:26,252 --> 00:15:31,662
+At the moment, the addresses contain
+only a number. Nobody understands that.
+
+183
+00:15:32,644 --> 00:15:35,180
+I choose the option post name.
+
+184
+00:15:36,162 --> 00:15:41,201
+Now an address can say what the page
+is about. Do this at the beginning.
+
+185
+00:15:41,201 --> 00:15:45,160
+On a live website, a change
+can break existing links.
+
+186
+00:15:48,277 --> 00:15:51,290
+WordPress also installs sample content.
+
+187
+00:15:51,290 --> 00:15:55,017
+Here's the sample page. I move it to the bin.
+
+188
+00:15:56,900 --> 00:16:00,467
+And I do the same with the
+first post, hello world.
+
+189
+00:16:00,467 --> 00:16:06,102
+Now we have a clean website, and nobody
+finds a sample text after the launch.
+
+190
+00:16:11,919 --> 00:16:16,209
+Now our website needs a design.
+The theme controls the templates,
+
+191
+00:16:16,209 --> 00:16:20,234
+the fonts and the colours. The
+content stays in the database.
+
+192
+00:16:20,234 --> 00:16:24,326
+So you can change the theme,
+without writing your texts again.
+
+193
+00:16:24,326 --> 00:16:29,790
+But check the website afterwards, because
+menus and layouts can look different.
+
+194
+00:16:31,568 --> 00:16:36,815
+How do you choose a good theme? Check
+eight points. The quality of the design,
+
+195
+00:16:36,815 --> 00:16:41,590
+the mobile version, accessibility,
+and performance. Then compatibility,
+
+196
+00:16:41,590 --> 00:16:45,424
+the date of the last update,
+the options to customise it,
+
+197
+00:16:45,424 --> 00:16:47,961
+and the documentation and support.
+
+198
+00:16:49,740 --> 00:16:54,518
+There are two kinds of themes. Block
+themes are edited in the Site Editor.
+
+199
+00:16:54,518 --> 00:16:58,973
+You can change the header, the footer
+and every template with blocks.
+
+200
+00:16:58,973 --> 00:17:04,009
+Classic themes use the Customizer, and
+separate screens for menus and widgets.
+
+201
+00:17:04,009 --> 00:17:06,850
+So if your screen looks different from mine,
+
+202
+00:17:06,850 --> 00:17:09,812
+first check which kind of theme is active.
+
+203
+00:17:11,590 --> 00:17:16,234
+I open appearance, and see the
+themes that are already installed.
+
+204
+00:17:16,234 --> 00:17:17,985
+I click on add theme.
+
+205
+00:17:18,833 --> 00:17:23,037
+On a live website, you can
+search the theme directory here.
+
+206
+00:17:23,037 --> 00:17:27,420
+Our test computer is offline,
+so WordPress shows an error.
+
+207
+00:17:28,368 --> 00:17:31,232
+That's no problem. I click on upload theme,
+
+208
+00:17:31,232 --> 00:17:34,746
+choose the file of the
+theme, Twenty Twenty-Five,
+
+209
+00:17:35,695 --> 00:17:38,132
+and click on install now.
+
+210
+00:17:39,680 --> 00:17:42,155
+The theme has been installed.
+
+211
+00:17:44,323 --> 00:17:48,056
+But it isn't active yet.
+I go back to the themes.
+
+212
+00:17:49,004 --> 00:17:52,171
+Here's the new one. A click on activate,
+
+213
+00:17:53,519 --> 00:17:57,579
+and now it's the active theme.
+Let's visit the website.
+
+214
+00:17:59,127 --> 00:18:04,524
+It's still empty, but it already has a
+header, clear fonts, and a lot of space.
+
+215
+00:18:06,692 --> 00:18:10,670
+Because this is a block
+theme, I open the editor.
+
+216
+00:18:11,519 --> 00:18:16,268
+Here are the styles of the website.
+I browse the available styles.
+
+217
+00:18:17,116 --> 00:18:21,609
+With one click, the fonts and the
+colours change on the whole website.
+
+218
+00:18:21,609 --> 00:18:25,260
+Compare a few, and think of
+the brand of your client.
+
+219
+00:18:27,609 --> 00:18:29,210
+I take this one,
+
+220
+00:18:30,558 --> 00:18:31,967
+and save it.
+
+221
+00:18:35,535 --> 00:18:41,421
+Don't collect themes. Every installed theme
+needs updates, even if it isn't active.
+
+222
+00:18:41,421 --> 00:18:46,597
+Keep the active theme, and one default
+theme from WordPress as a reserve.
+
+223
+00:18:46,597 --> 00:18:52,411
+Delete the rest. And never download a paid
+theme for free from an unknown website.
+
+224
+00:18:52,411 --> 00:18:55,497
+Such files often contain malicious code.
+
+225
+00:18:57,276 --> 00:19:00,663
+And what if the client wants
+a new design next year?
+
+226
+00:19:00,663 --> 00:19:04,247
+Don't try a new theme on the
+live website. Make a copy,
+
+227
+00:19:04,247 --> 00:19:08,221
+activate the theme there, and
+check the most important pages.
+
+228
+00:19:08,221 --> 00:19:10,371
+Only when everything looks right,
+
+229
+00:19:10,371 --> 00:19:14,139
+you change the real website,
+and make a backup before.
+
+230
+00:19:15,918 --> 00:19:19,994
+Before you change the design,
+collect the basics of the brand.
+
+231
+00:19:19,994 --> 00:19:25,123
+The logo, as a clear file with a transparent
+background. Two or three colours,
+
+232
+00:19:25,123 --> 00:19:30,318
+with their exact codes. One or two fonts.
+And a few real photos of the company.
+
+233
+00:19:30,318 --> 00:19:31,896
+With this small package,
+
+234
+00:19:31,896 --> 00:19:36,223
+every website looks more
+professional, whatever theme you use.
+
+235
+00:19:41,601 --> 00:19:47,069
+Plugins extend the functionality of
+WordPress. There are plugins for SEO,
+
+236
+00:19:47,069 --> 00:19:50,440
+for contact forms, for security, for backups,
+
+237
+00:19:50,440 --> 00:19:54,210
+for speed, for online
+shops, and for analytics.
+
+238
+00:19:56,078 --> 00:20:00,529
+But the most important rule is
+this. Install only what you need.
+
+239
+00:20:00,529 --> 00:20:04,285
+Every plugin is additional
+software. It needs updates,
+
+240
+00:20:04,285 --> 00:20:09,682
+it can cause conflicts with other
+plugins, and it can have security holes.
+
+241
+00:20:11,549 --> 00:20:16,026
+So check six things, before you
+install a plugin. Is it necessary?
+
+242
+00:20:16,026 --> 00:20:20,638
+Is it still maintained? Does it
+work with your version of WordPress?
+
+243
+00:20:20,638 --> 00:20:24,301
+Who is the developer, and
+is there good documentation?
+
+244
+00:20:24,301 --> 00:20:29,299
+What do other users say? And what
+does it mean for speed and security?
+
+245
+00:20:31,167 --> 00:20:37,112
+Our website needs a contact form. So I
+open plugins, and click on add plugin.
+
+246
+00:20:38,094 --> 00:20:41,517
+Normally, you'd search
+the plugin directory here.
+
+247
+00:20:41,517 --> 00:20:44,632
+We're offline, so I choose upload plugin,
+
+248
+00:20:46,014 --> 00:20:51,123
+select the file, WPForms Lite,
+and click on install now.
+
+249
+00:20:53,305 --> 00:20:58,842
+The plugin has been installed. But it
+only works after I've clicked on activate.
+
+250
+00:21:01,059 --> 00:21:06,693
+The second plugin is for SEO I
+upload the file of Yoast SEO,
+
+251
+00:21:08,076 --> 00:21:09,436
+install it,
+
+252
+00:21:11,819 --> 00:21:13,529
+and activate it.
+
+253
+00:21:15,911 --> 00:21:19,958
+Many plugins open a welcome
+page, or offer a paid version.
+
+254
+00:21:19,958 --> 00:21:22,540
+You don't have to buy anything today.
+
+255
+00:21:22,540 --> 00:21:26,278
+First find out whether the
+free version is enough.
+
+256
+00:21:28,396 --> 00:21:32,628
+The third plugin protects the
+login. It's called Login Lockdown,
+
+257
+00:21:32,628 --> 00:21:35,140
+and I've installed it in the same way.
+
+258
+00:21:35,140 --> 00:21:39,159
+Here, you can decide how many
+wrong attempts are allowed,
+
+259
+00:21:40,142 --> 00:21:43,634
+and how long the login is blocked after that.
+
+260
+00:21:44,616 --> 00:21:49,324
+This makes it harder for programs
+that try thousands of passwords.
+
+261
+00:21:51,541 --> 00:21:56,310
+Now let's look at the complete list.
+The three new plugins are active.
+
+262
+00:21:57,293 --> 00:22:00,952
+These two came with WordPress,
+and we don't use them.
+
+263
+00:22:01,734 --> 00:22:04,456
+So I select them, and delete them.
+
+264
+00:22:08,038 --> 00:22:11,201
+A short list is easier to maintain.
+
+265
+00:22:13,418 --> 00:22:16,433
+Many plugins have a free and a paid version.
+
+266
+00:22:16,433 --> 00:22:20,066
+The free version is often
+enough for a small website.
+
+267
+00:22:20,066 --> 00:22:23,630
+Pay, when a function saves
+you time, or earns money.
+
+268
+00:22:23,630 --> 00:22:27,879
+But remember that most licences
+have to be renewed every year.
+
+269
+00:22:27,879 --> 00:22:31,555
+So write the costs into
+your offer for the client.
+
+270
+00:22:33,423 --> 00:22:37,951
+Sometimes, a website shows an error
+after a new plugin or an update.
+
+271
+00:22:37,951 --> 00:22:41,747
+WordPress then often sends an
+email to the administrator,
+
+272
+00:22:41,747 --> 00:22:46,475
+with a link to the recovery mode.
+There, you can deactivate the plugin.
+
+273
+00:22:46,475 --> 00:22:51,003
+If you can't log in at all, ask
+your hosting provider or a developer
+
+274
+00:22:51,003 --> 00:22:56,114
+to rename the folder of the plugin.
+Then WordPress can't load it anymore.
+
+275
+00:22:57,981 --> 00:23:03,908
+And avoid two plugins that do the same job.
+Two SEO plugins can write two different
+
+276
+00:23:03,908 --> 00:23:09,120
+descriptions for the same page. Two
+caching plugins can block each other.
+
+277
+00:23:09,120 --> 00:23:13,190
+Many hosting providers already
+offer caching and backups.
+
+278
+00:23:13,190 --> 00:23:15,725
+So ask first, and install later.
+
+279
+00:23:21,193 --> 00:23:26,570
+Now we create the content. Our plan
+contains five main pages. Home, about,
+
+280
+00:23:26,570 --> 00:23:32,561
+services, blog, and contact. Do you
+recognise them? They come from the sitemap.
+
+281
+00:23:33,433 --> 00:23:37,359
+First, I upload the images
+to the media library.
+
+282
+00:23:39,364 --> 00:23:42,411
+Here they are. I click on the first image,
+
+283
+00:23:43,416 --> 00:23:47,393
+and describe it in the field
+for the alternative text.
+
+284
+00:23:48,398 --> 00:23:51,813
+People who can't see the
+image will hear this sentence,
+
+285
+00:23:51,813 --> 00:23:54,298
+and search engines can read it, too.
+
+286
+00:23:55,968 --> 00:24:01,195
+In the block editor, every part of a
+page is a block. A heading, a paragraph,
+
+287
+00:24:01,195 --> 00:24:05,268
+an image, a button. You can
+move, copy or delete each block,
+
+288
+00:24:05,268 --> 00:24:10,881
+without touching the others. And you can
+type a slash, to find a block quickly.
+
+289
+00:24:11,753 --> 00:24:14,609
+Prepare your images before you upload them.
+
+290
+00:24:14,609 --> 00:24:19,325
+A photo from a camera can have more
+than five megabytes. For a website,
+
+291
+00:24:19,325 --> 00:24:24,439
+that's far too much. Reduce the size to
+about the width that you really need.
+
+292
+00:24:24,439 --> 00:24:29,687
+Use a modern format such as WebP, and
+give the file a clear name: team meeting,
+
+293
+00:24:29,687 --> 00:24:35,317
+and not image four seven one one. And only
+use images that you're allowed to use.
+
+294
+00:24:36,189 --> 00:24:41,251
+I add a new page, and call it Home.
+I type a slash, and the word media.
+
+295
+00:24:41,251 --> 00:24:44,852
+Media and text is perfect
+for our hero section.
+
+296
+00:24:45,857 --> 00:24:48,778
+I choose an image from the library.
+
+297
+00:24:50,783 --> 00:24:55,770
+Next to it, I write the headline:
+more enquiries for small businesses.
+
+298
+00:24:57,775 --> 00:25:00,858
+Then a short description, for the audience.
+
+299
+00:25:02,863 --> 00:25:06,712
+And finally the button:
+get a free website check.
+
+300
+00:25:09,782 --> 00:25:13,635
+Before I publish the page, I
+look at the preview. The image,
+
+301
+00:25:13,635 --> 00:25:18,701
+the headline, the description and the
+button: that's exactly our wireframe.
+
+302
+00:25:19,706 --> 00:25:22,834
+Now I click on publish, and confirm it.
+
+303
+00:25:24,439 --> 00:25:28,094
+The page is online, in our test environment.
+
+304
+00:25:29,764 --> 00:25:32,396
+The about page introduces the company.
+
+305
+00:25:32,396 --> 00:25:35,902
+I write who we are, and
+what's important to us.
+
+306
+00:25:37,907 --> 00:25:42,117
+A few honest sentences are
+better than big promises.
+
+307
+00:25:43,622 --> 00:25:45,448
+I publish the page.
+
+308
+00:25:47,053 --> 00:25:52,860
+I've created the services page, and one
+page for each service, in the same way.
+
+309
+00:25:54,929 --> 00:26:00,832
+Let me show you one of these service pages.
+I add a page with the title Google Ads.
+
+310
+00:26:01,237 --> 00:26:03,993
+The first sentence says who it's for.
+
+311
+00:26:05,997 --> 00:26:08,751
+Then a heading: what is included.
+
+312
+00:26:09,556 --> 00:26:15,716
+With a hyphen, I start a list. Campaign
+plan, adverts, and a monthly report.
+
+313
+00:26:17,121 --> 00:26:21,812
+And in the settings on the right,
+I choose the parent page, services.
+
+314
+00:26:24,017 --> 00:26:27,135
+Now the address shows the structure, too.
+
+315
+00:26:28,805 --> 00:26:33,787
+At the moment, WordPress still shows
+the newest articles on the homepage.
+
+316
+00:26:33,787 --> 00:26:35,948
+So I open settings, reading.
+
+317
+00:26:36,953 --> 00:26:39,116
+I choose a static page,
+
+318
+00:26:39,521 --> 00:26:42,113
+select home as the homepage,
+
+319
+00:26:43,118 --> 00:26:46,391
+and blog as the page for the articles.
+
+320
+00:26:47,396 --> 00:26:48,657
+I save,
+
+321
+00:26:49,662 --> 00:26:52,752
+and now our homepage appears first.
+
+322
+00:26:54,421 --> 00:26:57,981
+The blog needs its first
+article. I add a new post,
+
+323
+00:26:57,981 --> 00:27:02,837
+and write the title: five signs
+that your website needs an update.
+
+324
+00:27:04,842 --> 00:27:07,651
+Then the text, that helps our readers.
+
+325
+00:27:09,256 --> 00:27:11,241
+I choose a category,
+
+326
+00:27:12,646 --> 00:27:14,645
+and publish the article.
+
+327
+00:27:16,450 --> 00:27:20,035
+On the blog page, it appears automatically.
+
+328
+00:27:21,705 --> 00:27:24,694
+For the contact page, we need a form.
+
+329
+00:27:24,694 --> 00:27:28,902
+In WPForms, I add a new
+form, and give it a name.
+
+330
+00:27:30,107 --> 00:27:33,617
+I choose the template, simple contact form.
+
+331
+00:27:35,822 --> 00:27:40,003
+Name, email and message.
+That's enough for an enquiry.
+
+332
+00:27:41,008 --> 00:27:42,805
+I save the form.
+
+333
+00:27:44,475 --> 00:27:49,317
+Now I create the contact page.
+I write one friendly sentence.
+
+334
+00:27:51,322 --> 00:27:55,067
+With the slash, I add the block WPForms,
+
+335
+00:27:56,072 --> 00:27:58,279
+and select our form.
+
+336
+00:27:59,484 --> 00:28:02,489
+And here it is, directly in the page.
+
+337
+00:28:03,494 --> 00:28:06,765
+I publish it. Now visitors can reach us.
+
+338
+00:28:10,335 --> 00:28:13,312
+Not every page has to be public immediately.
+
+339
+00:28:13,312 --> 00:28:18,927
+A draft is only visible in the dashboard.
+Pending review means that somebody should
+
+340
+00:28:18,927 --> 00:28:24,543
+check it. With a date in the future,
+WordPress publishes the article automatically.
+
+341
+00:28:24,543 --> 00:28:29,799
+And the revisions keep older versions,
+so you can go back after a mistake.
+
+342
+00:28:30,672 --> 00:28:34,083
+A tip for good pages. Use
+only one main heading.
+
+343
+00:28:34,083 --> 00:28:38,987
+Give every section its own heading,
+so that people can scan the page.
+
+344
+00:28:38,987 --> 00:28:43,714
+Write short paragraphs. And give
+each page one clear next step.
+
+345
+00:28:48,186 --> 00:28:52,550
+Navigation helps visitors to
+move between the important pages.
+
+346
+00:28:52,550 --> 00:28:57,194
+Our menu should be short: home,
+about, services, blog and contact.
+
+347
+00:28:57,194 --> 00:29:00,502
+The order follows the
+questions of the visitor,
+
+348
+00:29:00,502 --> 00:29:03,496
+and not the departments of the company.
+
+349
+00:29:05,364 --> 00:29:09,372
+How many items should a menu
+have? There's no magic number.
+
+350
+00:29:09,372 --> 00:29:13,109
+But with five to seven items,
+people keep the overview.
+
+351
+00:29:13,109 --> 00:29:18,273
+Use words that your customers know. And
+put links such as the privacy policy
+
+352
+00:29:18,273 --> 00:29:23,822
+into the footer. Many countries require
+it, when you collect data with a form.
+
+353
+00:29:25,690 --> 00:29:31,179
+Compare these two menus. Solutions,
+insights, and discover. It sounds modern,
+
+354
+00:29:31,179 --> 00:29:36,740
+but nobody knows what's behind it.
+Services, blog, and contact. That's simple,
+
+355
+00:29:36,740 --> 00:29:42,979
+and everybody understands it. In a menu,
+clear words are better than creative words.
+
+356
+00:29:44,846 --> 00:29:48,279
+In a block theme, I open appearance, editor,
+
+357
+00:29:49,261 --> 00:29:53,205
+and then navigation. Here's
+the menu, with all the pages.
+
+358
+00:29:53,205 --> 00:29:55,669
+It's not in the right order yet.
+
+359
+00:29:56,851 --> 00:29:58,207
+I edit it,
+
+360
+00:30:01,090 --> 00:30:04,349
+and move the pages, one after the other.
+
+361
+00:30:06,332 --> 00:30:08,172
+Home comes first,
+
+362
+00:30:10,154 --> 00:30:12,611
+and contact comes last.
+
+363
+00:30:15,228 --> 00:30:21,375
+The pages for our services belong under
+services. So they appear in a submenu.
+
+364
+00:30:22,157 --> 00:30:24,410
+I save the navigation,
+
+365
+00:30:26,793 --> 00:30:28,677
+and visit the website.
+
+366
+00:30:30,460 --> 00:30:33,749
+Home, about, services, blog, contact.
+
+367
+00:30:34,532 --> 00:30:38,248
+And when I move to
+services, the submenu opens.
+
+368
+00:30:40,465 --> 00:30:43,548
+Now I test every link. About.
+
+369
+00:30:44,931 --> 00:30:46,282
+Services.
+
+370
+00:30:47,665 --> 00:30:48,742
+Blog.
+
+371
+00:30:50,124 --> 00:30:51,422
+Contact.
+
+372
+00:30:52,805 --> 00:30:57,060
+No link is broken, and every
+page has the same header.
+
+373
+00:30:59,277 --> 00:31:05,039
+And the same test on a phone. The menu
+is hidden behind a button. I tap on it,
+
+374
+00:31:06,421 --> 00:31:10,038
+and the menu opens. The
+names are large enough.
+
+375
+00:31:11,021 --> 00:31:14,240
+I choose services, and the page opens.
+
+376
+00:31:15,823 --> 00:31:20,265
+The text is easy to read, and
+nothing is wider than the screen.
+
+377
+00:31:22,482 --> 00:31:28,114
+With a classic theme, you'll find the menu
+in another place: under appearance, menus.
+
+378
+00:31:28,114 --> 00:31:32,686
+There, you add the pages on the
+left, drag them into the right order,
+
+379
+00:31:32,686 --> 00:31:37,773
+and choose the position, for example
+the main menu. The idea is the same.
+
+380
+00:31:43,240 --> 00:31:46,519
+Now let's prepare the
+website for search engines.
+
+381
+00:31:46,519 --> 00:31:51,805
+The basic question is simple: does every
+important page have one clear purpose?
+
+382
+00:31:51,805 --> 00:31:56,605
+If two pages answer the same question,
+they compete with each other.
+
+383
+00:31:57,638 --> 00:32:03,952
+I open the page for SEO services, and
+scroll to the settings of the Yoast plugin.
+
+384
+00:32:04,818 --> 00:32:10,554
+Here's the SEO title. It appears in
+the search results, as a blue link.
+
+385
+00:32:11,019 --> 00:32:13,080
+I write a clear title.
+
+386
+00:32:15,146 --> 00:32:20,983
+The slug is the last part of the web
+address: short, and easy to understand.
+
+387
+00:32:21,648 --> 00:32:28,027
+And this is the meta description. I
+summarise the page in one or two sentences.
+
+388
+00:32:31,092 --> 00:32:36,432
+The preview shows how it could look. But
+Google can also choose a different text.
+
+389
+00:32:38,590 --> 00:32:44,777
+Next, an internal link. In our article,
+I mark the words, SEO services.
+
+390
+00:32:45,643 --> 00:32:47,807
+I click on the link symbol,
+
+391
+00:32:48,473 --> 00:32:50,155
+search for the page,
+
+392
+00:32:51,221 --> 00:32:52,699
+and choose it.
+
+393
+00:32:53,365 --> 00:32:59,419
+Now readers can continue, and search engines
+understand how the pages are connected.
+
+394
+00:33:01,177 --> 00:33:06,480
+Let's look at the title again, because
+it's worth it. A weak title: services.
+
+395
+00:33:06,480 --> 00:33:11,990
+Nobody knows what it's about. A better
+title: SEO services for small businesses.
+
+396
+00:33:11,990 --> 00:33:16,810
+It names the service and the audience.
+Every page needs its own title.
+
+397
+00:33:16,810 --> 00:33:20,710
+And if it's very long, the
+search engine cuts it off.
+
+398
+00:33:21,743 --> 00:33:26,805
+Is there an XML sitemap? Our
+plugin creates it automatically.
+
+399
+00:33:27,870 --> 00:33:30,640
+Here are the posts, and the pages.
+
+400
+00:33:31,505 --> 00:33:34,211
+I open the list of the pages.
+
+401
+00:33:34,876 --> 00:33:39,298
+Later, you can submit this
+address in Google Search Console.
+
+402
+00:33:41,056 --> 00:33:44,584
+And do you remember the
+little box? Under settings,
+
+403
+00:33:44,584 --> 00:33:48,500
+reading, it's still active.
+Search engine visibility.
+
+404
+00:33:49,166 --> 00:33:51,828
+For the launch, I remove the tick,
+
+405
+00:33:52,694 --> 00:33:54,005
+and save.
+
+406
+00:33:55,071 --> 00:33:58,659
+This is one of the most
+expensive small mistakes:
+
+407
+00:33:58,659 --> 00:34:01,838
+a perfect website, that nobody can find.
+
+408
+00:34:03,596 --> 00:34:09,804
+Here's your SEO checklist. Page titles,
+meta descriptions, the URL structure,
+
+409
+00:34:09,804 --> 00:34:13,270
+headings, alternative text, internal links,
+
+410
+00:34:13,270 --> 00:34:16,987
+the XML sitemap, and the indexing settings.
+
+411
+00:34:18,019 --> 00:34:22,858
+But an SEO plugin doesn't bring your
+website to the top automatically.
+
+412
+00:34:22,858 --> 00:34:27,143
+It only gives you the fields.
+You still need valuable content,
+
+413
+00:34:27,143 --> 00:34:30,919
+good technical quality,
+and a good user experience.
+
+414
+00:34:31,951 --> 00:34:35,714
+Loading speed belongs to
+good technical quality, too.
+
+415
+00:34:35,714 --> 00:34:40,115
+Use small images, a lightweight
+theme, and only a few plugins.
+
+416
+00:34:40,115 --> 00:34:45,582
+Caching stores a finished copy of the
+page, so that the server has less work.
+
+417
+00:34:45,582 --> 00:34:50,446
+Test your website with Lighthouse,
+that you know from Lesson 2.5.
+
+418
+00:34:51,479 --> 00:34:56,874
+Not every page belongs in the search
+results. A thank you page after a form,
+
+419
+00:34:56,874 --> 00:35:01,559
+a test page, or an internal search
+page, don't help anybody there.
+
+420
+00:35:01,559 --> 00:35:06,315
+In most SEO plugins, you can exclude
+a single page. But be careful:
+
+421
+00:35:06,315 --> 00:35:11,533
+never exclude your homepage, or an
+important service page, by mistake.
+
+422
+00:35:16,166 --> 00:35:20,966
+Before the launch, we take care
+of security. Use strong passwords,
+
+423
+00:35:20,966 --> 00:35:27,003
+and two-step verification. Give each person
+their own account, with the right role.
+
+424
+00:35:27,003 --> 00:35:31,980
+Use HTTPS. And remove the themes
+and plugins that you don't need.
+
+425
+00:35:33,515 --> 00:35:37,503
+Updates are especially important.
+Under dashboard, updates,
+
+426
+00:35:37,503 --> 00:35:41,019
+you see whether there's
+something new for WordPress,
+
+427
+00:35:41,019 --> 00:35:43,635
+for the plugins and for the themes.
+
+428
+00:35:44,291 --> 00:35:51,003
+Our test computer is offline. On a live
+website, this page contacts WordPress.org.
+
+429
+00:35:51,659 --> 00:35:56,854
+Check it regularly. Many attacks use
+holes, that were closed long ago.
+
+430
+00:35:58,888 --> 00:36:04,091
+And before every big update, make a
+backup. A complete backup has two parts.
+
+431
+00:36:04,091 --> 00:36:09,294
+The database, with your texts and
+settings. And the files, with your images,
+
+432
+00:36:09,294 --> 00:36:15,226
+themes and plugins. If you only save one
+part, you can't restore the whole website.
+
+433
+00:36:16,761 --> 00:36:22,026
+Let's do it by hand. In
+phpMyAdmin, I select the database,
+
+434
+00:36:23,282 --> 00:36:25,311
+and open export.
+
+435
+00:36:26,167 --> 00:36:29,768
+The quick method is enough. I click on export,
+
+436
+00:36:31,024 --> 00:36:33,649
+and the file is saved on my computer.
+
+437
+00:36:33,649 --> 00:36:37,409
+The files of the website
+are copied from the hosting,
+
+438
+00:36:37,409 --> 00:36:40,070
+for example with the file manager.
+
+439
+00:36:42,104 --> 00:36:46,492
+But does the backup work? We
+test it, in our safe environment.
+
+440
+00:36:46,492 --> 00:36:49,573
+I delete all the tables of the database.
+
+441
+00:36:53,829 --> 00:36:58,261
+The website is gone. WordPress
+wants to start from the beginning.
+
+442
+00:36:59,517 --> 00:37:01,719
+Now I open import,
+
+443
+00:37:02,976 --> 00:37:05,249
+choose the file of the backup,
+
+444
+00:37:06,105 --> 00:37:08,012
+and start the import.
+
+445
+00:37:09,868 --> 00:37:11,909
+I reload the website.
+
+446
+00:37:13,165 --> 00:37:15,439
+And everything is back.
+
+447
+00:37:17,473 --> 00:37:20,652
+Of course, you don't do
+this by hand every day.
+
+448
+00:37:20,652 --> 00:37:24,845
+Use the automatic backups of
+your hosting, or a backup plugin.
+
+449
+00:37:24,845 --> 00:37:29,309
+Keep a copy in a different place,
+and not only on the same server.
+
+450
+00:37:29,309 --> 00:37:33,278
+And test from time to time,
+whether you can restore it.
+
+451
+00:37:34,813 --> 00:37:39,715
+Next, we test the form, like a
+real visitor. I enter a name,
+
+452
+00:37:41,371 --> 00:37:43,221
+an email address,
+
+453
+00:37:44,877 --> 00:37:46,360
+and a message.
+
+454
+00:37:48,016 --> 00:37:49,355
+I send it.
+
+455
+00:37:51,211 --> 00:37:54,286
+The confirmation appears. On a live website,
+
+456
+00:37:54,286 --> 00:37:57,611
+also check whether the email really arrives.
+
+457
+00:37:59,645 --> 00:38:03,648
+Now go through the launch
+checklist. Forms and links work.
+
+458
+00:38:03,648 --> 00:38:07,651
+The mobile version is easy to
+use. The pages load quickly.
+
+459
+00:38:07,651 --> 00:38:11,378
+There are no sample texts.
+Search engines are allowed.
+
+460
+00:38:11,378 --> 00:38:15,838
+The backup is ready. And the
+client has approved the website.
+
+461
+00:38:17,373 --> 00:38:22,354
+Never assume that a website is ready,
+only because the homepage loads.
+
+462
+00:38:22,354 --> 00:38:26,410
+Open every page. Click on
+every button. And ask somebody,
+
+463
+00:38:26,410 --> 00:38:30,288
+who has never seen the
+website, to send an enquiry.
+
+464
+00:38:31,823 --> 00:38:37,214
+How does a test website become a live
+website? Often, the hosting offers a button,
+
+465
+00:38:37,214 --> 00:38:40,567
+that copies the staging
+version to the live domain.
+
+466
+00:38:40,567 --> 00:38:43,722
+Or you move the files and
+the database yourself.
+
+467
+00:38:43,722 --> 00:38:47,995
+Then the old address must be
+replaced everywhere in the database.
+
+468
+00:38:47,995 --> 00:38:52,137
+That's a job for a developer, or
+for a reliable migration tool.
+
+469
+00:38:52,137 --> 00:38:55,411
+And after the move, you test everything again.
+
+470
+00:38:56,946 --> 00:39:02,204
+After the launch, a website needs regular
+care. Every week: check the updates,
+
+471
+00:39:02,204 --> 00:39:07,866
+the backups and the enquiries. Every month:
+test the forms, the links and the speed.
+
+472
+00:39:07,866 --> 00:39:12,382
+Every six months: check the users,
+the plugins and the old content.
+
+473
+00:39:12,382 --> 00:39:17,283
+You can offer this maintenance to
+your clients, as a monthly service.
+
+474
+00:39:18,817 --> 00:39:22,341
+And what if the website is
+attacked anyway? Stay calm,
+
+475
+00:39:22,341 --> 00:39:27,496
+and inform your hosting provider. Change
+all passwords. Restore a clean backup,
+
+476
+00:39:27,496 --> 00:39:31,150
+from the time before the
+attack. Then update everything,
+
+477
+00:39:31,150 --> 00:39:36,816
+and find out how it happened. You see:
+without a backup, there's no quick solution.
+
+478
+00:39:41,950 --> 00:39:47,184
+Let's look at the result. This is
+the website of our fictional agency.
+
+479
+00:39:47,904 --> 00:39:50,443
+The homepage, with one clear promise.
+
+480
+00:39:50,443 --> 00:39:54,535
+Below it, the services, that
+I've added in the same way.
+
+481
+00:39:55,455 --> 00:39:58,522
+The service page explains the offer.
+
+482
+00:39:59,841 --> 00:40:02,419
+The blog answers questions.
+
+483
+00:40:03,738 --> 00:40:07,126
+And the contact page leads to an enquiry.
+
+484
+00:40:09,252 --> 00:40:14,577
+Now put the wireframe next to the finished
+page. The headline is where we planned it.
+
+485
+00:40:14,577 --> 00:40:19,213
+The button is where we planned it.
+Even the order of the menu is the same.
+
+486
+00:40:19,213 --> 00:40:21,531
+That's why the planning was worth it.
+
+487
+00:40:21,531 --> 00:40:25,038
+The structure was clear,
+before we opened WordPress.
+
+488
+00:40:26,739 --> 00:40:31,833
+We've done a lot today. We've installed
+WordPress, explored the dashboard,
+
+489
+00:40:31,833 --> 00:40:37,201
+and chosen a theme. We've installed three
+plugins, and created the main pages.
+
+490
+00:40:37,201 --> 00:40:42,063
+And we've configured the navigation,
+the SEO settings and a backup.
+
+491
+00:40:43,764 --> 00:40:46,409
+This is a foundation, and not the end.
+
+492
+00:40:46,409 --> 00:40:52,047
+The next improvements are professional
+content, landing pages for your campaigns,
+
+493
+00:40:52,047 --> 00:40:56,125
+analytics, conversion tracking,
+and better performance.
+
+494
+00:40:57,826 --> 00:41:02,436
+When you give the website to a
+client, add a short handover document.
+
+495
+00:41:02,436 --> 00:41:07,045
+The address of the login, but never
+the password in the same message.
+
+496
+00:41:07,045 --> 00:41:12,122
+A list of the themes and plugins. The
+date and the place of the last backup.
+
+497
+00:41:12,122 --> 00:41:17,450
+And a simple guide: how do I change a
+text, and how do I publish an article?
+
+498
+00:41:19,151 --> 00:41:23,516
+In a real job, you'll often work
+on a website that already exists.
+
+499
+00:41:23,516 --> 00:41:27,221
+So ask three questions first.
+Where's the latest backup?
+
+500
+00:41:27,221 --> 00:41:31,653
+Is there a staging website? And
+who is responsible for the updates?
+
+501
+00:41:31,653 --> 00:41:35,210
+These questions show that
+you work professionally.
+
+502
+00:41:40,511 --> 00:41:44,835
+Let's summarise today's lesson.
+WordPress consists of the core,
+
+503
+00:41:44,835 --> 00:41:49,638
+the database, the theme, the plugins,
+the media files and the hosting.
+
+504
+00:41:49,638 --> 00:41:53,755
+Posts are for articles, and
+pages are for permanent content.
+
+505
+00:41:53,755 --> 00:41:59,770
+Install only what you need. And never launch
+a website without a test, and a backup.
+
+506
+00:42:00,579 --> 00:42:05,968
+Now it's your turn. Your assignment:
+build a basic WordPress business website.
+
+507
+00:42:05,968 --> 00:42:10,252
+Choose one business: a digital
+marketing agency, a restaurant,
+
+508
+00:42:10,252 --> 00:42:15,020
+an electronics store, an online
+education platform, a clothing brand,
+
+509
+00:42:15,020 --> 00:42:20,729
+or a personal portfolio. Use the structure
+that you planned in the last lesson.
+
+510
+00:42:21,538 --> 00:42:26,717
+Work in this order. Install WordPress
+in a test environment, activate a theme,
+
+511
+00:42:26,717 --> 00:42:30,967
+and configure the basic settings.
+Create the pages: home, about,
+
+512
+00:42:30,967 --> 00:42:36,611
+services or products, blog and contact. Set
+up the navigation, the necessary plugins,
+
+513
+00:42:36,611 --> 00:42:42,122
+and the basic SEO elements. Then check the
+mobile version, the forms and the links.
+
+514
+00:42:42,122 --> 00:42:46,356
+And finally, make a backup, and
+write your launch checklist.
+
+515
+00:42:47,165 --> 00:42:51,291
+Submit a test address, or
+screenshots of your local website,
+
+516
+00:42:51,291 --> 00:42:56,723
+together with a short PDF report. We'll
+look at the WordPress setup, the theme,
+
+517
+00:42:56,723 --> 00:43:02,224
+the structure of the pages, the navigation,
+the SEO basics, security and backup,
+
+518
+00:43:02,224 --> 00:43:07,632
+and the mobile version. And please hide
+your passwords in every screenshot.
+
+519
+00:43:08,441 --> 00:43:11,958
+In the next lesson, we'll
+learn about website analytics,
+
+520
+00:43:11,958 --> 00:43:15,098
+and about the technical
+foundations that you need,
+
+521
+00:43:15,098 --> 00:43:17,610
+to measure the performance of a website.
+
+522
+00:43:17,610 --> 00:43:21,377
+Thank you for watching. I'll
+see you in the next lesson.
+
+523
+00:43:22,186 --> 00:43:24,884
+Lesson 2.8 completed.
