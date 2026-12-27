@@ -27,6 +27,7 @@ const LESSON_2_4 = '5e76e11c5b2c12d60c12863f903cc72b04d8a402';
 const LESSON_2_5 = '4f00b7e6445375b26a486fcedf6d95bfd97f36db';
 const LESSON_2_6 = '40cd87f41bafd23943394853bb7550f3877a7cc5';
 const LESSON_2_7 = '8a187516c094a0239331d345629ccf712a5fd7b6';
+const LESSON_2_8 = '42d7966cdeda1c8863b569556358102185542750';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -149,6 +150,13 @@ const modules = [
         durationSec: 2117,
         content:
           'Website planning and objectives, primary and secondary user actions, sitemaps and navigation, low, mid and high fidelity wireframes, a homepage wireframe section by section, landing page anatomy, mobile structure, the customer journey and a case study. With real recordings of diagrams.net; the websites are fictional demonstrations. Assignment: create a website sitemap and wireframe.',
+      },
+      {
+        title: 'Lesson 2.8: Website Development Basics and WordPress Practical Setup',
+        mediaKey: file(LESSON_2_8, 'lesson-2-8/dm-masterclass-lesson-2-8.mp4'),
+        durationSec: 2621,
+        content:
+          'WordPress architecture, domain, hosting, database and SSL, a complete installation, the dashboard and basic settings, themes, plugins, essential pages in the block editor, navigation menus, basic SEO, security, backup and restore, and the launch checklist. With real recordings of WordPress 7.2 on a test computer; the agency is fictional. Assignment: build a basic WordPress business website.',
       },
     ],
   },
