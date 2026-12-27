@@ -196,6 +196,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to structure a landing page for computers and phones', 'কম্পিউটার ও মোবাইলের জন্য ল্যান্ডিং পেজের গঠন'),
     ],
   ),
+  (
+    title: 'Lesson 2.8: Website Development Basics and WordPress Practical Setup',
+    url: '$_repo/42d7966cdeda1c8863b569556358102185542750/content/dm-masterclass/lesson-2-8/dm-masterclass-lesson-2-8.mp4',
+    minutes: 44,
+    points: [
+      ('How WordPress works: core, database, theme, plugins, media and hosting', 'WordPress কীভাবে কাজ করে: কোর, ডেটাবেস, থিম, প্লাগিন, মিডিয়া ও হোস্টিং'),
+      ('How to install WordPress, step by step in a real installation', 'আসল ইনস্টলেশনে ধাপে ধাপে WordPress সেটআপ'),
+      ('How to choose a theme and only the necessary plugins', 'থিম ও শুধু দরকারি প্লাগিন বেছে নেওয়া'),
+      ('How to create pages, a menu, basic SEO settings and a tested backup', 'পেজ, মেনু, বেসিক SEO সেটিংস ও পরীক্ষিত ব্যাকআপ তৈরি'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

@@ -1,0 +1,37 @@
+{
+"id": "2.8",
+"names": [
+"Introduction: From Website Planning to Development",
+"Understanding WordPress Architecture",
+"Before Installation: Domain and Hosting",
+"Installing WordPress",
+"The WordPress Dashboard Explained",
+"Choosing and Installing a Theme",
+"Understanding WordPress Plugins",
+"Creating Essential Website Pages",
+"Setting Up Navigation Menus",
+"Basic WordPress SEO Configuration",
+"Security, Backups and Launch Checklist",
+"Practical Project: A Basic Business Website",
+"Summary and Student Assignment"
+],
+"notice": "The WordPress screens are real (WordPress 7.2, phpMyAdmin 5.2, WPForms Lite, Yoast SEO and Login Lockdown on a local test computer). The agency, its people and its website are fictional.<br>WordPress and all product names are trademarks of their owners. No endorsement implied.",
+"photos": {
+"owner": "ef09fc73b1afc5f9",
+"team": "3f81dc46066404ab",
+"talk": "4c61bb8eab1b58f0",
+"students": "0bee6b7507845d34",
+"workshop": "37eecbdbbebfef53",
+"s_shop": "1f4495cae0b8ba72",
+"meet": "3d274a29972b35a3",
+"plan": "e9114065de005073",
+"phone": "043f3655deab6e7c",
+"keyboard": "f832819c27315a8c",
+"tools": "b5c672875098d4cc",
+"screens": "ad7048596f0e7a5f"
+},
+"warm": [],
+"uncropped": [],
+"focus": {},
+"box": {}
+}

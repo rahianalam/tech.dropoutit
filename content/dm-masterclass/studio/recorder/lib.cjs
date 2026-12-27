@@ -11,7 +11,7 @@ async function open(n,{w=1920,h=896,dsf=1.5,home,dev,prefs,url='about:blank',px,
   const env={...process.env,DISPLAY:D,XCURSOR_SIZE:'40',HOME:'/tmp/rec/home'};
   sp('/opt/pw-browsers/chromium',['--no-sandbox','--no-first-run','--no-default-browser-check','--test-type','--disable-infobars','--allow-browser-signin=false','--disable-background-networking','--disable-component-update','--disable-features=Translate,MediaRouter,OptimizationHints','--proxy-server=direct://','--host-resolver-rules=MAP *.example 127.0.0.1',`--user-data-dir=${prof}`,'--window-position=0,0',`--window-size=${Math.round(w/dsf)},${Math.round(h/dsf)}`,`--force-device-scale-factor=${dsf}`,`--remote-debugging-port=${port}`,...args,url],{env,stdio:'ignore'});
   let b; for(let i=0;i<40&&!b;i++){await sleep(300);b=await chromium.connectOverCDP(`http://127.0.0.1:${port}`).catch(()=>null)}
-  const x=sp('python3',[path.join(__dirname,'x.py'),D,px||w*.62,py||h*.6],{stdio:['pipe','pipe','inherit']}); let q=[]; x.stdout.on('data',s=>{for(const _ of String(s).trim().split('\n'))q.shift()?.()});
+  const x=sp('python3',[path.join(__dirname,'x.py'),D,px||w*.62,py||h*.6],{stdio:['pipe','pipe','inherit']}); let q=[]; x.on('exit',k=>{if(k){console.log('pointer program stopped');process.exit(1)}}); x.stdout.on('data',s=>{for(const _ of String(s).trim().split('\n'))q.shift()?.()});
   const X=c=>new Promise(r=>{q.push(r);x.stdin.write(JSON.stringify(c)+'\n')});
   const S={w,h,dsf,D,port,b,X,ctx:b.contexts()[0]};
   S.page=()=>S.ctx.pages().filter(p=>!p.url().startsWith('devtools')).slice(-1)[0];
@@ -24,7 +24,7 @@ async function open(n,{w=1920,h=896,dsf=1.5,home,dev,prefs,url='about:blank',px,
   // the same for a Playwright locator, also inside a frame
   S.lto=async(l,t=.7,fx=.5,fy=.5)=>{const r=await l.first().boundingBox({timeout:4000});await X({o:'move',x:(r.x+r.width*fx)*dsf,y:(r.y+r.height*fy+TOP)*dsf,t})};
   S.lclick=async(l,t,fx,fy)=>{await S.lto(l,t,fx,fy);await sleep(130);await X({o:'click'})};
-  S.go=async u=>{await S.page().goto(u,{waitUntil:'load'}).catch(e=>console.log('goto',e.message.split('\n')[0]))};
+  S.go=async u=>{await S.page().goto(u,{waitUntil:'load'}).catch(e=>console.log('goto',e.message.split('\n')[0]));await S.page().evaluate(()=>{window.zzSeen=1}).catch(()=>{})};
   S.shot=f=>execSync(`ffmpeg -v error -y -f x11grab -video_size ${w}x${h} -i ${D} -frames:v 1 ${f}`);
   S.record=async(file,dur,run)=>{ // run(at): at(t) waits until second t of the clip
     const ff=spawn('ffmpeg',['-y','-f','x11grab','-framerate','30','-video_size',`${w}x${h}`,'-draw_mouse','1','-i',D,'-c:v','libx264','-preset','ultrafast','-crf','10','-pix_fmt','yuv444p',file+'.mkv'],{stdio:['pipe','ignore','pipe']});let log='',st;

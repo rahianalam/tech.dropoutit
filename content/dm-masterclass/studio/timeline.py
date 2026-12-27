@@ -5,12 +5,13 @@ R={(i,j):(l,c) for i,j,l,c,_ in json.load(open(W+'tts.json'))}
 FPS=30; CARD=3.6
 pre={'open':1.6,'title':1.6,'lesson':1.2}; post={'title':3.6,'lesson':2.6,'quote':2.2,'next':16}
 import lesson; post.update(getattr(lesson._m,'POST',{}))
+HOLD=getattr(lesson._m,'HOLD',{}); hold=lambda i,j:(HOLD.get(i,[])+[0]*99)[j]
 T=0; shots=[]; cards=[]; clips=[]; subs=[]; info=[]
 for sc in range(1,len(TARGET)+1):
     sh=[(i,s) for i,s in enumerate(S) if s[0]==sc]; start=T
     card=0 if sc==1 else CARD
     speech=sum(R[i,j][0] for i,s in sh for j in range(len(s[2])))
-    fixed=card+sum(pre.get(s[1],.45)+post.get(s[1],0) for _,s in sh)
+    fixed=card+sum(pre.get(s[1],.45)+post.get(s[1],0)+sum(HOLD.get(s[1],[])) for _,s in sh)
     w=sum((len(s[2])-1)*1+1.45 for _,s in sh)
     g=(TARGET[sc]-speech-fixed)/w; info.append((sc,round(speech,1),round(g,2)))
     g=min(max(g,.42),1.15)
@@ -20,7 +21,7 @@ for sc in range(1,len(TARGET)+1):
         for j,t in enumerate(s[2]):
             l,c=R[i,j]; clips.append((T,W+f'wav/{i:02d}_{j}.wav')); cu+=[T+x*l for x in c]
             subs.append((T,l,written(t)))
-            T+=l+(g if j<len(s[2])-1 else g*1.45)*(1.3 if s[1].startswith('r_') else 1)
+            T+=l+(g if j<len(s[2])-1 else g*1.45)*(1.3 if s[1].startswith('r_') and s[1] not in HOLD else .55 if s[1] in HOLD else 1)+hold(s[1],j)
         T+=post.get(s[1],1.1 if s[1].startswith('r_') else 0); shots.append(dict(id=s[1],sc=sc,a=round(a,3),b=round(T,3),c=[round(x,3) for x in cu],say=[round(clips[-len(s[2])][0],3)]))
     print(sc,round(start,1),round(T,1))
 print(info,T,T/60)
