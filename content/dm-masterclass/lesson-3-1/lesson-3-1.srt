@@ -1,0 +1,2373 @@
+1
+00:00:00,450 --> 00:00:05,908
+Somebody in London opens Google, and types:
+best digital marketing agency in London.
+
+2
+00:00:05,908 --> 00:00:09,807
+Within a moment, there's a page
+full of results. At the top,
+
+3
+00:00:09,807 --> 00:00:13,511
+there may be sponsored results.
+Those are advertisements.
+
+4
+00:00:13,511 --> 00:00:16,175
+There may be a map with local businesses.
+
+5
+00:00:16,175 --> 00:00:20,139
+And then there are the organic
+results. One website is first.
+
+6
+00:00:20,139 --> 00:00:24,937
+Another one is on page five, and
+hardly anybody will ever see it. Why?
+
+7
+00:00:26,805 --> 00:00:31,231
+Let's compare two websites.
+Website A has a clear headline,
+
+8
+00:00:31,231 --> 00:00:35,982
+a simple menu, and services
+that you understand immediately.
+
+9
+00:00:37,165 --> 00:00:41,007
+And this is website B. Everything
+moves, everything shouts,
+
+10
+00:00:41,007 --> 00:00:44,514
+and you still don't know
+what this company offers.
+
+11
+00:00:45,897 --> 00:00:48,536
+Where would you rather ask for a quote?
+
+12
+00:00:50,653 --> 00:00:54,752
+Now imagine that you own a business.
+You offer excellent services.
+
+13
+00:00:54,752 --> 00:00:58,790
+You have a professional design.
+You provide valuable information.
+
+14
+00:00:58,790 --> 00:01:03,821
+But there's one major problem: when
+potential customers search for your services,
+
+15
+00:01:03,821 --> 00:01:08,790
+they can't find your website. Meanwhile,
+your competitors appear in the results,
+
+16
+00:01:08,790 --> 00:01:13,386
+and attract your customers. How does
+Google decide which websites to show?
+
+17
+00:01:13,386 --> 00:01:15,438
+And what can you do about it?
+
+18
+00:01:18,455 --> 00:01:22,677
+Welcome to the Professional
+Digital Marketing Masterclass.
+
+19
+00:01:28,894 --> 00:01:33,917
+This is Module 3: SEO
+fundamentals, and keyword research.
+
+20
+00:01:33,917 --> 00:01:39,014
+Lesson 3.1: introduction to
+search engine optimisation.
+
+21
+00:01:43,482 --> 00:01:48,083
+In this lesson, you'll learn what
+SEO is, how a search engine works,
+
+22
+00:01:48,083 --> 00:01:53,158
+which types of SEO there are, and what
+people really want when they search.
+
+23
+00:01:53,158 --> 00:01:56,744
+You'll also see a real search
+engine from the inside.
+
+24
+00:01:56,744 --> 00:02:00,986
+We start with the basics, so
+you don't need any experience.
+
+25
+00:02:06,454 --> 00:02:11,754
+What do the three letters mean? S
+stands for search. E stands for engine.
+
+26
+00:02:11,754 --> 00:02:16,982
+And O stands for optimisation. Search
+engine optimisation is the process
+
+27
+00:02:16,982 --> 00:02:23,187
+of improving a website's visibility in the
+organic results, for relevant searches.
+
+28
+00:02:25,054 --> 00:02:29,874
+It has two goals. First, search
+engines should understand your website.
+
+29
+00:02:29,874 --> 00:02:34,082
+And second, people should find
+content that really helps them.
+
+30
+00:02:34,082 --> 00:02:39,580
+These two goals belong together. A page
+that nobody can find doesn't help anyone.
+
+31
+00:02:39,580 --> 00:02:44,039
+And a page that doesn't help
+anyone has no reason to be shown.
+
+32
+00:02:45,906 --> 00:02:51,131
+Here's an example. You run a digital
+marketing agency in the United Kingdom,
+
+33
+00:02:51,131 --> 00:02:54,430
+and somebody searches
+for: SEO agency in London.
+
+34
+00:02:54,430 --> 00:02:59,517
+Your website has a page about exactly
+this service. The content is useful.
+
+35
+00:02:59,517 --> 00:03:04,467
+The technical foundations are good.
+And other people trust your company.
+
+36
+00:03:04,467 --> 00:03:10,078
+Then your page may be eligible to appear
+for this search. May be. Not must be.
+
+37
+00:03:11,946 --> 00:03:15,917
+The same idea works in every
+market. In the United States,
+
+38
+00:03:15,917 --> 00:03:19,819
+somebody searches for a roof
+repair in Austin. In Canada,
+
+39
+00:03:19,819 --> 00:03:25,432
+for a family dentist in Toronto. In
+Australia, for an emergency plumber in Sydney.
+
+40
+00:03:25,432 --> 00:03:28,992
+In the United Kingdom, for
+wedding flowers in Leeds.
+
+41
+00:03:28,992 --> 00:03:33,031
+Behind each of these searches
+is a person with a real need,
+
+42
+00:03:33,031 --> 00:03:35,951
+and a business that would like to help.
+
+43
+00:03:37,819 --> 00:03:42,840
+Many beginners believe that SEO means
+putting a keyword on a page as often
+
+44
+00:03:42,840 --> 00:03:47,998
+as possible. That's a misunderstanding.
+Professional SEO means understanding
+
+45
+00:03:47,998 --> 00:03:51,662
+what people are looking for,
+creating helpful content,
+
+46
+00:03:51,662 --> 00:03:54,173
+giving the website a clear structure,
+
+47
+00:03:54,173 --> 00:03:58,427
+solving technical problems,
+and building a good reputation.
+
+48
+00:04:00,295 --> 00:04:04,789
+Let's put that into a simple
+formula. SEO is visibility,
+
+49
+00:04:04,789 --> 00:04:09,132
+plus relevance, plus
+technical quality, plus trust.
+
+50
+00:04:10,999 --> 00:04:14,192
+And one honest sentence,
+right at the beginning.
+
+51
+00:04:14,192 --> 00:04:19,778
+Nobody can guarantee a particular position
+in Google, or a fixed number of visitors.
+
+52
+00:04:19,778 --> 00:04:23,902
+Google itself says, that following
+its recommendations doesn't
+
+53
+00:04:23,902 --> 00:04:27,626
+guarantee that a page will
+be crawled, indexed or shown.
+
+54
+00:04:27,626 --> 00:04:32,532
+So if somebody promises you number
+one, for a fixed price, be careful.
+
+55
+00:04:34,400 --> 00:04:39,119
+Is SEO free? The click is free. When
+somebody clicks on an organic result,
+
+56
+00:04:39,119 --> 00:04:42,626
+you don't pay Google anything.
+But the work isn't free.
+
+57
+00:04:42,626 --> 00:04:46,453
+Somebody has to research, write,
+design, repair and measure.
+
+58
+00:04:46,453 --> 00:04:50,343
+So think of it as an investment,
+like planting an apple tree.
+
+59
+00:04:50,343 --> 00:04:52,830
+In the first year, you mostly water it.
+
+60
+00:04:52,830 --> 00:04:57,480
+Later, it can carry fruit every
+season, as long as you look after it.
+
+61
+00:04:59,348 --> 00:05:04,115
+And SEO never works alone. It's one
+part of your digital marketing strategy.
+
+62
+00:05:04,115 --> 00:05:06,874
+Your website gives people a place to arrive.
+
+63
+00:05:06,874 --> 00:05:11,955
+Your content gives them a reason to stay.
+Social media and email bring them back.
+
+64
+00:05:11,955 --> 00:05:16,345
+Paid adverts bring visitors, while
+your organic visibility is growing.
+
+65
+00:05:16,345 --> 00:05:18,603
+And analytics tells you what worked.
+
+66
+00:05:18,603 --> 00:05:23,369
+You've already met all of these parts
+in this course. Now we add search.
+
+67
+00:05:28,837 --> 00:05:32,406
+To work with search engines,
+you need to know how they work.
+
+68
+00:05:32,406 --> 00:05:36,689
+It starts with discovery. The search
+engine finds the address of a page.
+
+69
+00:05:36,689 --> 00:05:41,091
+Then comes crawling: it downloads the
+page. Rendering: it builds the page,
+
+70
+00:05:41,091 --> 00:05:45,552
+like a browser. Indexing: it analyses
+the page, and stores the information.
+
+71
+00:05:45,552 --> 00:05:49,538
+And when somebody searches, ranking:
+it looks for the best matches,
+
+72
+00:05:49,538 --> 00:05:53,643
+and shows the search results. Google
+summarises this in three stages:
+
+73
+00:05:53,643 --> 00:05:58,176
+crawling, indexing, and serving search
+results. Let's look at each step.
+
+74
+00:06:00,043 --> 00:06:05,298
+Step one: crawling. Search engines use
+automatic programs, called crawlers or bots.
+
+75
+00:06:05,298 --> 00:06:10,109
+Google's crawler is called Googlebot.
+A crawler visits a page, and reads it.
+
+76
+00:06:10,109 --> 00:06:14,857
+It finds links to other pages, and
+follows them. And it can read a sitemap,
+
+77
+00:06:14,857 --> 00:06:20,048
+a list of the pages that you'd like it to
+know. There's no central register of all
+
+78
+00:06:20,048 --> 00:06:25,553
+web pages. So a page without any links,
+and without a sitemap, is hard to discover.
+
+79
+00:06:27,420 --> 00:06:30,669
+Let's watch a real crawler. It's called YaCy,
+
+80
+00:06:30,669 --> 00:06:34,278
+a free search engine that
+runs on my own computer.
+
+81
+00:06:34,278 --> 00:06:37,920
+It isn't Google, but the
+principle is the same.
+
+82
+00:06:39,103 --> 00:06:42,071
+I enter the address of our practice website,
+
+83
+00:06:42,071 --> 00:06:45,491
+the Online Learning Hub.
+And I start the crawl.
+
+84
+00:06:50,873 --> 00:06:56,418
+Now it opens the homepage, follows the
+links, and discovers one page after another.
+
+85
+00:06:56,418 --> 00:07:01,210
+Here you can see the number of
+documents in the index. It's growing.
+
+86
+00:07:04,327 --> 00:07:08,537
+What does the crawler use to
+find its way? First, the links.
+
+87
+00:07:08,537 --> 00:07:14,471
+Every menu item, and every button that is
+a real link, is a path to another page.
+
+88
+00:07:15,853 --> 00:07:21,005
+Second, the sitemap. It's a simple file,
+that lists the important addresses.
+
+89
+00:07:21,005 --> 00:07:24,577
+Visitors never see it,
+but a crawler can read it.
+
+90
+00:07:25,959 --> 00:07:29,880
+And third, this file:
+robots.txt It says which areas
+
+91
+00:07:29,880 --> 00:07:34,050
+a crawler shouldn't visit,
+and where the sitemap is.
+
+92
+00:07:36,667 --> 00:07:40,735
+Let me say one more thing about
+robots.txt In our example,
+
+93
+00:07:40,735 --> 00:07:45,994
+the folder internal is closed for
+crawlers. A polite crawler respects that.
+
+94
+00:07:45,994 --> 00:07:51,114
+But robots.txt isn't a lock. Never
+use it to protect private information.
+
+95
+00:07:51,114 --> 00:07:54,200
+For that, you need a password. And remember:
+
+96
+00:07:54,200 --> 00:07:59,289
+even if a page is crawled, that
+doesn't mean that it will be indexed.
+
+97
+00:08:01,156 --> 00:08:06,495
+Step two: rendering. A web page
+arrives as code. HTML is the structure,
+
+98
+00:08:06,495 --> 00:08:10,705
+CSS is the design, and
+JavaScript can add content later.
+
+99
+00:08:10,705 --> 00:08:14,089
+Rendering means putting all of this together,
+
+100
+00:08:14,089 --> 00:08:17,623
+until the page looks the
+way a visitor sees it.
+
+101
+00:08:17,623 --> 00:08:21,557
+Google does this with a
+recent version of Chrome.
+
+102
+00:08:23,424 --> 00:08:27,898
+Here's why that matters. This page
+shows the prices of our courses.
+
+103
+00:08:27,898 --> 00:08:31,504
+In the source code, there
+are no finished price cards.
+
+104
+00:08:31,504 --> 00:08:34,091
+A script writes them into the page.
+
+105
+00:08:35,674 --> 00:08:40,660
+Now I switch JavaScript off, and load
+the page again. The prices are gone.
+
+106
+00:08:40,660 --> 00:08:45,560
+That's what a simple crawler would
+see, if it didn't render the page.
+
+107
+00:08:47,142 --> 00:08:49,202
+With JavaScript, they're back.
+
+108
+00:08:49,202 --> 00:08:52,291
+So important content should be easy to reach,
+
+109
+00:08:52,291 --> 00:08:55,218
+and not depend on a complicated script.
+
+110
+00:08:57,836 --> 00:09:02,756
+Step three: indexing. Imagine a huge
+library. The search engine reads each page,
+
+111
+00:09:02,756 --> 00:09:07,245
+and asks: What is it about? Which
+words does it use? What's in the title,
+
+112
+00:09:07,245 --> 00:09:10,813
+the headings and the images?
+Is it a copy of another page?
+
+113
+00:09:10,813 --> 00:09:14,564
+Then it usually chooses one main
+version, the canonical page.
+
+114
+00:09:14,564 --> 00:09:17,516
+And then it stores the
+information in the index.
+
+115
+00:09:17,516 --> 00:09:21,329
+Not every page gets a place.
+Weak content, technical problems,
+
+116
+00:09:21,329 --> 00:09:25,208
+or an instruction not to index
+the page can all be reasons.
+
+117
+00:09:27,076 --> 00:09:30,206
+Let's look into the index
+of our search engine.
+
+118
+00:09:30,206 --> 00:09:35,452
+These are the pages of the Online
+Learning Hub, that were found and stored.
+
+119
+00:09:36,835 --> 00:09:41,661
+One page is missing: the thank-you
+page. The crawler has visited it,
+
+120
+00:09:41,661 --> 00:09:47,872
+but the page contains this instruction:
+noindex. So it was crawled, but not indexed.
+
+121
+00:09:49,454 --> 00:09:53,749
+And look at the internal
+folder. It's marked as excluded.
+
+122
+00:09:53,749 --> 00:09:58,444
+It wasn't even opened, because
+robots.txt doesn't allow it.
+
+123
+00:10:01,061 --> 00:10:05,692
+Step four: ranking, and serving the
+results. Somebody types a question.
+
+124
+00:10:05,692 --> 00:10:10,257
+Now the search engine looks into its
+index, not at the whole internet.
+
+125
+00:10:10,257 --> 00:10:15,735
+It compares many signals: Is the page
+relevant? Is the content helpful and reliable?
+
+126
+00:10:15,735 --> 00:10:19,779
+Is it easy to use? And the context
+matters, too: the language,
+
+127
+00:10:19,779 --> 00:10:24,594
+the location and the device. The
+result is a list, in a certain order.
+
+128
+00:10:26,462 --> 00:10:30,955
+Let's try it. I search our little
+index for: digital marketing course.
+
+129
+00:10:30,955 --> 00:10:34,094
+In a fraction of a second, there are results.
+
+130
+00:10:35,676 --> 00:10:40,529
+The first result is the page about this
+course. The words are in the title,
+
+131
+00:10:40,529 --> 00:10:42,664
+in the headline, and in the text.
+
+132
+00:10:42,664 --> 00:10:46,537
+Further down, there are pages
+that only touch the topic.
+
+133
+00:10:48,119 --> 00:10:53,400
+Another search: garage door repair.
+And now a completely different website
+
+134
+00:10:53,400 --> 00:10:58,109
+comes first. Google uses far more
+signals than this small program.
+
+135
+00:10:58,109 --> 00:11:04,068
+But the basic idea is the same: the query
+decides, which page is the best match.
+
+136
+00:11:06,685 --> 00:11:11,126
+Does anybody know the exact recipe?
+No. Google explains the principles,
+
+137
+00:11:11,126 --> 00:11:16,130
+and publishes guidelines. But it doesn't
+publish a complete list with the weight
+
+138
+00:11:16,130 --> 00:11:19,383
+of each signal. And the
+systems change all the time.
+
+139
+00:11:19,383 --> 00:11:24,012
+So if you read a list of two hundred
+secret ranking factors, be sceptical.
+
+140
+00:11:24,012 --> 00:11:27,577
+Work with the things that are
+documented, test carefully,
+
+141
+00:11:27,577 --> 00:11:32,018
+and observe the results. That's
+much more reliable than any rumour.
+
+142
+00:11:33,886 --> 00:11:38,338
+Please remember this difference,
+because clients often mix it up.
+
+143
+00:11:38,338 --> 00:11:43,269
+Crawled means: the page was visited.
+Indexed means: the page was stored.
+
+144
+00:11:43,269 --> 00:11:48,474
+Ranked means: the page is shown for a
+certain search. A page can be crawled,
+
+145
+00:11:48,474 --> 00:11:54,409
+but not indexed. And an indexed page isn't
+guaranteed to appear high up, or at all.
+
+146
+00:11:56,276 --> 00:12:01,338
+Can you pay, so that Google crawls your
+website more often, or ranks it higher?
+
+147
+00:12:01,338 --> 00:12:05,503
+No. Google says clearly, that it
+doesn't accept payment for that.
+
+148
+00:12:05,503 --> 00:12:08,578
+And you can't order a
+place in the index either.
+
+149
+00:12:08,578 --> 00:12:11,846
+What you can do is make
+the work easy: clear links,
+
+150
+00:12:11,846 --> 00:12:16,133
+fast pages, a clean sitemap, and
+content that deserves a place.
+
+151
+00:12:18,000 --> 00:12:23,429
+This chain also helps you to find problems.
+A client says: my page isn't on Google.
+
+152
+00:12:23,429 --> 00:12:28,661
+Then you check, step by step. Can the
+crawler open the page? Is it in the index?
+
+153
+00:12:28,661 --> 00:12:34,024
+And if it is: does the content match the
+search? Now you're not guessing any more.
+
+154
+00:12:34,024 --> 00:12:39,245
+You're diagnosing. And that's what
+separates a professional from an amateur.
+
+155
+00:12:44,712 --> 00:12:49,865
+Now let's look at the results page itself.
+In the industry, it's called the SERP:
+
+156
+00:12:49,865 --> 00:12:52,918
+the search engine results
+page. The question is:
+
+157
+00:12:52,918 --> 00:12:57,372
+how to choose a digital marketing
+agency. These are sponsored results.
+
+158
+00:12:57,372 --> 00:13:02,461
+A company pays, when somebody clicks. A
+featured snippet can show a short answer
+
+159
+00:13:02,461 --> 00:13:06,023
+from a website. People also
+ask shows related questions.
+
+160
+00:13:06,023 --> 00:13:07,932
+These are the organic results.
+
+161
+00:13:07,932 --> 00:13:12,253
+And there can be images, videos,
+or a map with local businesses.
+
+162
+00:13:14,121 --> 00:13:17,973
+Sometimes you'll also see an
+AI Overview. That's a summary,
+
+163
+00:13:17,973 --> 00:13:21,956
+written with artificial
+intelligence, with links to websites.
+
+164
+00:13:21,956 --> 00:13:25,809
+Google says, that you don't
+need any special tricks for it.
+
+165
+00:13:25,809 --> 00:13:30,837
+The same foundations apply: helpful
+content, that can be crawled and indexed.
+
+166
+00:13:30,837 --> 00:13:32,926
+But it changes how people click.
+
+167
+00:13:32,926 --> 00:13:36,637
+So we'll come back to this
+topic later in the course.
+
+168
+00:13:38,504 --> 00:13:43,747
+Let's look at one organic result more closely.
+At the top is the name of the website,
+
+169
+00:13:43,747 --> 00:13:48,990
+and the address. Then comes the title link.
+It's the big blue line that people click.
+
+170
+00:13:48,990 --> 00:13:52,012
+And below it is the snippet,
+a short description.
+
+171
+00:13:52,012 --> 00:13:57,070
+Google creates these automatically. It
+often uses your title and your description,
+
+172
+00:13:57,070 --> 00:14:00,031
+but it can also choose
+other text from the page.
+
+173
+00:14:00,031 --> 00:14:02,313
+These few lines are your shop window.
+
+174
+00:14:02,313 --> 00:14:05,585
+In two seconds, somebody
+decides: is this for me?
+
+175
+00:14:07,453 --> 00:14:11,223
+The most important distinction
+is this one. Paid results:
+
+176
+00:14:11,223 --> 00:14:15,588
+you pay the search engine for
+advertising. You can appear quickly,
+
+177
+00:14:15,588 --> 00:14:19,887
+and when the budget ends, the
+advert disappears. Organic results:
+
+178
+00:14:19,887 --> 00:14:24,054
+you can't pay Google for a better
+position. It takes more time,
+
+179
+00:14:24,054 --> 00:14:29,396
+but a good page can bring visitors for
+longer. SEO is about the organic side.
+
+180
+00:14:31,264 --> 00:14:36,294
+Are the two enemies? Not at all. For a
+new website, adverts can bring the first
+
+181
+00:14:36,294 --> 00:14:41,196
+visitors, while SEO is still growing.
+The search terms from your adverts show
+
+182
+00:14:41,196 --> 00:14:46,289
+you which words your customers really
+use. And a useful landing page helps both.
+
+183
+00:14:46,289 --> 00:14:51,633
+But they are different activities, with
+different budgets and different reports.
+
+184
+00:14:53,500 --> 00:14:58,285
+And please don't be surprised, if
+your results look different from mine.
+
+185
+00:14:58,285 --> 00:15:02,871
+The page depends on the search query,
+on the location, on the device,
+
+186
+00:15:02,871 --> 00:15:05,064
+on the language, and on the time.
+
+187
+00:15:05,064 --> 00:15:08,653
+So a screenshot from one
+phone doesn't prove anything.
+
+188
+00:15:08,653 --> 00:15:12,640
+Professionals use the average
+data in Google Search Console,
+
+189
+00:15:12,640 --> 00:15:14,618
+which you saw in Module 2.
+
+190
+00:15:20,086 --> 00:15:26,707
+SEO is a broad field. Professionals
+divide it into four areas. On-page SEO,
+
+191
+00:15:26,707 --> 00:15:33,843
+technical SEO, off-page SEO, and local
+SEO. Let's go through them, one by one.
+
+192
+00:15:35,710 --> 00:15:39,643
+On-page SEO is everything that
+you improve on a single page.
+
+193
+00:15:39,643 --> 00:15:44,756
+The title tag, the meta description, the
+headings, the quality of the content,
+
+194
+00:15:44,756 --> 00:15:49,738
+and the words of your customers, internal
+links, descriptions of the images,
+
+195
+00:15:49,738 --> 00:15:52,819
+called alt text, and a
+short, readable address.
+
+196
+00:15:52,819 --> 00:15:57,788
+Most beginners start here, because
+you can change these things yourself.
+
+197
+00:15:59,656 --> 00:16:03,852
+Let's find these elements on a
+real page. This is the title.
+
+198
+00:16:03,852 --> 00:16:09,207
+You see it in the browser tab, and
+it's often used in the search results.
+
+199
+00:16:10,589 --> 00:16:15,516
+In the source code, here's the title
+tag. And here's the meta description.
+
+200
+00:16:15,516 --> 00:16:21,025
+It doesn't improve the ranking directly,
+but it can convince somebody to click.
+
+201
+00:16:22,408 --> 00:16:27,383
+This is the main heading, the H1. And
+here's the alt text of the picture.
+
+202
+00:16:27,383 --> 00:16:32,880
+It describes the picture for people who
+can't see it, and for search engines.
+
+203
+00:16:34,997 --> 00:16:39,000
+Here's a small example. The
+old title of a page is: Home.
+
+204
+00:16:39,000 --> 00:16:43,072
+What does that tell a customer?
+Nothing. The new title is:
+
+205
+00:16:43,072 --> 00:16:48,479
+Garage door repair in Manchester. Now
+everybody knows what the page is about,
+
+206
+00:16:48,479 --> 00:16:54,276
+a person and a search engine. That's
+on-page SEO. It isn't magic. It's clarity.
+
+207
+00:16:56,144 --> 00:17:01,707
+Technical SEO makes sure that search engines
+can reach and understand your website.
+
+208
+00:17:01,707 --> 00:17:06,130
+Can the pages be crawled? May they
+be indexed? Is there a sitemap,
+
+209
+00:17:06,130 --> 00:17:10,420
+and a correct robots.txt? Does
+every page have one main address,
+
+210
+00:17:10,420 --> 00:17:14,508
+the canonical? Is the connection
+secure? Is the website fast,
+
+211
+00:17:14,508 --> 00:17:19,516
+easy to use on a phone, and does it
+use structured data where it helps?
+
+212
+00:17:21,384 --> 00:17:26,192
+You already know a tool for a
+first check: Lighthouse, in Chrome.
+
+213
+00:17:26,192 --> 00:17:31,472
+This time, I only choose the category
+SEO. And I start the analysis.
+
+214
+00:17:35,855 --> 00:17:41,212
+The page has passed the basic checks.
+Here's the list: a title, a description,
+
+215
+00:17:41,212 --> 00:17:45,996
+links that a crawler can follow,
+and permission to index the page.
+
+216
+00:17:47,878 --> 00:17:51,866
+But be careful. One hundred points
+mean that the basics are fine.
+
+217
+00:17:51,866 --> 00:17:54,692
+They don't mean that you'll be number one.
+
+218
+00:17:57,309 --> 00:18:02,599
+Off-page SEO happens outside your own
+website. It's about your reputation.
+
+219
+00:18:02,599 --> 00:18:07,817
+Other relevant websites link to you.
+A newspaper writes about your study.
+
+220
+00:18:07,817 --> 00:18:12,821
+Somebody mentions your brand. A trade
+magazine publishes your article.
+
+221
+00:18:12,821 --> 00:18:18,217
+Or a real partner recommends you. A
+link is a bit like a recommendation.
+
+222
+00:18:20,085 --> 00:18:25,007
+But is more always better? Imagine one
+link from a respected trade magazine
+
+223
+00:18:25,007 --> 00:18:29,601
+in your industry. And a hundred links
+from websites that nobody reads.
+
+224
+00:18:29,601 --> 00:18:34,654
+The first one is worth more, because
+it's relevant and genuine. So don't ask:
+
+225
+00:18:34,654 --> 00:18:40,089
+how do I get a thousand links? Ask: what
+do we have, that's worth recommending?
+
+226
+00:18:41,956 --> 00:18:46,790
+Local SEO is for businesses that
+serve customers in a certain place.
+
+227
+00:18:46,790 --> 00:18:51,482
+The most important tool is the
+Google Business Profile. It's free.
+
+228
+00:18:51,482 --> 00:18:55,321
+Then: correct opening hours,
+address and phone number.
+
+229
+00:18:55,321 --> 00:18:59,871
+Genuine reviews from customers.
+A page for each important place.
+
+230
+00:18:59,871 --> 00:19:05,168
+Entries in relevant local directories.
+And the same details everywhere.
+
+231
+00:19:07,036 --> 00:19:12,380
+For example, take a dentist in Toronto. The
+practice has a complete business profile,
+
+232
+00:19:12,380 --> 00:19:17,723
+with opening hours and photos. On the website,
+there's a page about children's teeth,
+
+233
+00:19:17,723 --> 00:19:20,678
+and a page about emergencies.
+After each visit,
+
+234
+00:19:20,678 --> 00:19:24,765
+the team kindly asks for an honest
+review, and it never buys one.
+
+235
+00:19:24,765 --> 00:19:29,794
+And when the practice moves, it changes
+the address everywhere, on the same day.
+
+236
+00:19:29,794 --> 00:19:34,571
+None of this is complicated. But most
+competitors don't do it carefully.
+
+237
+00:19:36,439 --> 00:19:39,398
+Look at our practice
+restaurant, Maria's Kitchen.
+
+238
+00:19:39,398 --> 00:19:41,753
+What does a hungry person want to know?
+
+239
+00:19:41,753 --> 00:19:45,385
+What do you serve? Where are
+you? And when are you open?
+
+240
+00:19:46,767 --> 00:19:50,494
+This information should be
+on the website, as real text,
+
+241
+00:19:50,494 --> 00:19:52,490
+and not only inside a picture.
+
+242
+00:19:52,490 --> 00:19:56,599
+And it should be exactly the
+same in the business profile.
+
+243
+00:19:58,716 --> 00:20:04,093
+On-page, technical, off-page and local.
+In practice, these areas overlap.
+
+244
+00:20:04,093 --> 00:20:07,997
+A great article doesn't
+help, if the page is blocked.
+
+245
+00:20:07,997 --> 00:20:12,932
+A perfect technical website doesn't
+help, if it has nothing to say.
+
+246
+00:20:12,932 --> 00:20:16,423
+So a good SEO plan always looks at all four.
+
+247
+00:20:18,291 --> 00:20:23,724
+Let's test this quickly. Which area is
+it? A plumber in Sydney has two different
+
+248
+00:20:23,724 --> 00:20:29,022
+phone numbers on the web. That's local
+SEO A shop in Texas has fifty products,
+
+249
+00:20:29,022 --> 00:20:32,078
+and all of them have the same title. On-page.
+
+250
+00:20:32,078 --> 00:20:36,018
+The mobile version of a website
+shows an error. Technical.
+
+251
+00:20:36,018 --> 00:20:40,615
+And a university recommends your
+free guide. That's off-page SEO
+
+252
+00:20:46,082 --> 00:20:51,270
+Rankings aren't the goal. The goal is a
+healthy business. Look at the journey.
+
+253
+00:20:51,270 --> 00:20:55,461
+Somebody types a search query.
+They click on an organic result.
+
+254
+00:20:55,461 --> 00:20:58,521
+They visit the website, read the service page,
+
+255
+00:20:58,521 --> 00:21:02,562
+and send an enquiry. And
+perhaps, they become a customer.
+
+256
+00:21:04,430 --> 00:21:10,117
+Let's follow a real example. A family in
+Manchester has a garage door that doesn't
+
+257
+00:21:10,117 --> 00:21:15,776
+open. They search for: garage door repair
+Manchester, and they find this page.
+
+258
+00:21:17,158 --> 00:21:20,639
+The headline confirms: yes,
+I'm in the right place.
+
+259
+00:21:20,639 --> 00:21:26,416
+The page explains what is repaired, where
+the team works, and what a visit costs.
+
+260
+00:21:28,299 --> 00:21:30,702
+So they request a visit.
+
+261
+00:21:34,084 --> 00:21:37,069
+And the business has a new enquiry.
+
+262
+00:21:40,186 --> 00:21:45,331
+Why did this page work? It answers
+one clear need. It names the place.
+
+263
+00:21:45,331 --> 00:21:50,255
+It answers the most important
+questions, before anybody has to ask.
+
+264
+00:21:50,255 --> 00:21:56,239
+And the next step is obvious. That's SEO
+and good marketing, on the same page.
+
+265
+00:21:58,106 --> 00:22:03,674
+Can we put a number on it? Here's a
+calculation, with sample figures. In one month,
+
+266
+00:22:03,674 --> 00:22:09,174
+four hundred people visit the page from
+organic search. 5 percent send an enquiry.
+
+267
+00:22:09,174 --> 00:22:13,199
+That's twenty enquiries. Every
+fourth enquiry becomes a job.
+
+268
+00:22:13,199 --> 00:22:14,943
+That's five new customers.
+
+269
+00:22:14,943 --> 00:22:20,292
+You already know these steps from the
+funnel, and from the KPIs in Module 2.
+
+270
+00:22:22,159 --> 00:22:27,608
+So how does SEO support a business?
+One: it improves the organic visibility.
+
+271
+00:22:27,608 --> 00:22:32,843
+Two: it brings relevant visitors, who
+are already looking for a solution.
+
+272
+00:22:32,843 --> 00:22:38,579
+Three: more people get to know the brand.
+Four: it supports enquiries and sales.
+
+273
+00:22:38,579 --> 00:22:41,805
+And five: it creates long-term opportunities,
+
+274
+00:22:41,805 --> 00:22:44,852
+because a good page can work for years.
+
+275
+00:22:46,719 --> 00:22:51,288
+Let's compare two pictures. Paid
+adverts work like a tap. You open it,
+
+276
+00:22:51,288 --> 00:22:54,356
+and visitors come. You
+close it, and they stop.
+
+277
+00:22:54,356 --> 00:22:58,011
+SEO works more like a savings
+account. At the beginning,
+
+278
+00:22:58,011 --> 00:23:02,058
+there's not much to see. But
+every useful page adds something,
+
+279
+00:23:02,058 --> 00:23:06,235
+and together they can grow. A
+sensible business often uses both:
+
+280
+00:23:06,235 --> 00:23:11,185
+adverts for quick results and tests,
+and SEO for a long-term foundation.
+
+281
+00:23:13,052 --> 00:23:15,520
+Another short example, from Australia.
+
+282
+00:23:15,520 --> 00:23:20,977
+A small online shop in Melbourne sells
+camping equipment. It writes an honest guide:
+
+283
+00:23:20,977 --> 00:23:25,524
+which tent do I need for rain? People
+who plan a trip find this guide,
+
+284
+00:23:25,524 --> 00:23:29,551
+and get to know the shop. Some
+of them buy a tent immediately.
+
+285
+00:23:29,551 --> 00:23:31,824
+Others come back three weeks later.
+
+286
+00:23:31,824 --> 00:23:37,011
+So one useful page can support awareness,
+trust and sales, at the same time.
+
+287
+00:23:38,879 --> 00:23:43,932
+But be honest with your clients. SEO
+takes time. Often it's several months,
+
+288
+00:23:43,932 --> 00:23:49,256
+before you can see a clear effect. The
+results are different for every website,
+
+289
+00:23:49,256 --> 00:23:53,501
+and every market. And nobody can
+guarantee rankings or revenue.
+
+290
+00:23:53,501 --> 00:23:58,602
+What you can promise is good work,
+clear priorities, and honest reports.
+
+291
+00:24:04,070 --> 00:24:08,966
+Now we come to one of the most important
+ideas in modern SEO: search intent.
+
+292
+00:24:08,966 --> 00:24:12,766
+Search intent means: what does
+this person want to achieve?
+
+293
+00:24:12,766 --> 00:24:18,049
+Two people can use almost the same words,
+and want something completely different.
+
+294
+00:24:18,049 --> 00:24:23,388
+If you know the reason behind the search,
+you know which page you should build.
+
+295
+00:24:25,255 --> 00:24:29,732
+There are four common types.
+Number one: informational intent.
+
+296
+00:24:29,732 --> 00:24:34,137
+The person wants to know something.
+For example: what is SEO?
+
+297
+00:24:34,137 --> 00:24:36,808
+Or: how do I fix a noisy garage door?
+
+298
+00:24:36,808 --> 00:24:41,391
+The best answer is a guide, a
+video, or a clear explanation.
+
+299
+00:24:43,258 --> 00:24:48,515
+Number two: navigational intent. The
+person already knows where they want to go.
+
+300
+00:24:48,515 --> 00:24:52,720
+For example: Google Search Console
+login. Or the name of a shop.
+
+301
+00:24:52,720 --> 00:24:58,423
+Here, you want one thing: that people who
+search for your brand, find your website.
+
+302
+00:25:00,290 --> 00:25:05,694
+Number three: commercial investigation.
+The person wants to buy something,
+
+303
+00:25:05,694 --> 00:25:11,244
+but not yet. They compare. For example:
+best SEO tools for small businesses.
+
+304
+00:25:11,244 --> 00:25:14,749
+Or: electric or manual
+garage door? Comparisons,
+
+305
+00:25:14,749 --> 00:25:18,504
+honest reviews and examples
+help them to decide.
+
+306
+00:25:20,372 --> 00:25:26,114
+And number four: transactional intent.
+The person is ready to act. For example:
+
+307
+00:25:26,114 --> 00:25:30,475
+hire an SEO agency in London.
+Or: book a garage door repair.
+
+308
+00:25:30,475 --> 00:25:33,964
+Now they need a service
+page, or a product page.
+
+309
+00:25:33,964 --> 00:25:38,285
+With a price, a contact form,
+and a reason to trust you.
+
+310
+00:25:40,153 --> 00:25:43,568
+What happens, if the page
+doesn't match the intent?
+
+311
+00:25:43,568 --> 00:25:46,180
+Somebody wants to hire a service today.
+
+312
+00:25:46,180 --> 00:25:50,668
+And you offer a two-thousand-word
+article about the history of SEO.
+
+313
+00:25:50,668 --> 00:25:54,419
+The article may be excellent.
+But it's the wrong answer.
+
+314
+00:25:54,419 --> 00:25:57,951
+The visitor goes back,
+and chooses somebody else.
+
+315
+00:25:59,818 --> 00:26:04,590
+Now it's your turn. Which intent
+is it? Emergency plumber in Sydney.
+
+316
+00:26:04,590 --> 00:26:10,414
+That's transactional. The kitchen is under
+water, and nobody wants to read a guide.
+
+317
+00:26:10,414 --> 00:26:14,553
+Best running shoes for beginners.
+Commercial investigation.
+
+318
+00:26:14,553 --> 00:26:18,312
+How long does it take to
+learn SEO? Informational.
+
+319
+00:26:20,179 --> 00:26:25,701
+Here's one topic, through all four intents.
+Imagine a roofing company in Austin,
+
+320
+00:26:25,701 --> 00:26:30,325
+Texas. Somebody asks: how long does
+a roof last? They need a guide.
+
+321
+00:26:30,325 --> 00:26:34,950
+Somebody types the name of the
+company. They need a clear homepage.
+
+322
+00:26:34,950 --> 00:26:40,333
+Somebody compares: metal roof or shingle
+roof? They need an honest comparison.
+
+323
+00:26:40,333 --> 00:26:45,371
+And somebody searches: roof repair in
+Austin. They need the service page,
+
+324
+00:26:45,371 --> 00:26:49,582
+with a phone number. Four
+searches, four pages, one business.
+
+325
+00:26:49,582 --> 00:26:55,629
+And together, these pages accompany a
+customer from the first question to the order.
+
+326
+00:26:57,497 --> 00:27:02,277
+How do you find out the intent in practice?
+It's free, and it takes one minute.
+
+327
+00:27:02,277 --> 00:27:06,937
+Search for the phrase yourself, and look
+at the first page. Are there guides?
+
+328
+00:27:06,937 --> 00:27:10,810
+Then people want information. Are
+there shops, or service pages?
+
+329
+00:27:10,810 --> 00:27:15,288
+Then they want to act. Are there
+comparisons? Then they're still deciding.
+
+330
+00:27:15,288 --> 00:27:19,834
+The results page shows you, what
+usually helps people with this search.
+
+331
+00:27:25,302 --> 00:27:30,988
+In SEO, you'll often hear three terms,
+that sound like an old Western film.
+
+332
+00:27:30,988 --> 00:27:33,891
+White hat, black hat, and grey hat.
+
+333
+00:27:35,759 --> 00:27:40,896
+White hat SEO means working within
+the guidelines of the search engines.
+
+334
+00:27:40,896 --> 00:27:45,319
+You create helpful content. You
+improve the technical quality.
+
+335
+00:27:45,319 --> 00:27:47,317
+You build genuine authority.
+
+336
+00:27:47,317 --> 00:27:51,990
+And you think of the visitor
+first. It's slower. But it lasts.
+
+337
+00:27:53,858 --> 00:27:59,059
+Black hat SEO tries to deceive the
+system. Keyword stuffing: the same words,
+
+338
+00:27:59,059 --> 00:28:04,808
+again and again. Cloaking: the search engine
+gets a different page than the visitor.
+
+339
+00:28:04,808 --> 00:28:09,461
+Link schemes: links that are bought,
+only to manipulate the ranking.
+
+340
+00:28:09,461 --> 00:28:14,183
+And large numbers of pages without
+any value, produced automatically.
+
+341
+00:28:14,183 --> 00:28:17,924
+Google describes all of
+these in its spam policies.
+
+342
+00:28:19,791 --> 00:28:24,112
+What does that look like? This
+page is badly made on purpose.
+
+343
+00:28:24,112 --> 00:28:28,188
+Read the first sentence
+aloud. Nobody talks like that.
+
+344
+00:28:29,571 --> 00:28:33,330
+And there's an empty space
+below it. Is it really empty?
+
+345
+00:28:33,330 --> 00:28:35,478
+I select everything on the page.
+
+346
+00:28:35,478 --> 00:28:39,219
+Here's hidden text, in the
+colour of the background.
+
+347
+00:28:40,602 --> 00:28:43,739
+This was a popular trick, many years ago.
+
+348
+00:28:43,739 --> 00:28:48,581
+Today, hidden text is a violation
+of Google's spam policies.
+
+349
+00:28:51,198 --> 00:28:54,022
+What can happen? The website can rank lower,
+
+350
+00:28:54,022 --> 00:28:57,680
+or disappear from the results
+completely. For a business,
+
+351
+00:28:57,680 --> 00:29:01,146
+that can mean: no enquiries,
+from one day to the next.
+
+352
+00:29:01,146 --> 00:29:04,990
+And the client won't blame
+the trick. They'll blame you.
+
+353
+00:29:06,857 --> 00:29:11,376
+If you work as a freelancer, you'll
+also meet offers that sound too good.
+
+354
+00:29:11,376 --> 00:29:15,090
+How do you recognise them?
+Guaranteed first place in Google.
+
+355
+00:29:15,090 --> 00:29:18,433
+Five hundred links for a
+small price. A secret method,
+
+356
+00:29:18,433 --> 00:29:22,643
+that nobody may explain to you. Or
+a friend at Google, who can help.
+
+357
+00:29:22,643 --> 00:29:26,852
+Be friendly, and say no. A serious
+specialist explains what they do,
+
+358
+00:29:26,852 --> 00:29:30,507
+shows it to you, and tells
+you what they can't promise.
+
+359
+00:29:32,374 --> 00:29:37,489
+And grey hat SEO? That's a common
+expression for methods in an uncertain area,
+
+360
+00:29:37,489 --> 00:29:41,882
+somewhere between the two. It isn't
+an official category of Google.
+
+361
+00:29:41,882 --> 00:29:46,406
+If you aren't sure, ask yourself
+one question: would I still do this,
+
+362
+00:29:46,406 --> 00:29:50,787
+if there were no search engines?
+If the answer is no, leave it.
+
+363
+00:29:52,654 --> 00:29:57,394
+What would you say? Is this white hat,
+or black hat? You rewrite an old guide,
+
+364
+00:29:57,394 --> 00:30:02,194
+because the information isn't correct
+any more. White hat. It helps the reader.
+
+365
+00:30:02,194 --> 00:30:06,690
+You pay fifty websites to link to you,
+so that you rank higher. Black hat.
+
+366
+00:30:06,690 --> 00:30:10,092
+That's a link scheme. You
+publish a thousand city pages,
+
+367
+00:30:10,092 --> 00:30:12,705
+and only the name of the city is different.
+
+368
+00:30:12,705 --> 00:30:15,993
+That's spam, too. Nobody
+is helped by these pages.
+
+369
+00:30:21,460 --> 00:30:25,569
+Now let's open the toolbox. We begin
+with the free tools from Google.
+
+370
+00:30:25,569 --> 00:30:29,201
+Google Search Console shows your
+visibility in Google Search,
+
+371
+00:30:29,201 --> 00:30:33,964
+and whether your pages are indexed. Google
+Analytics 4 shows what visitors do on
+
+372
+00:30:33,964 --> 00:30:37,894
+your website. PageSpeed Insights
+checks the performance of a page.
+
+373
+00:30:37,894 --> 00:30:41,824
+Google Trends shows how the interest
+in a topic changes over time.
+
+374
+00:30:41,824 --> 00:30:44,741
+And Keyword Planner gives
+you ideas for keywords.
+
+375
+00:30:44,741 --> 00:30:48,921
+It's part of Google Ads, and its
+numbers are made for advertising.
+
+376
+00:30:50,788 --> 00:30:53,549
+Then there are tools from other companies.
+
+377
+00:30:53,549 --> 00:30:59,004
+Semrush, and Ahrefs help with keyword
+research, competitor analysis, and backlinks.
+
+378
+00:30:59,004 --> 00:31:03,407
+They're paid tools, with a limited
+free access. Screaming Frog SEO.
+
+379
+00:31:03,407 --> 00:31:06,956
+Spider crawls a website,
+like the crawler you've seen.
+
+380
+00:31:06,956 --> 00:31:10,439
+The free version checks up
+to five hundred addresses.
+
+381
+00:31:10,439 --> 00:31:13,778
+You don't need to buy
+anything for this course.
+
+382
+00:31:15,646 --> 00:31:19,857
+One warning about the numbers.
+Many tools have their own score,
+
+383
+00:31:19,857 --> 00:31:22,732
+for example for the authority of a website.
+
+384
+00:31:22,732 --> 00:31:26,877
+These scores are estimates by
+the company that makes the tool.
+
+385
+00:31:26,877 --> 00:31:30,554
+They aren't Google's ranking
+data. Use them to compare.
+
+386
+00:31:30,554 --> 00:31:33,812
+But don't sell them to a client as the truth.
+
+387
+00:31:35,679 --> 00:31:41,041
+What would a free starter kit look like?
+Search Console and Analytics for your own
+
+388
+00:31:41,041 --> 00:31:45,422
+website. Lighthouse or PageSpeed
+Insights for the technical basics.
+
+389
+00:31:45,422 --> 00:31:49,410
+Google Trends for ideas. Screaming
+Frog, in the free version,
+
+390
+00:31:49,410 --> 00:31:54,380
+for a small website. And a simple
+spreadsheet, for your notes and your plan.
+
+391
+00:31:54,380 --> 00:31:57,637
+With that, you can do real, professional work.
+
+392
+00:31:59,505 --> 00:32:04,833
+No single tool does everything. So start
+with the question, and not with the tool.
+
+393
+00:32:04,833 --> 00:32:09,967
+Are my pages in the index? Search Console.
+What do visitors do after the click?
+
+394
+00:32:09,967 --> 00:32:15,490
+Analytics. Is the interest growing or falling?
+Google Trends. Are there broken links?
+
+395
+00:32:15,490 --> 00:32:20,224
+A crawler, such as Screaming Frog.
+First the question, then the tool.
+
+396
+00:32:25,691 --> 00:32:30,653
+Let's practise. You're working for a
+small agency, and this is your client:
+
+397
+00:32:30,653 --> 00:32:35,945
+the Online Learning Hub. The business
+sells online courses in digital marketing.
+
+398
+00:32:35,945 --> 00:32:40,113
+The audience: people who are
+looking for professional training.
+
+399
+00:32:40,113 --> 00:32:43,554
+The goal: more course
+enquiries from organic search.
+
+400
+00:32:43,554 --> 00:32:46,318
+Where do you begin? Not with keywords.
+
+401
+00:32:48,185 --> 00:32:53,561
+You begin with eight steps. One: the
+business objective. Two: the target audience.
+
+402
+00:32:53,561 --> 00:32:58,412
+Three: what do these people search
+for? Four: what's the intent behind it?
+
+403
+00:32:58,412 --> 00:33:03,722
+Five: which page answers which question?
+Six: can search engines reach this page?
+
+404
+00:33:03,722 --> 00:33:09,413
+Seven: which content is still missing? And
+eight: how do we measure the visibility?
+
+405
+00:33:11,281 --> 00:33:14,964
+Let's think about the people
+first. Sara is a student.
+
+406
+00:33:14,964 --> 00:33:19,194
+She wants to know, whether digital
+marketing is a good career.
+
+407
+00:33:19,194 --> 00:33:24,106
+James works in an office. He's comparing
+courses. And Priya owns a shop.
+
+408
+00:33:24,106 --> 00:33:30,086
+She wants to enrol this week. Three people,
+one topic, and three different searches.
+
+409
+00:33:31,953 --> 00:33:36,930
+Now we connect searches with pages. How
+to start a career in digital marketing:
+
+410
+00:33:36,930 --> 00:33:41,780
+that's informational. It needs a guide.
+Best online digital marketing course:
+
+411
+00:33:41,780 --> 00:33:45,623
+that's a comparison. It needs
+a page with honest differences.
+
+412
+00:33:45,623 --> 00:33:50,662
+Digital marketing course, enrol: that's
+transactional. It needs the course page.
+
+413
+00:33:50,662 --> 00:33:55,261
+One clear topic for each page. This
+little table is called a keyword map,
+
+414
+00:33:55,261 --> 00:33:58,787
+and we'll build a complete
+one later in this module.
+
+415
+00:34:00,654 --> 00:34:03,504
+Let's check the website. The guide exists.
+
+416
+00:34:03,504 --> 00:34:08,708
+It answers Sara's question, and it
+has a link to the course. That's good.
+
+417
+00:34:10,291 --> 00:34:15,202
+Here's the course page for Priya,
+with a clear button. But for James,
+
+418
+00:34:15,202 --> 00:34:17,124
+there's no comparison page.
+
+419
+00:34:17,124 --> 00:34:22,214
+So we've found our first content
+opportunity, without any paid tool.
+
+420
+00:34:24,832 --> 00:34:29,494
+Next, the technical check. Can search
+engines reach the important pages?
+
+421
+00:34:29,494 --> 00:34:33,575
+We've already seen the answer.
+The course page is in our index.
+
+422
+00:34:33,575 --> 00:34:38,432
+The internal notes and the thank-you
+page aren't. And that's exactly right.
+
+423
+00:34:38,432 --> 00:34:42,382
+But remember the price list. It
+only appears with JavaScript.
+
+424
+00:34:42,382 --> 00:34:47,684
+So we recommend that the prices should
+also be in the normal code of the page.
+
+425
+00:34:49,551 --> 00:34:54,208
+Now we can plan the content. First
+priority: improve the course page,
+
+426
+00:34:54,208 --> 00:34:59,607
+because it's closest to an enquiry. Second:
+write the comparison page for James.
+
+427
+00:34:59,607 --> 00:35:04,533
+Third: extend the guide for Sara, and
+link all three pages to each other.
+
+428
+00:35:04,533 --> 00:35:07,502
+You see, we don't start with fifty articles.
+
+429
+00:35:07,502 --> 00:35:11,059
+We start with three pages,
+that have a clear job.
+
+430
+00:35:12,927 --> 00:35:17,747
+And how will you know, whether it
+works? Write down today's numbers first.
+
+431
+00:35:17,747 --> 00:35:21,655
+Then watch the impressions and
+the clicks in Search Console,
+
+432
+00:35:21,655 --> 00:35:25,563
+and the course enquiries in
+Analytics. Compare whole months,
+
+433
+00:35:25,563 --> 00:35:29,211
+and not single days. That's
+how professional SEO begins:
+
+434
+00:35:29,211 --> 00:35:32,913
+with the business, the
+audience, and the opportunity.
+
+435
+00:35:38,381 --> 00:35:44,601
+Now it's time for your first SEO assignment.
+Choose a real website, that you own,
+
+436
+00:35:44,601 --> 00:35:50,919
+or that you have permission to analyse.
+Your objective is a basic SEO overview.
+
+437
+00:35:52,786 --> 00:35:57,282
+Here's your checklist. One:
+identify the business objective.
+
+438
+00:35:57,282 --> 00:36:03,052
+Two: describe the target audience. Three:
+list the main products or services.
+
+439
+00:36:03,052 --> 00:36:06,575
+Four: explain what SEO
+means for this business.
+
+440
+00:36:06,575 --> 00:36:11,171
+Five: find three possible
+opportunities in organic search.
+
+441
+00:36:13,038 --> 00:36:16,802
+Six: classify each opportunity
+by its search intent.
+
+442
+00:36:16,802 --> 00:36:22,736
+Seven: choose the page that could target
+it. Eight: decide what the website needs:
+
+443
+00:36:22,736 --> 00:36:26,427
+on-page, technical, off-page
+or local improvements.
+
+444
+00:36:26,427 --> 00:36:32,683
+Nine: list five SEO tools that could help.
+And ten: write a short improvement plan.
+
+445
+00:36:34,551 --> 00:36:39,456
+Here's an example of one opportunity, so
+that you know how detailed it should be.
+
+446
+00:36:39,456 --> 00:36:43,393
+The search: digital marketing
+course for shop owners. The intent:
+
+447
+00:36:43,393 --> 00:36:46,905
+commercial investigation,
+because the person is comparing.
+
+448
+00:36:46,905 --> 00:36:50,539
+The page: a new section on the
+course page. The improvement:
+
+449
+00:36:50,539 --> 00:36:54,172
+on-page, a clear heading, and
+two examples from small shops.
+
+450
+00:36:54,172 --> 00:36:58,714
+And the measurement: impressions, clicks
+and enquiries, after three months.
+
+451
+00:36:58,714 --> 00:37:02,780
+Five short lines. But a client
+can understand every single one.
+
+452
+00:37:04,647 --> 00:37:10,318
+Submit a PDF report, with two or three
+pages. A short overview of the website,
+
+453
+00:37:10,318 --> 00:37:14,898
+the business objective, the target
+audience, the opportunities,
+
+454
+00:37:14,898 --> 00:37:19,187
+examples of search intent, and
+your recommended next steps.
+
+455
+00:37:19,187 --> 00:37:24,525
+Keep this report. It can become the
+first piece in your SEO portfolio.
+
+456
+00:37:26,393 --> 00:37:30,553
+Please avoid three common
+mistakes. Don't promise a position.
+
+457
+00:37:30,553 --> 00:37:35,326
+Don't write numbers that you can't
+prove. If something is an estimate,
+
+458
+00:37:35,326 --> 00:37:40,373
+call it an estimate. And don't analyse
+someone else's private data without
+
+459
+00:37:40,373 --> 00:37:44,464
+permission. A small, honest
+report is worth more than a big,
+
+460
+00:37:44,464 --> 00:37:46,828
+impressive one that isn't true.
+
+461
+00:37:52,296 --> 00:37:57,529
+Let's summarise. SEO improves the
+visibility of a website in organic search.
+
+462
+00:37:57,529 --> 00:38:02,831
+Search engines crawl, render and index
+pages, and then show the best matches.
+
+463
+00:38:02,831 --> 00:38:06,481
+There are on-page, technical,
+off-page and local SEO.
+
+464
+00:38:06,481 --> 00:38:11,094
+Search intent decides, which page
+you need. White hat methods last,
+
+465
+00:38:11,094 --> 00:38:16,439
+and deception is a risk. And tools
+help you, but they don't think for you.
+
+466
+00:38:18,307 --> 00:38:21,424
+You've taken an important
+step today. Companies,
+
+467
+00:38:21,424 --> 00:38:25,515
+agencies and freelancers all need
+people who understand search.
+
+468
+00:38:25,515 --> 00:38:29,542
+And with this foundation, you
+can already explain to a client,
+
+469
+00:38:29,542 --> 00:38:32,918
+how a search engine works,
+why a page isn't visible,
+
+470
+00:38:32,918 --> 00:38:36,425
+and what should happen next.
+In the following lessons,
+
+471
+00:38:36,425 --> 00:38:41,156
+we'll go deeper, step by step, into
+keywords, content and technology.
+
+472
+00:38:43,024 --> 00:38:47,632
+Remember: SEO isn't simply about
+ranking a website for a keyword.
+
+473
+00:38:47,632 --> 00:38:52,169
+It's about making useful content
+accessible to the right people,
+
+474
+00:38:52,169 --> 00:38:54,050
+through search engines.
+
+475
+00:38:55,917 --> 00:39:00,330
+Before you go, three quick questions.
+Answer them aloud, if you can.
+
+476
+00:39:00,330 --> 00:39:05,326
+What's the difference between crawled
+and indexed? Which intent has somebody,
+
+477
+00:39:05,326 --> 00:39:07,662
+who searches for the best SEO tools?
+
+478
+00:39:07,662 --> 00:39:10,906
+And can you guarantee a
+client the first position?
+
+479
+00:39:10,906 --> 00:39:14,735
+If you hesitated, go back to
+that chapter. The answers are:
+
+480
+00:39:14,735 --> 00:39:18,878
+visited and stored. Commercial
+investigation. And no, never.
+
+481
+00:39:20,745 --> 00:39:25,698
+In our next lesson, we'll look at search
+engines in greater detail: crawling,
+
+482
+00:39:25,698 --> 00:39:30,973
+indexing, the ranking systems, and how
+Google discovers and understands web pages.
+
+483
+00:39:30,973 --> 00:39:34,769
+Until then, take a website that
+you like, and ask yourself:
+
+484
+00:39:34,769 --> 00:39:37,406
+how would a search engine find this page?
+
+485
+00:39:37,406 --> 00:39:41,902
+Thank you for joining this lesson.
+I'll see you in the next class.
+
+486
+00:39:43,769 --> 00:39:49,555
+Lesson 3.1 completed. Next
+lesson: how search engines work.
