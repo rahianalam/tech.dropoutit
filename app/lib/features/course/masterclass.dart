@@ -218,6 +218,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to turn data into a clear recommendation, and respect privacy', 'ডেটা থেকে পরিষ্কার পরামর্শ তৈরি ও গোপনীয়তা রক্ষা'),
     ],
   ),
+  (
+    title: 'Lesson 2.10: Website Performance, Core Web Vitals and Technical Optimisation',
+    url: '$_repo/b987e27dd4495cc1b86cf5d5279b963eeb6742eb/content/dm-masterclass/lesson-2-10/dm-masterclass-lesson-2-10.mp4',
+    minutes: 35,
+    points: [
+      ('What LCP, INP and CLS measure, and their good values', 'LCP, INP ও CLS কী মাপে এবং ভালো মান কত'),
+      ('How to audit a page with PageSpeed Insights and Lighthouse', 'PageSpeed Insights ও Lighthouse দিয়ে পেজ অডিট করা'),
+      ('How to make images, scripts and WordPress pages faster', 'ছবি, স্ক্রিপ্ট ও WordPress পেজ দ্রুত করার উপায়'),
+      ('Mobile checks, technical SEO basics and clear recommendations', 'মোবাইল যাচাই, টেকনিক্যাল SEO ও পরিষ্কার সুপারিশ'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();

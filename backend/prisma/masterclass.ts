@@ -29,6 +29,7 @@ const LESSON_2_6 = '40cd87f41bafd23943394853bb7550f3877a7cc5';
 const LESSON_2_7 = '8a187516c094a0239331d345629ccf712a5fd7b6';
 const LESSON_2_8 = '42d7966cdeda1c8863b569556358102185542750';
 const LESSON_2_9 = 'a7156c79cd7939ce34cbfe0ab6ca123add7568e5';
+const LESSON_2_10 = 'b987e27dd4495cc1b86cf5d5279b963eeb6742eb';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -165,6 +166,13 @@ const modules = [
         durationSec: 2186,
         content:
           'What website analytics is, from data to metrics, insights and actions, the structure of GA4, event-based measurement, essential metrics, acquisition channels, reports, Google Search Console with property types, verification and sitemaps, clicks, impressions, CTR and average position, GA4 compared with Search Console, a business analysis, data quality and privacy. GA4 and Search Console are shown as labelled drawings; the live measurement is recorded in the real tool Matomo on a test computer, with fictional visits. Assignment: prepare a basic website analytics and search performance report.',
+      },
+      {
+        title: 'Lesson 2.10: Website Performance, Core Web Vitals and Technical Optimisation',
+        mediaKey: file(LESSON_2_10, 'lesson-2-10/dm-masterclass-lesson-2-10.mp4'),
+        durationSec: 2112,
+        content:
+          'Why website performance matters, how a page loads, the factors that affect it, Core Web Vitals (LCP, INP and CLS) with their thresholds, lab data and field data, Google PageSpeed Insights, Lighthouse, mobile responsiveness, optimisation of images, caching, CDN, CSS, JavaScript, hosting and fonts, WordPress performance and technical SEO fundamentals. Recorded with fictional practice websites in real Chrome and WordPress; the report screens of PageSpeed Insights are labelled drawings. Assignment: audit a website that you own or have permission to audit, and write five practical recommendations.',
       },
     ],
   },
