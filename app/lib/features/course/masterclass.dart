@@ -229,6 +229,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('Mobile checks, technical SEO basics and clear recommendations', 'মোবাইল যাচাই, টেকনিক্যাল SEO ও পরিষ্কার সুপারিশ'),
     ],
   ),
+  (
+    title: 'Lesson 3.1: Introduction to Search Engine Optimisation (SEO)',
+    url: '$_repo/c2c931db5848635d2cd64fa795c9e5744702bde6/content/dm-masterclass/lesson-3-1/dm-masterclass-lesson-3-1.mp4',
+    minutes: 40,
+    points: [
+      ('What SEO is, and why businesses need it', 'SEO কী, আর ব্যবসার কেন এটি দরকার'),
+      ('How search engines crawl, index and rank pages', 'সার্চ ইঞ্জিন কীভাবে পেজ ক্রল, ইনডেক্স ও র‍্যাঙ্ক করে'),
+      ('On-page, technical, off-page and local SEO', 'অন-পেজ, টেকনিক্যাল, অফ-পেজ ও লোকাল SEO'),
+      ('Search intent, honest methods and essential tools', 'সার্চ ইনটেন্ট, সৎ পদ্ধতি ও দরকারি টুল'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
@@ -260,7 +271,7 @@ class MasterclassCard extends ConsumerWidget {
                   Text(masterclassTitle, style: text.titleMedium),
                   const SizedBox(height: 4),
                   Text(
-                    t('Modules 01–02 · ${masterclassLessons.length} video lessons', 'মডিউল ০১–০২ · ${_bn(masterclassLessons.length)}টি ভিডিও লেসন'),
+                    t('Modules 01–03 · ${masterclassLessons.length} video lessons', 'মডিউল ০১–০৩ · ${_bn(masterclassLessons.length)}টি ভিডিও লেসন'),
                     style: text.bodySmall,
                   ),
                 ]),
@@ -340,9 +351,11 @@ class _MasterclassScreenState extends State<MasterclassScreen> {
     );
   }
 
-  String _module(MasterclassLesson l) => l.title.startsWith('Lesson 2.')
-      ? 'Module 02: Marketing Strategy and Business Fundamentals'
-      : 'Module 01: Introduction to Digital Marketing';
+  String _module(MasterclassLesson l) => switch (l.title.substring(7, 9)) {
+    '3.' => 'Module 03: SEO Fundamentals and Keyword Research',
+    '2.' => 'Module 02: Marketing Strategy and Business Fundamentals',
+    _ => 'Module 01: Introduction to Digital Marketing',
+  };
 
   String _length(MasterclassLesson l, {bool subtitles = false}) {
     final bangla = l.title.contains('(বাংলা)');
