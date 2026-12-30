@@ -1,0 +1,1 @@
+{"lighthouse": "13.9.1", "page": "demo-sites/performance /slow-shop", "mobile": "Chrome DevTools, recording r_lh2", "desktop": "command line", "m": {"s": 52, "fcp": "1.0 s", "lcp": "61.3 s", "tbt": "710 ms", "cls": "0", "si": "6.2 s"}, "d": {"s": 66, "fcp": "0.3 s", "lcp": "7.2 s", "tbt": "140 ms", "cls": "0", "si": "2.9 s"}}
