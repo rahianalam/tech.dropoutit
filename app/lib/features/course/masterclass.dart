@@ -207,6 +207,17 @@ const masterclassLessons = <MasterclassLesson>[
       ('How to create pages, a menu, basic SEO settings and a tested backup', 'পেজ, মেনু, বেসিক SEO সেটিংস ও পরীক্ষিত ব্যাকআপ তৈরি'),
     ],
   ),
+  (
+    title: 'Lesson 2.9: Website Analytics, GA4 and Google Search Console Fundamentals',
+    url: '$_repo/a7156c79cd7939ce34cbfe0ab6ca123add7568e5/content/dm-masterclass/lesson-2-9/dm-masterclass-lesson-2-9.mp4',
+    minutes: 36,
+    points: [
+      ('How GA4 works: account, property, data stream, tag and events', 'GA4 কীভাবে কাজ করে: অ্যাকাউন্ট, প্রপার্টি, ডেটা স্ট্রিম, ট্যাগ ও ইভেন্ট'),
+      ('How to read users, sessions, engagement, key events and channels', 'ইউজার, সেশন, এনগেজমেন্ট, কি ইভেন্ট ও চ্যানেল পড়ার নিয়ম'),
+      ('How Search Console shows clicks, impressions, CTR and position', 'Search Console-এ ক্লিক, ইমপ্রেশন, CTR ও পজিশন বোঝা'),
+      ('How to turn data into a clear recommendation, and respect privacy', 'ডেটা থেকে পরিষ্কার পরামর্শ তৈরি ও গোপনীয়তা রক্ষা'),
+    ],
+  ),
 ];
 
 String _bn(int n) => '$n'.split('').map((d) => '০১২৩৪৫৬৭৮৯'[int.parse(d)]).join();
