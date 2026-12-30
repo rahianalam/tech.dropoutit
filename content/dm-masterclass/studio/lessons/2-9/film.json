@@ -1,0 +1,37 @@
+{
+"id": "2.9",
+"names": [
+"Why Do We Measure?",
+"Understanding Website Analytics",
+"Introduction to Google Analytics 4",
+"Important GA4 Metrics and Concepts",
+"Practical Dashboard Demonstration",
+"Introduction to Google Search Console",
+"Understanding Search Console Metrics",
+"GA4 vs Google Search Console",
+"Practical Business Analysis",
+"Privacy, Data Quality and Best Practices",
+"Student Assignment",
+"Lesson Summary"
+],
+"notice": "The report layouts of Google Analytics 4 and Google Search Console are drawn training illustrations, not screenshots. The recordings are real: a practice website and Matomo 6.0.1 on a local test computer. The business and all figures are fictional.<br>Google Analytics and Google Search Console are trademarks of Google LLC; other names belong to their owners. No endorsement implied.",
+"photos": {
+"owner": "ef09fc73b1afc5f9",
+"team": "3f81dc46066404ab",
+"talk": "4c61bb8eab1b58f0",
+"students": "0bee6b7507845d34",
+"workshop": "37eecbdbbebfef53",
+"s_shop": "1f4495cae0b8ba72",
+"meet": "3d274a29972b35a3",
+"plan": "e9114065de005073",
+"phone": "043f3655deab6e7c",
+"keyboard": "f832819c27315a8c",
+"tools": "b5c672875098d4cc",
+"screens": "ad7048596f0e7a5f",
+"elec": "3feb43a5976cfcb6"
+},
+"warm": [],
+"uncropped": [],
+"focus": {},
+"box": {}
+}

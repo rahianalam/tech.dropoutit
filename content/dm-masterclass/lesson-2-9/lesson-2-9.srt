@@ -1,0 +1,2175 @@
+1
+00:00:01,600 --> 00:00:04,740
+Imagine that you've built
+a professional website,
+
+2
+00:00:04,740 --> 00:00:09,482
+and started your digital marketing
+campaigns. Visitors arrive from Google,
+
+3
+00:00:09,482 --> 00:00:13,775
+from Facebook, from your emails,
+and from your paid advertisements.
+
+4
+00:00:13,775 --> 00:00:18,062
+But how do you know whether your
+marketing is actually working?
+
+5
+00:00:19,930 --> 00:00:24,314
+Can you answer these questions?
+How many people visit your website?
+
+6
+00:00:24,314 --> 00:00:29,026
+Where do your visitors come from?
+Which pages attract the most visitors?
+
+7
+00:00:29,026 --> 00:00:32,363
+What do visitors do, after
+landing on your website?
+
+8
+00:00:32,363 --> 00:00:36,082
+And are your campaigns
+generating meaningful results?
+
+9
+00:00:37,949 --> 00:00:41,919
+Without proper measurement, digital
+marketing becomes guesswork.
+
+10
+00:00:41,919 --> 00:00:46,510
+You change the colour of a button, and
+you hope. You pay for more adverts,
+
+11
+00:00:46,510 --> 00:00:48,433
+and you hope. With measurement,
+
+12
+00:00:48,433 --> 00:00:52,032
+you can see what happened,
+and decide what to do next.
+
+13
+00:00:55,050 --> 00:00:59,637
+Welcome back to the Professional
+Digital Marketing Masterclass.
+
+14
+00:01:05,855 --> 00:01:09,996
+This is Module 2, Lesson
+2.9. Website analytics:
+
+15
+00:01:09,996 --> 00:01:14,214
+Google Analytics 4, and Google Search Console.
+
+16
+00:01:18,682 --> 00:01:23,844
+We'll learn how website analytics works.
+We'll understand Google Analytics 4,
+
+17
+00:01:23,844 --> 00:01:27,397
+or GA4 for short. We'll see
+how Google Search Console
+
+18
+00:01:27,397 --> 00:01:30,079
+shows your performance in Google Search.
+
+19
+00:01:30,079 --> 00:01:35,357
+And then we'll bring both tools together,
+in a practical business analysis.
+
+20
+00:01:37,224 --> 00:01:42,545
+One honest note, before we begin. Google's
+reports belong to private accounts.
+
+21
+00:01:42,545 --> 00:01:47,114
+So the layouts of GA4 and Search
+Console are drawn for this lesson,
+
+22
+00:01:47,114 --> 00:01:52,366
+and marked as training illustrations.
+The recordings of our practice website,
+
+23
+00:01:52,366 --> 00:01:55,163
+and of a second analytics tool, are real.
+
+24
+00:01:55,163 --> 00:01:58,414
+And every number is fictional training data.
+
+25
+00:02:03,881 --> 00:02:08,715
+What is website analytics? It's the
+process of collecting, measuring,
+
+26
+00:02:08,715 --> 00:02:11,517
+analysing and interpreting website data.
+
+27
+00:02:11,517 --> 00:02:15,510
+It helps you to understand
+what's happening on a website,
+
+28
+00:02:15,510 --> 00:02:18,563
+and to find opportunities to improve it.
+
+29
+00:02:20,430 --> 00:02:25,543
+The process always follows the same
+path. Visitors come to your website.
+
+30
+00:02:25,543 --> 00:02:29,449
+A small piece of code collects
+data about these visits.
+
+31
+00:02:29,449 --> 00:02:34,136
+The data becomes reports. You read
+the reports, and find insights.
+
+32
+00:02:34,136 --> 00:02:38,079
+And the insights lead to
+better marketing decisions.
+
+33
+00:02:39,946 --> 00:02:44,995
+Let's take an example: an online
+electronics store. The owner wants to know,
+
+34
+00:02:44,995 --> 00:02:50,243
+how many users visited the website. Which
+products received the most attention?
+
+35
+00:02:50,243 --> 00:02:53,232
+Which traffic sources generated the visitors?
+
+36
+00:02:53,232 --> 00:02:58,995
+How many visitors added products to their
+carts? And how many completed a purchase?
+
+37
+00:03:00,863 --> 00:03:04,422
+Analytics helps to investigate
+these questions. Let's say,
+
+38
+00:03:04,422 --> 00:03:09,454
+one thousand people looked at a product.
+One hundred of them added it to the cart.
+
+39
+00:03:09,454 --> 00:03:13,995
+Twenty of them started the checkout.
+And only four completed the purchase.
+
+40
+00:03:13,995 --> 00:03:17,247
+These are sample figures.
+Where would you look first?
+
+41
+00:03:17,247 --> 00:03:19,886
+Probably between the cart and the checkout,
+
+42
+00:03:19,886 --> 00:03:23,204
+because most of the
+interested people leave there.
+
+43
+00:03:25,072 --> 00:03:30,695
+Four words are important now. Data is the
+raw information that you've collected.
+
+44
+00:03:30,695 --> 00:03:33,576
+A metric is a value that you can measure.
+
+45
+00:03:33,576 --> 00:03:36,810
+An insight is your interpretation of the data.
+
+46
+00:03:36,810 --> 00:03:41,066
+And an action is a decision,
+that's based on the insight.
+
+47
+00:03:42,933 --> 00:03:48,494
+Here's the difference in one example.
+The data: a list of all visits last week.
+
+48
+00:03:48,494 --> 00:03:53,842
+The metric: eight out of ten phone
+visitors leave the checkout. The insight:
+
+49
+00:03:53,842 --> 00:04:00,004
+the form may be too difficult on a small
+screen. The action: we test a shorter form.
+
+50
+00:04:01,872 --> 00:04:04,687
+So remember: data alone isn't an insight.
+
+51
+00:04:04,687 --> 00:04:08,050
+A screenshot of a chart
+doesn't help your client.
+
+52
+00:04:08,050 --> 00:04:13,724
+It becomes useful, when you explain what
+it means, and what should happen next.
+
+53
+00:04:15,591 --> 00:04:19,472
+So good analytics begins with a
+question, and not with a tool.
+
+54
+00:04:19,472 --> 00:04:23,227
+Write a small measurement plan,
+before you install anything.
+
+55
+00:04:23,227 --> 00:04:27,107
+First, the business objective:
+more enquiries for our courses.
+
+56
+00:04:27,107 --> 00:04:31,113
+Then the action on the website:
+somebody sends the contact form.
+
+57
+00:04:31,113 --> 00:04:34,430
+Then the event that records
+this action. And finally,
+
+58
+00:04:34,430 --> 00:04:37,058
+the report that you'll look at every week.
+
+59
+00:04:37,058 --> 00:04:40,187
+Four short lines are enough for the beginning.
+
+60
+00:04:45,655 --> 00:04:49,319
+Let's meet our first tool.
+Google Analytics 4, or GA4,
+
+61
+00:04:49,319 --> 00:04:52,916
+is Google's analytics platform
+for websites and apps.
+
+62
+00:04:52,916 --> 00:04:57,531
+It helps you to understand where
+your users come from, what they do,
+
+63
+00:04:57,531 --> 00:05:01,128
+and whether they complete
+important business actions.
+
+64
+00:05:01,128 --> 00:05:04,025
+The standard version is free of charge.
+
+65
+00:05:05,892 --> 00:05:11,953
+GA4 uses an event-based data model. That
+means, every interaction is recorded as an
+
+66
+00:05:11,953 --> 00:05:16,992
+event. Somebody views a page: that's
+an event. Somebody scrolls down,
+
+67
+00:05:16,992 --> 00:05:20,570
+clicks on a link, downloads
+a file, sends a form,
+
+68
+00:05:20,570 --> 00:05:24,106
+or makes a purchase. All of these are events.
+
+69
+00:05:25,973 --> 00:05:29,804
+Every event can carry details.
+They're called parameters.
+
+70
+00:05:29,804 --> 00:05:33,635
+Let's look at the event file
+download. Which file was it?
+
+71
+00:05:33,635 --> 00:05:35,517
+On which page did it happen?
+
+72
+00:05:35,517 --> 00:05:39,665
+These details turn a simple
+count into useful information.
+
+73
+00:05:41,533 --> 00:05:47,005
+Some events are collected automatically,
+and others come with enhanced measurement,
+
+74
+00:05:47,005 --> 00:05:51,488
+a setting of your data stream. Page
+views, scrolls, outbound clicks,
+
+75
+00:05:51,488 --> 00:05:54,389
+site search and file downloads, for example.
+
+76
+00:05:54,389 --> 00:05:58,609
+Other events are special for your
+business. A completed enquiry,
+
+77
+00:05:58,609 --> 00:06:03,408
+or a purchase, usually has to be
+set up by you, or by your developer.
+
+78
+00:06:05,275 --> 00:06:09,137
+Now the structure. At the top,
+there's the Analytics account.
+
+79
+00:06:09,137 --> 00:06:14,012
+It usually stands for one company. Inside
+the account, you create a property.
+
+80
+00:06:14,012 --> 00:06:19,013
+It collects and organises the data for
+one website or app. Inside the property,
+
+81
+00:06:19,013 --> 00:06:23,001
+there's a data stream. For a
+website, that's a web data stream.
+
+82
+00:06:23,001 --> 00:06:28,316
+The Google tag on your pages sends the
+events. And the reports show the results.
+
+83
+00:06:30,183 --> 00:06:35,430
+The web data stream has a Measurement
+ID. It starts with a G, and a hyphen.
+
+84
+00:06:35,430 --> 00:06:40,536
+The Google tag uses this ID, so that
+the data arrives in the right place.
+
+85
+00:06:40,536 --> 00:06:45,083
+You can see it in the code of
+every page. So it isn't a password.
+
+86
+00:06:45,083 --> 00:06:49,600
+But still, don't publish your
+client's ID in a public report.
+
+87
+00:06:51,468 --> 00:06:53,421
+Let's look at a real page.
+
+88
+00:06:53,421 --> 00:06:58,930
+This is our practice website from
+Lesson 2.7: the Online Learning Hub.
+
+89
+00:06:59,713 --> 00:07:04,051
+I open the source code of the
+page. And here's the Google tag.
+
+90
+00:07:04,051 --> 00:07:08,459
+You can see the Measurement ID.
+This one is only a placeholder.
+
+91
+00:07:08,459 --> 00:07:10,419
+And this line tells the tag,
+
+92
+00:07:10,419 --> 00:07:15,147
+that no analytics cookies are
+allowed, until the visitor agrees.
+
+93
+00:07:17,764 --> 00:07:21,330
+Now let's watch an event.
+I open the developer tools,
+
+94
+00:07:21,330 --> 00:07:26,983
+and ask the page for its data layer. That's
+the list of messages for the Google tag.
+
+95
+00:07:26,983 --> 00:07:29,857
+At the moment, there are three entries.
+
+96
+00:07:31,239 --> 00:07:35,003
+Now I click on this button,
+to download a checklist.
+
+97
+00:07:38,186 --> 00:07:42,364
+I ask again. And there's a new
+entry: event, file download,
+
+98
+00:07:42,364 --> 00:07:46,793
+with the name of the file.
+That's how a click becomes data.
+
+99
+00:07:50,910 --> 00:07:55,432
+How does the tag come to a website?
+You can add the code directly.
+
+100
+00:07:55,432 --> 00:07:59,268
+You can use Google Tag Manager.
+Or you can use a plugin,
+
+101
+00:07:59,268 --> 00:08:03,310
+or a setting of your website
+platform. Choose one way only.
+
+102
+00:08:03,310 --> 00:08:08,699
+If the tag is installed twice, many
+visits and events may be counted twice.
+
+103
+00:08:10,566 --> 00:08:14,247
+What happens after the installation?
+Visit your own website,
+
+104
+00:08:14,247 --> 00:08:19,092
+and look at the Realtime report. Your
+visit should appear after a short moment.
+
+105
+00:08:19,092 --> 00:08:21,914
+The other reports need more time. Google says,
+
+106
+00:08:21,914 --> 00:08:26,699
+that the processing can take twenty-four
+to forty-eight hours. So don't worry,
+
+107
+00:08:26,699 --> 00:08:30,441
+if yesterday's numbers still
+change. And GA4 can't look back.
+
+108
+00:08:30,441 --> 00:08:34,305
+It only knows the visits, that
+happened after the installation.
+
+109
+00:08:34,305 --> 00:08:37,070
+So install it before your first campaign.
+
+110
+00:08:42,538 --> 00:08:47,982
+Before we explore the reports, we need
+to understand some important concepts.
+
+111
+00:08:47,982 --> 00:08:52,757
+Seven words, that you'll meet in
+every job in digital marketing.
+
+112
+00:08:54,624 --> 00:08:59,824
+Number one: users. This metric estimates,
+how many people interacted with your
+
+113
+00:08:59,824 --> 00:09:04,157
+website in the selected period.
+There are different user metrics.
+
+114
+00:09:04,157 --> 00:09:09,756
+Active users have engaged with your website.
+New users are there for the first time.
+
+115
+00:09:09,756 --> 00:09:15,139
+Be careful: one person with a phone and
+a laptop can be counted as two users.
+
+116
+00:09:17,007 --> 00:09:22,389
+Number two: sessions. A session is a
+period of interaction with your website.
+
+117
+00:09:22,389 --> 00:09:28,192
+Anna visits your website in the morning,
+and again in the evening. That's one user,
+
+118
+00:09:28,192 --> 00:09:34,244
+but two sessions. By default, a session
+ends after thirty minutes without activity.
+
+119
+00:09:36,111 --> 00:09:40,472
+Number three: views. Views count
+how often your pages were seen.
+
+120
+00:09:40,472 --> 00:09:44,561
+If Anna opens the same page
+three times, that's three views.
+
+121
+00:09:44,561 --> 00:09:47,491
+So views are normally higher than sessions,
+
+122
+00:09:47,491 --> 00:09:50,671
+and sessions are usually higher than users.
+
+123
+00:09:52,539 --> 00:09:57,276
+Number four: events. You already
+know them. They record what happens:
+
+124
+00:09:57,276 --> 00:10:02,974
+a page view, a click, a download or a
+purchase. Every visit creates several events.
+
+125
+00:10:02,974 --> 00:10:07,481
+So a high number of events doesn't
+automatically mean success.
+
+126
+00:10:09,349 --> 00:10:14,427
+Number five: key events. These are the
+few events that really matter to your
+
+127
+00:10:14,427 --> 00:10:18,638
+business. For a training company,
+that may be a course enquiry.
+
+128
+00:10:18,638 --> 00:10:23,917
+For an online shop, it's a purchase. In
+GA4, you decide which events are marked
+
+129
+00:10:23,917 --> 00:10:29,714
+as key events. Choose only a few. If
+everything is important, nothing is important.
+
+130
+00:10:31,581 --> 00:10:36,046
+Number six: engagement. Did the
+visitors really use your website?
+
+131
+00:10:36,046 --> 00:10:40,648
+GA4 calls a session engaged, when
+it lasts longer than ten seconds,
+
+132
+00:10:40,648 --> 00:10:44,151
+or has a key event, or has
+at least two page views.
+
+133
+00:10:44,151 --> 00:10:47,654
+The engagement rate is the
+share of these sessions.
+
+134
+00:10:47,654 --> 00:10:50,857
+And the bounce rate is simply the opposite.
+
+135
+00:10:52,725 --> 00:10:57,010
+Number seven: traffic sources.
+Where did your visitors come from?
+
+136
+00:10:57,010 --> 00:11:01,625
+Organic Search means: unpaid results
+in a search engine. Direct means:
+
+137
+00:11:01,625 --> 00:11:06,042
+no source was recognised. Somebody
+typed your address, for example.
+
+138
+00:11:06,042 --> 00:11:08,547
+Referral is a link on another website.
+
+139
+00:11:08,547 --> 00:11:12,041
+Organic Social is an unpaid
+link in a social network.
+
+140
+00:11:12,041 --> 00:11:17,367
+Paid Search is an advert in a search
+engine. And Email is a link in an email.
+
+141
+00:11:19,235 --> 00:11:24,284
+You'll see three words for this. The
+source is the place, such as Google,
+
+142
+00:11:24,284 --> 00:11:29,196
+or your newsletter. The medium is
+the type of traffic, such as organic,
+
+143
+00:11:29,196 --> 00:11:33,484
+or email. And the channel group
+puts similar sources together,
+
+144
+00:11:33,484 --> 00:11:38,188
+such as Organic Search. In 2026,
+Google has added a new channel: AI.
+
+145
+00:11:38,188 --> 00:11:42,657
+Assistant. It shows visits from
+tools like ChatGPT or Gemini.
+
+146
+00:11:44,525 --> 00:11:49,480
+But how does GA4 recognise your newsletter?
+You help it, with a tagged link.
+
+147
+00:11:49,480 --> 00:11:53,457
+You add the source, the medium,
+and the name of the campaign.
+
+148
+00:11:53,457 --> 00:11:58,346
+Always write them in the same way. For
+the tool, email with a small letter,
+
+149
+00:11:58,346 --> 00:12:02,573
+and email with a capital letter,
+can be two different things.
+
+150
+00:12:04,441 --> 00:12:07,586
+And now the most important
+point of this scene.
+
+151
+00:12:07,586 --> 00:12:10,999
+Don't confuse traffic volume
+with business success.
+
+152
+00:12:10,999 --> 00:12:14,746
+Website A has ten thousand
+visitors, and five enquiries.
+
+153
+00:12:14,746 --> 00:12:18,561
+Website B has one thousand
+visitors, and forty enquiries.
+
+154
+00:12:18,561 --> 00:12:24,298
+Which one would you prefer? Always connect
+your traffic with a business objective.
+
+155
+00:12:26,166 --> 00:12:30,922
+Let's practise with a small example.
+Maria opens a course page on Monday.
+
+156
+00:12:30,922 --> 00:12:34,245
+She reads it for one minute,
+and leaves. On Friday,
+
+157
+00:12:34,245 --> 00:12:38,610
+she comes back on the same laptop.
+She opens the course page again,
+
+158
+00:12:38,610 --> 00:12:42,519
+then the contact page, and sends
+an enquiry. How many users,
+
+159
+00:12:42,519 --> 00:12:46,363
+sessions, views and key events
+do you count? Take a moment.
+
+160
+00:12:46,363 --> 00:12:50,196
+One user. Two sessions. Three
+views. And one key event.
+
+161
+00:12:55,664 --> 00:12:58,042
+Now let's explore the reports of GA4.
+
+162
+00:12:58,042 --> 00:13:01,834
+What you see next is a training
+illustration of the layout,
+
+163
+00:13:01,834 --> 00:13:05,111
+with fictional numbers for
+our Online Learning Hub.
+
+164
+00:13:05,111 --> 00:13:10,253
+The real interface looks more detailed,
+and Google changes it from time to time.
+
+165
+00:13:10,253 --> 00:13:13,081
+If you'd like to click through the real one,
+
+166
+00:13:13,081 --> 00:13:17,380
+use Google's free demo account.
+You only need a Google account.
+
+167
+00:13:19,248 --> 00:13:24,368
+On the left, you'll find the reports. At
+the top, there's the reports snapshot.
+
+168
+00:13:24,368 --> 00:13:27,738
+It's a summary of your
+website. Next comes Realtime.
+
+169
+00:13:27,738 --> 00:13:32,793
+Below, the reports are arranged in groups.
+Acquisition: how do people find us?
+
+170
+00:13:32,793 --> 00:13:35,839
+And Engagement: what do
+they do on our website?
+
+171
+00:13:35,839 --> 00:13:40,690
+Your menu may look different, because
+every property can be customised.
+
+172
+00:13:42,557 --> 00:13:45,928
+This is the reports snapshot.
+In twenty-eight days,
+
+173
+00:13:45,928 --> 00:13:49,563
+we had one thousand two
+hundred and forty active users.
+
+174
+00:13:49,563 --> 00:13:52,405
+The line shows the development, day by day.
+
+175
+00:13:52,405 --> 00:13:57,957
+And here are the most important channels.
+Use this page like the dashboard of a car.
+
+176
+00:13:57,957 --> 00:14:01,908
+You see quickly, whether
+something needs your attention.
+
+177
+00:14:03,776 --> 00:14:08,669
+Before you read any number, check the
+date range. It's in the top right corner.
+
+178
+00:14:08,669 --> 00:14:11,395
+Here, we look at the last twenty-eight days.
+
+179
+00:14:11,395 --> 00:14:14,740
+And we compare them with the
+twenty-eight days before.
+
+180
+00:14:14,740 --> 00:14:19,264
+Without a comparison, you don't know
+whether a number is good or bad.
+
+181
+00:14:21,131 --> 00:14:25,893
+The Realtime report shows what's
+happening now: the last thirty minutes.
+
+182
+00:14:25,893 --> 00:14:30,522
+You see the active users, minute by
+minute, the pages, and the events.
+
+183
+00:14:30,522 --> 00:14:33,960
+It's perfect for a quick
+test. Does my new tag work?
+
+184
+00:14:33,960 --> 00:14:38,509
+Does my form send an event? But
+don't use it to judge a campaign.
+
+185
+00:14:40,376 --> 00:14:43,840
+Now, Acquisition. This is the
+traffic acquisition report.
+
+186
+00:14:43,840 --> 00:14:46,999
+It shows the sessions, and
+where each one came from.
+
+187
+00:14:46,999 --> 00:14:51,739
+Organic Search is the biggest channel,
+with seven hundred and twenty sessions.
+
+188
+00:14:51,739 --> 00:14:56,600
+But look at the engagement rate. Only
+forty-four per cent of these sessions were
+
+189
+00:14:56,600 --> 00:15:01,097
+engaged. The email channel is small,
+with one hundred and thirty sessions.
+
+190
+00:15:01,097 --> 00:15:03,345
+But eighty-two per cent were engaged.
+
+191
+00:15:03,345 --> 00:15:06,572
+So the biggest channel
+isn't always the best one.
+
+192
+00:15:08,440 --> 00:15:12,573
+There's a second report, with a
+similar name: user acquisition.
+
+193
+00:15:12,573 --> 00:15:17,428
+It answers another question. How did
+new users find us for the first time?
+
+194
+00:15:17,428 --> 00:15:21,233
+An example: Tom discovers us
+through Google. A week later,
+
+195
+00:15:21,233 --> 00:15:24,841
+he comes back from our
+newsletter. In user acquisition,
+
+196
+00:15:24,841 --> 00:15:26,809
+Tom belongs to Organic Search.
+
+197
+00:15:26,809 --> 00:15:30,996
+In traffic acquisition, his
+second session belongs to Email.
+
+198
+00:15:32,863 --> 00:15:38,184
+Next, Engagement. The landing page report
+shows, on which page a session begins.
+
+199
+00:15:38,184 --> 00:15:41,044
+The SEO checklist brings the most sessions.
+
+200
+00:15:41,044 --> 00:15:44,569
+But people stay for only
+eighteen seconds on average.
+
+201
+00:15:44,569 --> 00:15:48,626
+The course page has fewer
+sessions. But visitors stay longer,
+
+202
+00:15:48,626 --> 00:15:51,619
+and send more enquiries. So what could we do?
+
+203
+00:15:51,619 --> 00:15:55,660
+Perhaps the checklist needs
+a clearer link to the course.
+
+204
+00:15:57,527 --> 00:16:01,040
+And finally, the events
+report. It lists every event,
+
+205
+00:16:01,040 --> 00:16:05,149
+and how often it was recorded.
+Page view is always at the top.
+
+206
+00:16:05,149 --> 00:16:09,986
+But we're looking for this one: generate
+lead. That's our course enquiry.
+
+207
+00:16:09,986 --> 00:16:14,610
+It's marked as a key event, so we
+can compare it in other reports.
+
+208
+00:16:16,478 --> 00:16:21,540
+How would a marketer use these reports?
+Organic traffic has increased. Why?
+
+209
+00:16:21,540 --> 00:16:25,522
+Look at the landing pages, and
+at the date when it started.
+
+210
+00:16:25,522 --> 00:16:29,842
+A landing page has low engagement.
+Compare phones and computers.
+
+211
+00:16:29,842 --> 00:16:34,161
+Which channel brings engaged
+sessions? Open traffic acquisition.
+
+212
+00:16:34,161 --> 00:16:38,664
+And which events show important
+actions? Check your key events.
+
+213
+00:16:40,531 --> 00:16:44,497
+Now let's do this live. For
+the recordings, I use Matomo.
+
+214
+00:16:44,497 --> 00:16:50,064
+It's a free, open-source analytics tool,
+that I've installed on a test computer.
+
+215
+00:16:50,064 --> 00:16:55,491
+It isn't GA4, and some names are different.
+But it answers the same questions.
+
+216
+00:16:55,491 --> 00:16:59,637
+The visits of the last weeks
+are invented, for practice.
+
+217
+00:17:01,505 --> 00:17:03,295
+First, I become a visitor.
+
+218
+00:17:03,295 --> 00:17:07,607
+I open the Online Learning Hub,
+and accept the measurement.
+
+219
+00:17:09,490 --> 00:17:14,809
+I go to the courses, open the course
+page, and go to the contact form.
+
+220
+00:17:16,392 --> 00:17:21,368
+I write a short question, and send
+it. That was my important action.
+
+221
+00:17:23,985 --> 00:17:29,342
+Now I switch sides, and open the analytics
+tool. This is the real-time report.
+
+222
+00:17:29,342 --> 00:17:34,288
+And here's my visit, from a moment
+ago. You see the pages that I opened,
+
+223
+00:17:34,288 --> 00:17:37,791
+one after the other. And
+this symbol is my enquiry.
+
+224
+00:17:37,791 --> 00:17:42,918
+The tool has recognised it as a goal.
+So I know: the measurement works.
+
+225
+00:17:46,785 --> 00:17:52,168
+Next, I open Acquisition, and all channels.
+Search engines bring the most visits.
+
+226
+00:17:52,168 --> 00:17:56,554
+But look at the campaigns: that's
+our newsletter, and our adverts.
+
+227
+00:17:56,554 --> 00:18:00,209
+These visitors do more on
+the website, and stay longer.
+
+228
+00:18:00,209 --> 00:18:03,183
+It's the same pattern that we saw before.
+
+229
+00:18:06,651 --> 00:18:10,174
+I'd like to compare two
+periods. I open the calendar,
+
+230
+00:18:10,174 --> 00:18:13,749
+choose the last thirty
+days, and tick, compare to.
+
+231
+00:18:17,331 --> 00:18:19,764
+Now I see both periods in one chart.
+
+232
+00:18:19,764 --> 00:18:24,677
+There are more visits than before.
+And now I can look for the reason.
+
+233
+00:18:27,294 --> 00:18:33,011
+For the reason, I open the entry pages.
+That's another name for landing pages.
+
+234
+00:18:33,011 --> 00:18:37,555
+The blog brings the most visits.
+And inside, it's one article:
+
+235
+00:18:37,555 --> 00:18:41,763
+our SEO checklist. So this
+article is worth improving.
+
+236
+00:18:45,631 --> 00:18:50,043
+One important warning. No analytics
+tool captures every visitor.
+
+237
+00:18:50,043 --> 00:18:54,247
+Some people don't give their
+consent. Some use an ad blocker,
+
+238
+00:18:54,247 --> 00:18:59,348
+or a browser that limits tracking.
+Sometimes the tag is missing on a page.
+
+239
+00:18:59,348 --> 00:19:02,588
+And large reports can
+have limits of their own.
+
+240
+00:19:02,588 --> 00:19:07,250
+So treat your numbers as a good
+estimate, and look at the trend.
+
+241
+00:19:09,117 --> 00:19:12,669
+Make it a routine. Fifteen
+minutes every week are enough.
+
+242
+00:19:12,669 --> 00:19:16,096
+First, look at the snapshot.
+Is there anything unusual?
+
+243
+00:19:16,096 --> 00:19:19,212
+Second, compare the channels
+with the week before.
+
+244
+00:19:19,212 --> 00:19:24,197
+Third, check your most important landing
+pages. Fourth, look at your key events.
+
+245
+00:19:24,197 --> 00:19:27,500
+And write down one thing,
+that you'd like to improve.
+
+246
+00:19:27,500 --> 00:19:32,361
+Small steps, every week, are better
+than one big report that nobody reads.
+
+247
+00:19:37,828 --> 00:19:42,476
+Analytics starts, when a visitor
+arrives. But what happened before that,
+
+248
+00:19:42,476 --> 00:19:47,447
+in Google Search? For this, there's
+another free tool: Google Search Console,
+
+249
+00:19:47,447 --> 00:19:51,966
+or GSC for short. It shows how your
+website performs in Google Search.
+
+250
+00:19:51,966 --> 00:19:55,839
+Which searches show your pages?
+Are your pages in the index?
+
+251
+00:19:55,839 --> 00:19:58,219
+And are there technical problems?
+
+252
+00:20:00,087 --> 00:20:03,422
+Let's repeat, how a page
+comes into Google Search.
+
+253
+00:20:03,422 --> 00:20:08,292
+First, Google discovers the address.
+Then it crawls the page. That means,
+
+254
+00:20:08,292 --> 00:20:12,628
+it visits and reads it. Then the
+page can be stored in the index.
+
+255
+00:20:12,628 --> 00:20:16,297
+And only a page in the index
+can appear in the results.
+
+256
+00:20:16,297 --> 00:20:19,616
+Search Console helps you to check these steps.
+
+257
+00:20:21,483 --> 00:20:25,141
+To begin, you add a property.
+There are two types.
+
+258
+00:20:25,141 --> 00:20:30,042
+A Domain property covers the whole
+domain, with all its subdomains,
+
+259
+00:20:30,042 --> 00:20:35,308
+and with HTTP and HTTPS A URL-prefix
+property covers only the addresses,
+
+260
+00:20:35,308 --> 00:20:39,478
+that begin with exactly this
+prefix. For most businesses,
+
+261
+00:20:39,478 --> 00:20:43,532
+the Domain property gives
+the more complete picture.
+
+262
+00:20:45,399 --> 00:20:49,105
+Next, you must prove, that
+the website belongs to you.
+
+263
+00:20:49,105 --> 00:20:53,360
+That's called verification. Why?
+Because this data is private.
+
+264
+00:20:53,360 --> 00:20:58,301
+A Domain property needs DNS verification.
+Google gives you a short text.
+
+265
+00:20:58,301 --> 00:21:03,517
+You add it as a TXT record, where your
+domain is managed. And Google checks,
+
+266
+00:21:03,517 --> 00:21:08,914
+whether it's there. Leave the record
+in place, also after the verification.
+
+267
+00:21:10,781 --> 00:21:15,054
+A URL-prefix property has more
+methods. You can upload a file,
+
+268
+00:21:15,054 --> 00:21:19,328
+use your Google Analytics tag,
+or add a line to your homepage.
+
+269
+00:21:19,328 --> 00:21:23,532
+Let's look at this line, in the
+code of our practice website.
+
+270
+00:21:23,532 --> 00:21:27,460
+Here it is: Google site
+verification, with a sample code.
+
+271
+00:21:27,460 --> 00:21:32,811
+It must stay in the code. If somebody
+removes it, you can lose the access.
+
+272
+00:21:36,278 --> 00:21:40,486
+Let's look at the menu. Again,
+it's a training illustration.
+
+273
+00:21:40,486 --> 00:21:46,446
+Performance shows your clicks and impressions.
+URL Inspection checks one single page.
+
+274
+00:21:46,446 --> 00:21:51,565
+Page indexing shows, which pages are
+in the index, and why others aren't.
+
+275
+00:21:51,565 --> 00:21:54,370
+Under Sitemaps, you submit your sitemap.
+
+276
+00:21:54,370 --> 00:21:59,880
+Core Web Vitals and HTTPS show technical
+quality, when there's enough data.
+
+277
+00:22:01,747 --> 00:22:06,107
+URL. Inspection is very practical.
+You've published a new page?
+
+278
+00:22:06,107 --> 00:22:11,228
+Enter its address at the top. Then you
+see, whether the page is on Google.
+
+279
+00:22:11,228 --> 00:22:15,518
+If it isn't, you can test the
+live page, and request indexing.
+
+280
+00:22:15,518 --> 00:22:20,682
+That's only a request. There's no
+guarantee, and it may take some time.
+
+281
+00:22:22,549 --> 00:22:26,833
+In the Page indexing report, you'll
+meet some messages again and again.
+
+282
+00:22:26,833 --> 00:22:30,936
+Excluded by noindex: somebody has
+told Google to leave the page out.
+
+283
+00:22:30,936 --> 00:22:35,642
+Do you remember the box, that we changed
+before the launch in our last lesson?
+
+284
+00:22:35,642 --> 00:22:40,469
+Not found, 404: the page doesn't exist
+any more. Crawled, currently not indexed:
+
+285
+00:22:40,469 --> 00:22:45,357
+Google knows the page, but hasn't added
+it. Not every excluded page is a problem.
+
+286
+00:22:45,357 --> 00:22:49,408
+A thank-you page, for example,
+doesn't have to be in the index.
+
+287
+00:22:51,275 --> 00:22:57,106
+And what's a sitemap? Here's a real one. I
+open the sitemap of our practice website.
+
+288
+00:22:57,106 --> 00:22:59,813
+It's a simple list, for search engines.
+
+289
+00:22:59,813 --> 00:23:05,338
+Every entry contains the address of a
+page, and the date of the last change.
+
+290
+00:23:07,220 --> 00:23:12,652
+The address of the sitemap is also in
+the file robots.txt In Search Console,
+
+291
+00:23:12,652 --> 00:23:14,654
+you enter this address once,
+
+292
+00:23:14,654 --> 00:23:18,906
+and then you can see whether
+Google was able to read it.
+
+293
+00:23:24,723 --> 00:23:29,675
+Now we come to the heart of Search
+Console: the performance report.
+
+294
+00:23:29,675 --> 00:23:35,690
+It has four essential metrics. Clicks.
+Impressions. CTR. And average position.
+
+295
+00:23:37,557 --> 00:23:40,569
+Here's the report as a training illustration,
+
+296
+00:23:40,569 --> 00:23:45,789
+for twenty-eight days of our Online
+Learning Hub. Total clicks: eight hundred.
+
+297
+00:23:45,789 --> 00:23:50,808
+That's how often somebody clicked on
+our website, in the results of Google.
+
+298
+00:23:50,808 --> 00:23:55,694
+Total impressions: twenty thousand.
+That's how often our website appeared
+
+299
+00:23:55,694 --> 00:24:00,963
+in the results. Average CTR: four per
+cent. And the average position: 11.8.
+
+300
+00:24:02,831 --> 00:24:09,290
+CTR means click-through rate. The formula
+is easy. Clicks, divided by impressions,
+
+301
+00:24:09,290 --> 00:24:15,435
+multiplied by one hundred. Eight hundred,
+divided by twenty thousand, is 0.04.
+
+302
+00:24:15,435 --> 00:24:21,987
+So the CTR is four per cent. Four out of
+one hundred impressions became a click.
+
+303
+00:24:23,855 --> 00:24:28,360
+The average position needs a little
+more attention. For every search,
+
+304
+00:24:28,360 --> 00:24:33,779
+Google takes the topmost result of your
+website. On Monday, it's in position three.
+
+305
+00:24:33,779 --> 00:24:36,978
+On Tuesday, in position
+nine. The average is six.
+
+306
+00:24:36,978 --> 00:24:40,177
+But nobody has actually
+seen you in position six.
+
+307
+00:24:40,177 --> 00:24:44,029
+The result depends on the place,
+the device and the moment.
+
+308
+00:24:44,029 --> 00:24:48,980
+So average position is a summary, and
+not a fixed ranking for everybody.
+
+309
+00:24:50,847 --> 00:24:55,110
+Below the chart, there are several
+tabs. The first one is queries:
+
+310
+00:24:55,110 --> 00:25:00,277
+the words that people typed into Google.
+The query SEO checklist brings the most
+
+311
+00:25:00,277 --> 00:25:05,766
+clicks. Now look at, online marketing course.
+Four thousand five hundred impressions,
+
+312
+00:25:05,766 --> 00:25:10,998
+but only ninety clicks. That's a CTR of
+two per cent. This may be an opportunity.
+
+313
+00:25:10,998 --> 00:25:15,575
+Very rare searches are hidden, to
+protect the privacy of the users.
+
+314
+00:25:17,443 --> 00:25:22,399
+The next tab shows your pages. The
+checklist has a CTR of five per cent.
+
+315
+00:25:22,399 --> 00:25:27,836
+The course page has eight thousand
+impressions, but only a CTR of two per cent.
+
+316
+00:25:27,836 --> 00:25:33,068
+Then there are countries, and devices.
+Do people on phones click less often?
+
+317
+00:25:33,068 --> 00:25:38,755
+And search appearance shows special forms
+of results, if your website has them.
+
+318
+00:25:40,623 --> 00:25:45,903
+What can you do about a low CTR? Look at
+your result with the eyes of a searcher.
+
+319
+00:25:45,903 --> 00:25:49,423
+The old title only says:
+Courses, Online Learning Hub.
+
+320
+00:25:49,423 --> 00:25:54,116
+The new title answers the search:
+Online marketing course for beginners,
+
+321
+00:25:54,116 --> 00:25:59,331
+eight weeks, with a real project. The
+meta description explains what people get.
+
+322
+00:25:59,331 --> 00:26:04,665
+Google may choose another text. And a
+better title is a test, not a guarantee.
+
+323
+00:26:06,532 --> 00:26:11,683
+So read the metrics together. Many
+impressions, but few clicks? Check the title,
+
+324
+00:26:11,683 --> 00:26:15,997
+the description, and whether the
+page fits the search. Many clicks,
+
+325
+00:26:15,997 --> 00:26:19,281
+but little engagement? Then
+check the landing page,
+
+326
+00:26:19,281 --> 00:26:22,886
+and the expectation of the
+visitor. And few impressions?
+
+327
+00:26:22,886 --> 00:26:27,707
+Maybe the content is missing, or
+Google doesn't see it as relevant yet.
+
+328
+00:26:29,575 --> 00:26:34,315
+Now it's your turn. A bakery has a page
+about birthday cakes. In one month,
+
+329
+00:26:34,315 --> 00:26:38,613
+it gets five thousand impressions,
+and one hundred and fifty clicks.
+
+330
+00:26:38,613 --> 00:26:42,658
+What's the CTR? One hundred and
+fifty, divided by five thousand,
+
+331
+00:26:42,658 --> 00:26:45,755
+multiplied by one hundred.
+That's three per cent.
+
+332
+00:26:45,755 --> 00:26:50,432
+And would you call it good? Compare
+it with the other pages of the bakery,
+
+333
+00:26:50,432 --> 00:26:53,463
+and look at the position, before you decide.
+
+334
+00:26:58,931 --> 00:27:03,716
+Many beginners confuse these two
+tools. But they work like two cameras.
+
+335
+00:27:03,716 --> 00:27:07,356
+Search Console films the
+street in front of your shop:
+
+336
+00:27:07,356 --> 00:27:10,456
+who sees your sign, and who comes to the door?
+
+337
+00:27:10,456 --> 00:27:15,559
+GA4 films the inside: what do the
+visitors look at, and what do they do?
+
+338
+00:27:17,426 --> 00:27:21,967
+Let's compare them. GA4 shows the
+behaviour on your website or app.
+
+339
+00:27:21,967 --> 00:27:27,389
+Search Console shows the performance in
+Google Search. GA4 covers many channels.
+
+340
+00:27:27,389 --> 00:27:32,675
+Search Console covers only Google's own
+search results. Engagement and events?
+
+341
+00:27:32,675 --> 00:27:37,013
+You'll find them in GA4. Search
+queries, clicks and impressions?
+
+342
+00:27:37,013 --> 00:27:42,278
+You'll find them in Search Console.
+And the index? Only in Search Console.
+
+343
+00:27:44,146 --> 00:27:49,232
+Now a question, that every client asks.
+Search Console shows eight hundred clicks,
+
+344
+00:27:49,232 --> 00:27:53,822
+but GA4 shows only seven hundred and
+twenty sessions. Is something broken?
+
+345
+00:27:53,822 --> 00:27:57,295
+Usually not. A click and a
+session are different things.
+
+346
+00:27:57,295 --> 00:28:02,071
+Some visitors don't accept the measurement.
+Search Console uses Pacific Time,
+
+347
+00:28:02,071 --> 00:28:06,289
+and GA4 uses your own time zone.
+And a tag can be missing on a page.
+
+348
+00:28:06,289 --> 00:28:11,687
+Small differences are normal. Check, whether
+both lines move in the same direction.
+
+349
+00:28:13,554 --> 00:28:18,303
+You can link both tools. You need
+the editor role in the GA4 property.
+
+350
+00:28:18,303 --> 00:28:21,763
+And you must be a verified
+owner in Search Console.
+
+351
+00:28:21,763 --> 00:28:26,036
+Then you get additional reports
+about Google Search inside GA4.
+
+352
+00:28:26,036 --> 00:28:29,496
+They may have to be published
+in the library first.
+
+353
+00:28:29,496 --> 00:28:32,752
+But the two tools still
+count in different ways.
+
+354
+00:28:32,752 --> 00:28:35,444
+Linking doesn't make them identical.
+
+355
+00:28:37,312 --> 00:28:40,874
+Let's do a quick test. Which
+tool answers the question?
+
+356
+00:28:40,874 --> 00:28:44,500
+Which words did people type
+into Google? Search Console.
+
+357
+00:28:44,500 --> 00:28:49,552
+How many visitors came from our newsletter?
+GA4. Is our new page in the index?
+
+358
+00:28:49,552 --> 00:28:53,437
+Search Console. How often was
+the checklist downloaded? GA4.
+
+359
+00:28:53,437 --> 00:28:58,415
+If you can answer these four questions,
+you've understood the difference.
+
+360
+00:29:03,882 --> 00:29:09,170
+Let's bring everything together.
+Imagine, you work as a digital marketing
+
+361
+00:29:09,170 --> 00:29:13,734
+executive in an agency. Your
+client is the Online Learning Hub.
+
+362
+00:29:13,734 --> 00:29:17,646
+The client asks: we have so
+many visitors from Google.
+
+363
+00:29:17,646 --> 00:29:20,141
+Why do we get so few enquiries?
+
+364
+00:29:22,009 --> 00:29:26,610
+You collect the numbers. Remember,
+this is fictional training data.
+
+365
+00:29:26,610 --> 00:29:31,761
+Search Console shows twenty thousand
+impressions, and eight hundred clicks.
+
+366
+00:29:31,761 --> 00:29:35,332
+GA4 shows seven hundred and
+twenty organic sessions,
+
+367
+00:29:35,332 --> 00:29:38,054
+and thirty-five enquiries from them.
+
+368
+00:29:39,922 --> 00:29:44,530
+Now calculate the steps. From
+impressions to clicks: four per cent.
+
+369
+00:29:44,530 --> 00:29:49,826
+From sessions to enquiries: thirty-five,
+divided by seven hundred and twenty.
+
+370
+00:29:49,826 --> 00:29:54,847
+That's 4.9 per cent. Is that good or
+bad? A single number can't tell you.
+
+371
+00:29:54,847 --> 00:29:57,048
+Compare it with the last period,
+
+372
+00:29:57,048 --> 00:30:01,219
+with the other channels, and
+with the goal of the client.
+
+373
+00:30:03,086 --> 00:30:07,812
+Opportunity number one: pages with
+many impressions, but a weak CTR.
+
+374
+00:30:07,812 --> 00:30:11,703
+In our example, it's the
+course page, with two per cent.
+
+375
+00:30:11,703 --> 00:30:15,039
+You could write a clearer
+title and description,
+
+376
+00:30:15,039 --> 00:30:18,069
+and compare the result after some weeks.
+
+377
+00:30:19,936 --> 00:30:24,882
+Opportunity number two: landing pages
+with traffic, but weak engagement.
+
+378
+00:30:24,882 --> 00:30:28,523
+That's our checklist. People
+take the PDF, and leave.
+
+379
+00:30:28,523 --> 00:30:32,758
+You could add a clear next
+step, and a link to the course.
+
+380
+00:30:34,626 --> 00:30:40,080
+Opportunity number three: the way to the
+enquiry. Do people open the contact form,
+
+381
+00:30:40,080 --> 00:30:44,803
+but don't send it? Test the form on
+a phone. Are there too many fields?
+
+382
+00:30:44,803 --> 00:30:49,443
+Is there an error? And check whether
+the event is recorded at all.
+
+383
+00:30:51,310 --> 00:30:56,115
+Be careful with your words. These
+are opportunities to investigate,
+
+384
+00:30:56,115 --> 00:31:00,489
+and not automatic conclusions.
+Don't write: the title is bad.
+
+385
+00:31:00,489 --> 00:31:06,475
+Write: the CTR is lower than on our other
+pages. We suggest to test a new title.
+
+386
+00:31:08,343 --> 00:31:13,343
+Here's how it sounds in a real meeting.
+Organic Search has brought more visitors
+
+387
+00:31:13,343 --> 00:31:16,406
+than last month. Most of
+them read our checklist,
+
+388
+00:31:16,406 --> 00:31:18,781
+but only a few continue to the course.
+
+389
+00:31:18,781 --> 00:31:23,031
+So we suggest to add a clear link
+to the course page. In four weeks,
+
+390
+00:31:23,031 --> 00:31:26,844
+we'll compare the enquiries.
+That's short, honest and useful.
+
+391
+00:31:26,844 --> 00:31:28,906
+And this is what clients pay for,
+
+392
+00:31:28,906 --> 00:31:33,156
+whether you work in a company,
+in an agency, or as a freelancer.
+
+393
+00:31:35,024 --> 00:31:38,894
+A good report for a client fits
+on one page. What happened?
+
+394
+00:31:38,894 --> 00:31:41,978
+Why did it probably
+happen? What do we suggest?
+
+395
+00:31:41,978 --> 00:31:45,914
+And how will we check it? Your
+job isn't to collect numbers.
+
+396
+00:31:45,914 --> 00:31:50,165
+Your job is to interpret them,
+and to recommend improvements.
+
+397
+00:31:55,633 --> 00:32:01,036
+Professional marketers also think about
+privacy. Use a proper consent solution,
+
+398
+00:32:01,036 --> 00:32:04,320
+and follow the rules that
+apply in your country.
+
+399
+00:32:04,320 --> 00:32:08,082
+Don't collect personal
+information that you don't need.
+
+400
+00:32:08,082 --> 00:32:11,639
+Names and email addresses
+don't belong in analytics.
+
+401
+00:32:11,639 --> 00:32:14,830
+And give access only to people who need it.
+
+402
+00:32:16,697 --> 00:32:18,958
+What does this mean in practice?
+
+403
+00:32:18,958 --> 00:32:24,013
+I visit our website again, in a
+fresh browser. This time, I decline.
+
+404
+00:32:25,396 --> 00:32:27,636
+I open two more pages.
+
+405
+00:32:29,519 --> 00:32:34,020
+And now I look into the real-time
+report. This visit isn't there.
+
+406
+00:32:34,020 --> 00:32:36,997
+The visitor has decided, and we respect it.
+
+407
+00:32:36,997 --> 00:32:41,056
+That's one reason, why your
+numbers are never complete.
+
+408
+00:32:43,273 --> 00:32:46,576
+Before you make a decision,
+go through this checklist.
+
+409
+00:32:46,576 --> 00:32:50,553
+Is the tracking working correctly?
+Is the reporting period right?
+
+410
+00:32:50,553 --> 00:32:55,141
+Do you compare similar periods? Have
+you looked at the channels separately?
+
+411
+00:32:55,141 --> 00:32:59,668
+Have you checked the landing pages?
+Is the privacy of the users protected?
+
+412
+00:32:59,668 --> 00:33:04,629
+And is there enough data? Never draw
+big conclusions from very small numbers.
+
+413
+00:33:06,496 --> 00:33:10,467
+And what about access? Never
+ask a client for their password.
+
+414
+00:33:10,467 --> 00:33:15,088
+The client adds your email address
+in the settings, and chooses a role.
+
+415
+00:33:15,088 --> 00:33:19,318
+A viewer can read the reports. An
+editor can change the settings.
+
+416
+00:33:19,318 --> 00:33:23,874
+Ask only for the role that you need.
+And when the project is finished,
+
+417
+00:33:23,874 --> 00:33:27,834
+the client removes your access.
+That protects both sides.
+
+418
+00:33:29,702 --> 00:33:34,548
+Why is that so important? Two enquiries
+last week, and four this week.
+
+419
+00:33:34,548 --> 00:33:38,286
+That's plus one hundred per
+cent! It sounds fantastic.
+
+420
+00:33:38,286 --> 00:33:42,232
+But it's only two more people,
+and it can be pure chance.
+
+421
+00:33:42,232 --> 00:33:46,359
+So always show the real
+numbers, next to the percentage.
+
+422
+00:33:51,827 --> 00:33:56,602
+Now it's time for your practical
+assignment. Choose your own website,
+
+423
+00:33:56,602 --> 00:34:00,477
+a practice website, or Google's
+demo account. Your task:
+
+424
+00:34:00,477 --> 00:34:05,156
+prepare a basic website analytics
+and search performance report.
+
+425
+00:34:07,024 --> 00:34:11,376
+Start with the business. What's
+the main objective of the website?
+
+426
+00:34:11,376 --> 00:34:16,585
+Create a small measurement plan: which
+actions do you want to measure, and why?
+
+427
+00:34:16,585 --> 00:34:22,058
+Explore the reports of GA4, if you have
+access. Identify the main traffic channels.
+
+428
+00:34:22,058 --> 00:34:25,605
+And look at the engagement,
+and the landing pages.
+
+429
+00:34:27,473 --> 00:34:32,627
+Then open Google Search Console. Which
+queries and pages are at the top?
+
+430
+00:34:32,627 --> 00:34:36,708
+Review the clicks, impressions,
+CTR and average position.
+
+431
+00:34:36,708 --> 00:34:42,828
+Find three opportunities to improve the
+website. And write a summary, on one page.
+
+432
+00:34:44,695 --> 00:34:50,091
+Submit a short PDF, or a presentation, with
+your screenshots. Hide account numbers,
+
+433
+00:34:50,091 --> 00:34:54,902
+email addresses, and everything
+confidential. You don't have any data yet?
+
+434
+00:34:54,902 --> 00:35:00,298
+Then use the fictional numbers from this
+lesson, and explain what you'd check next.
+
+435
+00:35:00,298 --> 00:35:05,684
+In a job interview, this way of thinking
+is more valuable than a perfect chart.
+
+436
+00:35:11,152 --> 00:35:15,322
+Let's summarise. Website analytics
+turns data into decisions.
+
+437
+00:35:15,322 --> 00:35:19,696
+GA4 works with events, and shows
+what people do on your website.
+
+438
+00:35:19,696 --> 00:35:23,866
+Search Console shows how your
+pages perform in Google Search.
+
+439
+00:35:23,866 --> 00:35:28,582
+The two tools belong together, but
+their numbers don't match exactly.
+
+440
+00:35:28,582 --> 00:35:31,772
+And every report should end with an action.
+
+441
+00:35:33,639 --> 00:35:38,913
+Remember: successful digital marketing
+isn't just about attracting visitors.
+
+442
+00:35:38,913 --> 00:35:44,228
+It's about understanding their behaviour,
+and improving their experience.
+
+443
+00:35:46,095 --> 00:35:49,703
+In our next lesson, we'll
+explore website performance,
+
+444
+00:35:49,703 --> 00:35:54,179
+Core Web Vitals and technical
+optimisation. You'll learn why speed,
+
+445
+00:35:54,179 --> 00:35:58,855
+usability and technical quality
+matter, for your users and for search.
+
+446
+00:35:58,855 --> 00:36:03,514
+Thank you for joining this lesson.
+I'll see you in the next class.
+
+447
+00:36:05,382 --> 00:36:08,228
+Lesson 2.9 completed.

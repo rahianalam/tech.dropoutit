@@ -28,6 +28,7 @@ const LESSON_2_5 = '4f00b7e6445375b26a486fcedf6d95bfd97f36db';
 const LESSON_2_6 = '40cd87f41bafd23943394853bb7550f3877a7cc5';
 const LESSON_2_7 = '8a187516c094a0239331d345629ccf712a5fd7b6';
 const LESSON_2_8 = '42d7966cdeda1c8863b569556358102185542750';
+const LESSON_2_9 = 'a7156c79cd7939ce34cbfe0ab6ca123add7568e5';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -157,6 +158,13 @@ const modules = [
         durationSec: 2621,
         content:
           'WordPress architecture, domain, hosting, database and SSL, a complete installation, the dashboard and basic settings, themes, plugins, essential pages in the block editor, navigation menus, basic SEO, security, backup and restore, and the launch checklist. With real recordings of WordPress 7.2 on a test computer; the agency is fictional. Assignment: build a basic WordPress business website.',
+      },
+      {
+        title: 'Lesson 2.9: Website Analytics, GA4 and Google Search Console Fundamentals',
+        mediaKey: file(LESSON_2_9, 'lesson-2-9/dm-masterclass-lesson-2-9.mp4'),
+        durationSec: 2186,
+        content:
+          'What website analytics is, from data to metrics, insights and actions, the structure of GA4, event-based measurement, essential metrics, acquisition channels, reports, Google Search Console with property types, verification and sitemaps, clicks, impressions, CTR and average position, GA4 compared with Search Console, a business analysis, data quality and privacy. GA4 and Search Console are shown as labelled drawings; the live measurement is recorded in the real tool Matomo on a test computer, with fictional visits. Assignment: prepare a basic website analytics and search performance report.',
       },
     ],
   },
