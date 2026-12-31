@@ -30,6 +30,7 @@ const LESSON_2_7 = '8a187516c094a0239331d345629ccf712a5fd7b6';
 const LESSON_2_8 = '42d7966cdeda1c8863b569556358102185542750';
 const LESSON_2_9 = 'a7156c79cd7939ce34cbfe0ab6ca123add7568e5';
 const LESSON_2_10 = 'b987e27dd4495cc1b86cf5d5279b963eeb6742eb';
+const LESSON_3_1 = 'c2c931db5848635d2cd64fa795c9e5744702bde6';
 const TITLE = 'Professional Digital Marketing Masterclass';
 
 const modules = [
@@ -173,6 +174,18 @@ const modules = [
         durationSec: 2112,
         content:
           'Why website performance matters, how a page loads, the factors that affect it, Core Web Vitals (LCP, INP and CLS) with their thresholds, lab data and field data, Google PageSpeed Insights, Lighthouse, mobile responsiveness, optimisation of images, caching, CDN, CSS, JavaScript, hosting and fonts, WordPress performance and technical SEO fundamentals. Recorded with fictional practice websites in real Chrome and WordPress; the report screens of PageSpeed Insights are labelled drawings. Assignment: audit a website that you own or have permission to audit, and write five practical recommendations.',
+      },
+    ],
+  },
+  {
+    title: 'Module 03: SEO Fundamentals and Keyword Research',
+    lessons: [
+      {
+        title: 'Lesson 3.1: Introduction to Search Engine Optimisation (SEO)',
+        mediaKey: file(LESSON_3_1, 'lesson-3-1/dm-masterclass-lesson-3-1.mp4'),
+        durationSec: 2407,
+        content:
+          'What SEO is and why businesses need it, how search engines discover, crawl, render, index and rank pages, how to read a search results page, on-page, technical, off-page and local SEO, how SEO supports business growth, search intent, white hat, black hat and grey hat methods, and essential SEO tools. Recorded with fictional practice websites, real Chrome and the free search engine YaCy; the Google results pages are labelled drawings. Assignment: write a basic SEO overview report for a website that you own or have permission to analyse.',
       },
     ],
   },
